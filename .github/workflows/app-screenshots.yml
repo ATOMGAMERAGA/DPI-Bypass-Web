@@ -93,7 +93,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 8
     steps:
@@ -105,4 +105,4 @@ jobs:
       - run: mkdir -p shots && bash shots-tool/live.sh
       - name: Keep them
         if: always()
-        run: rm -rf site && bash shots-tool/keep.sh live-${{ matrix.os }}
+        run: rm -rf site && bash shots-tool/keep.sh visit-${{ matrix.os }}
