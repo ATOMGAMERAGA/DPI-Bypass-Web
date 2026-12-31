@@ -6,10 +6,11 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots6
+  group: shots7
   cancel-in-progress: true
 jobs:
   windows:
+    if: false
     strategy:
       fail-fast: false
       matrix:
@@ -87,3 +88,16 @@ jobs:
         if: always()
         shell: bash
         run: bash shots-tool/keep.sh warnings
+  server:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/simple-steps
+          path: site
+      - run: mkdir -p shots && bash shots-tool/server.sh
+      - name: Keep them
+        if: always()
+        run: rm -rf site && bash shots-tool/keep.sh server
