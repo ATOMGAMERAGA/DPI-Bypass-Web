@@ -70,7 +70,6 @@ time.sleep(10)
 print('dil', sh('getprop persist.sys.locale'))
 sh('settings put global window_animation_scale 1; settings put system screen_off_timeout 1800000')
 sh('cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural')
-print(adb('install', '-g', apk))
 # Durum çubuğu: sabit saat, dolu pil, bildirim yok.
 sh('settings put global sysui_demo_allowed 1')
 for command in ('enter', 'clock -e hhmm 1200', 'battery -e level 100 -e plugged false', 'network -e wifi show -e level 4 -e fully true',
@@ -78,12 +77,46 @@ for command in ('enter', 'clock -e hhmm 1200', 'battery -e level 100 -e plugged 
     sh(f'am broadcast -a com.android.systemui.demo -e command {command}')
 
 sh('cmd uimode night no')
+
+# Kurulum: Chrome ile indir, açılan her ekranı kaydet, bir insanın basacağı düğmeye bas.
+URL = os.environ['APK_URL']
+sh("echo 'chrome --disable-fre --no-first-run --no-default-browser-check' > /data/local/tmp/chrome-command-line; chmod 644 /data/local/tmp/chrome-command-line")
+sh('am set-debug-app --persistent com.android.chrome')
+sh(f"am start -a android.intent.action.VIEW -d '{URL}' -p com.android.chrome")
+time.sleep(8)
+order = ['Kabul et ve devam et', 'Hesap olmadan kullan', 'Hayır, teşekkürler', 'Yine de indir', 'İndir', 'Dosyayı aç', 'Aç',
+         'Bu kaynaktan izin ver', 'Ayarlar', 'Yükle', 'Yine de yükle', 'İzin ver', 'Tamam', 'Anladım']
+seen, allowed = {}, False
+for step in range(40):
+    now = words(nodes())
+    if any('Kuruluma başla' in w for w in now):
+        break
+    key = '|'.join(now)
+    if key not in seen:
+        shot(f'kur-{step:02d}')
+    seen[key] = seen.get(key, 0) + 1
+    label = next((l for l in order if l in now and not (l == 'Ayarlar' and allowed)), None)
+    if label == 'Bu kaynaktan izin ver':
+        tap(label, exact=True, wait=1.5, tries=1)
+        allowed = True
+        shot('kur-izin-acik')
+        sh('input keyevent BACK')
+    elif label:
+        print('bas:', label)
+        tap(label, exact=True, wait=1.5, tries=1)
+    if seen[key] > 6 and not label:
+        break
+    time.sleep(1.5)
+if APP not in sh('pm list packages'):
+    print('elle kurulum başarısız, adb ile kuruluyor', adb('install', '-g', apk))
+sh('am clear-debug-app')
 sh(f'monkey -p {APP} -c android.intent.category.LAUNCHER 1')
 time.sleep(6)
 shot('00-ilk')
 tap('Kuruluma başla')
-for _ in range(4):
-    if not tap('Hayır, tüm uygulamalar', 'Şimdi değil', 'Başla', exact=True, tries=1):
+for step in range(6):
+    shot(f'sihirbaz-{step}')
+    if not tap('Hayır, tüm uygulamalar', 'Şimdi değil', 'İzin ver', 'Başla', exact=True, tries=1):
         break
 time.sleep(1)
 shot('01-acik-durum-kapali')
