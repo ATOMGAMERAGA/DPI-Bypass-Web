@@ -1,0 +1,34 @@
+200 0.719422s /
+200 0.643126s /windows/
+200 0.655513s /android/
+200 0.698059s /linux/
+curl: (28) Connection timed out after 10001 milliseconds
+000 10.001941s /discord/
+200 0.635236s /sorun-giderme/
+200 0.652477s /goodbyedpi-alternatifi/
+200 0.668473s /dpi-nedir/
+curl: (28) Connection timed out after 10002 milliseconds
+000 10.002259s /guvenli-mi/
+200 0.650513s /ping-dusurme/
+200 0.671155s /sinirsiz-paylasim/
+200 0.573205s /robots.txt
+curl: (28) Connection timed out after 10002 milliseconds
+000 10.002595s /sitemap.xml
+windows: ana sayfa 1115 ms, düğme ekranda true, inen DpiBypass-Setup-1.1.0.346.exe, sayfa /windows/, "İndirme başladı" true, resim 8/14, hata yok
+edge: ana sayfa 1122 ms, düğme ekranda true, inen DpiBypass-Setup-1.1.0.346.exe, sayfa /windows/, "İndirme başladı" true, resim 11/13, hata yok
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.goto: Timeout 20000ms exceeded.
+Call log:
+  - navigating to "https://dpi.atomland.xyz/", waiting until "load"
+
+    at /home/runner/work/DPI-Bypass-Web/DPI-Bypass-Web/visit.mjs:8:33 {
+  log: [
+    '  - navigating to "https://dpi.atomland.xyz/", waiting until "load"'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.24.0
