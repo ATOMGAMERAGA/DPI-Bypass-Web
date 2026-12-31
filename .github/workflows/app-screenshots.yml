@@ -90,7 +90,11 @@ jobs:
         shell: bash
         run: bash shots-tool/keep.sh edge3
   server:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
@@ -101,4 +105,4 @@ jobs:
       - run: mkdir -p shots && bash shots-tool/live.sh
       - name: Keep them
         if: always()
-        run: rm -rf site && bash shots-tool/keep.sh live2
+        run: rm -rf site && bash shots-tool/keep.sh live-${{ matrix.os }}
