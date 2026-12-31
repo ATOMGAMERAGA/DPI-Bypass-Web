@@ -1,0 +1,7 @@
+Thu Dec 31 23:56:23 UTC 2026
+site 443, yarım saniyede bir: 61/80 bağlandı, 4 tanesi yavaş, orta 185 ms, bağlanmayan sıra: [26, 27, 32, 34, 40, 43, 45, 55, 58, 60, 61, 62, 65, 67, 69, 71, 77, 78, 79]
+aynı sunucu 80: 56/80 bağlandı, 3 tanesi yavaş, orta 185 ms, bağlanmayan sıra: [23, 24, 25, 29, 33, 39, 40, 43, 46, 47, 49, 50, 53, 55, 57, 58, 59, 61, 64, 65, 69, 70, 71, 74]
+aynı sunucu, Atom Remote: 67/80 bağlandı, 6 tanesi yavaş, orta 185 ms, bağlanmayan sıra: [23, 31, 42, 44, 51, 53, 55, 64, 65, 68, 69, 74, 75]
+kıyas example.com: 80/80 bağlandı, 0 tanesi yavaş, orta 2 ms, bağlanmayan sıra: []
+kıyas donanimhaber.com: 40/40 bağlandı, 0 tanesi yavaş, orta 180 ms, bağlanmayan sıra: []
+site 443, 2 saniyede bir: 12/12 bağlandı, 1 tanesi yavaş, orta 187 ms, bağlanmayan sıra: []
