@@ -112,7 +112,7 @@ ${page.noindex ? '' : `<meta property="og:locale" content="tr_TR">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<script>(function(d){var u=navigator.userAgent;d.className='js';d.dataset.os=/Android/i.test(u)?'android':/iPhone|iPad|iPod|Mac|CrOS/i.test(u)?'yok':/Linux|X11/i.test(u)?'linux':'windows';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
+<script>(function(d){var u=navigator.userAgent;d.className='js';if(/Edg/.test(u))d.dataset.edge='';d.dataset.os=/Android/i.test(u)?'android':/iPhone|iPad|iPod|Mac|CrOS/i.test(u)?'yok':/Linux|X11/i.test(u)?'linux':'windows';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
 ${schema(page)}
 </head>`;
 }
@@ -174,7 +174,7 @@ const picture = ({ src, alt, w, h, small, dark, ring }) => {
 export const shot = (image, caption = '', cls = '') => `<figure class="shot ${cls}">${picture(image)}${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
 
 /** Resimli adımlar: her adımda basılacak tek şey. */
-export const walk = steps => `<ol class="walk">${steps.map(([title, text, media = '']) => `<li><div class="walk-text"><h3>${title}</h3>${text}</div>${media && `<div class="walk-media">${media}</div>`}</li>`).join('')}</ol>`;
+export const walk = steps => `<ol class="walk">${steps.map(([title, text, media = '', more = '']) => `<li><div class="walk-text"><h3>${title}</h3>${text}</div>${media && `<div class="walk-media">${media}</div>`}${more && `<div class="walk-more">${more}</div>`}</li>`).join('')}</ol>`;
 
 export const faq = items => `<div class="faq">${items.map(([q, a]) => `<details><summary><h3>${q}</h3></summary><div>${a}</div></details>`).join('')}</div>`;
 

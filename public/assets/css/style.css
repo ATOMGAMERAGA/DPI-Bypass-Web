@@ -121,7 +121,14 @@ em{padding-right:.06em}
 .walk-text::before{content:counter(w);position:absolute;left:0;top:-5px;width:48px;height:40px;display:grid;place-items:center;border-radius:99px 6px 6px 99px;background:var(--blue);color:var(--on-blue);font-weight:700;font-size:1.25rem;font-variant-numeric:tabular-nums}
 .walk h3{font-size:clamp(1.375rem,1.2rem + .7vw,1.625rem);line-height:1.2;margin-bottom:10px}
 .walk p{font-size:1.125rem}.walk p+p{margin-top:12px}.walk .small{font-size:1rem}
-.walk .shot{max-width:640px}.shot.phone{max-width:400px}.walk-media{display:grid;gap:20px;align-content:start}
+.walk .shot{max-width:640px}.shot.phone{max-width:400px}.shot.mid{max-width:460px}
+.walk-more{grid-column:1/-1}[data-edge] .on-chrome{display:none}
+.edge{margin-top:0}.edge>p{max-width:62ch}
+.edge-steps{counter-reset:e;display:grid;gap:26px;margin-top:20px}
+.edge-steps>li{counter-increment:e;display:grid;gap:14px;align-content:space-between}
+.edge-steps .ring{border-width:2px;box-shadow:0 0 0 1px #fff}
+.edge-steps p{font-size:1.0625rem}.edge-steps p::before{content:counter(e) ". ";font-weight:700}
+.walk-media{display:grid;gap:20px;align-content:start}
 .prose .shot{margin-block:28px}
 .pic{display:block;position:relative}
 /* Basılacak yer. Resim gerçek ekrandır, halka sonradan eklenir. */
@@ -380,6 +387,7 @@ kbd{font:600 .92em var(--sans);background:var(--panel);border:1px solid var(--li
 @media (max-width:460px){.top .brand{font-size:1.0625rem;gap:8px}.top-in{gap:6px}.top-act{gap:2px}.top .btn-s,.menu summary{padding-inline:12px}}
 @media (max-width:345px){.top .brand span{display:none}}
 @media (min-width:720px){
+  .edge-steps{grid-template-columns:1fr 1fr}
   .ledger{grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px)}
   .dev{grid-template-columns:172px 1fr auto;gap:28px}
   .dev-act{min-width:190px}
@@ -394,6 +402,8 @@ kbd{font:600 .92em var(--sans);background:var(--panel);border:1px solid var(--li
   .hero-side{font-size:1.3125rem;line-height:1.5;max-width:60ch}
   .hero .go{margin-top:12px}
   .walk>li{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;padding-block:44px}
+  .walk-more{margin-top:-24px}
+  .edge-steps{grid-template-columns:repeat(3,1fr);gap:30px 28px}
   .walk-3{grid-template-columns:repeat(3,1fr);gap:40px}.walk-3>li{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:24px;padding-block:28px 0}
   .find-in{grid-template-columns:1fr 1.08fr;gap:72px}
   .split{grid-template-columns:.42fr 1fr;gap:56px}
