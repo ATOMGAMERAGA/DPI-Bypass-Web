@@ -94,7 +94,11 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
+        ts: [1, 0]
+        n: [1, 2, 3]
     runs-on: ${{ matrix.os }}
+    env:
+      TS: ${{ matrix.ts }}
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
@@ -105,4 +109,4 @@ jobs:
       - run: mkdir -p shots && bash shots-tool/live.sh
       - name: Keep them
         if: always()
-        run: rm -rf site && bash shots-tool/keep.sh visit-${{ matrix.os }}
+        run: rm -rf site && bash shots-tool/keep.sh syn-${{ matrix.ts }}-${{ matrix.n }}
