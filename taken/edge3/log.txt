@@ -1,0 +1,111 @@
+resize: 0 scale: get 0 (0,0,3) set 0
+edge-1
+edge-2
+edge-3
+bas: Sakla  ControlType.MenuItem  1539,338,381,48
+edge-4
+   ControlType.Button | Simge Durumuna Küçült
+   ControlType.Button | Ekranı Kapla
+   ControlType.Button | Kapat
+   ControlType.Button | Geri
+   ControlType.Button | Yenile
+   ControlType.Button | Site bilgilerini görüntüle
+   ControlType.Button | Bu sayfayı sık kullanılanlara ekle (Ctrl+D)
+   ControlType.Button | Sık Kullanılanlar
+   ControlType.Button | İndirmeler, dosya uyarısı
+   ControlType.Button | Profil 1 Profili, Lütfen oturum açın
+   ControlType.Button | Ayarlar ve daha fazlası (Alt+F)
+   ControlType.Button | Sohbet et
+   ControlType.Text | Hızlı erişim için sık kullanılanlarınızı sık kullanılanlar çubuğunda buraya yerleştirin.
+   ControlType.Hyperlink | Sık kullanılanları şimdi yönetin
+   ControlType.Text | User-agent: *
+Allow: /
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+
+   ControlType.Button | Sekme ara
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Button | Kapat
+   ControlType.Text | Açmadan önce DpiBypass-Setup-1.1.0.346.exe dosyasının güvenilir olduğundan emin olun
+   ControlType.Text | Dosya yaygın olarak indirilmediğinden Microsoft Defender SmartScreen bu dosyanın güvenli olup olmadığı doğrulayamadı. Açmadan önce indirdiğiniz dosyanın veya kaynağının güvenli olduğundan emin olun.
+   ControlType.Text | Ad: DpiBypass-Setup-1.1.0.346.exe
+   ControlType.Text | Yayımcı: Bilinmiyor
+   ControlType.Hyperlink | Bu uygulamayı güvenli olarak bildir
+   ControlType.Hyperlink | Microsoft Defender SmartScreen hakkında daha fazla bilgi edinin
+   ControlType.Button | İptal
+   ControlType.Button | Sil Open menu
+   ControlType.Button | Open menu
+bas: Open menu  ControlType.Button  1616,776,30,30
+edge-5
+   ControlType.Button | Simge Durumuna Küçült
+   ControlType.Button | Ekranı Kapla
+   ControlType.Button | Kapat
+   ControlType.Button | Geri
+   ControlType.Button | Yenile
+   ControlType.Button | Site bilgilerini görüntüle
+   ControlType.Button | Bu sayfayı sık kullanılanlara ekle (Ctrl+D)
+   ControlType.Button | Sık Kullanılanlar
+   ControlType.Button | İndirmeler, dosya uyarısı
+   ControlType.Button | Profil 1 Profili, Lütfen oturum açın
+   ControlType.Button | Ayarlar ve daha fazlası (Alt+F)
+   ControlType.Button | Sohbet et
+   ControlType.Text | Hızlı erişim için sık kullanılanlarınızı sık kullanılanlar çubuğunda buraya yerleştirin.
+   ControlType.Hyperlink | Sık kullanılanları şimdi yönetin
+   ControlType.Text | User-agent: *
+Allow: /
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+
+   ControlType.Button | Sekme ara
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Button | Kapat
+   ControlType.Text | Açmadan önce DpiBypass-Setup-1.1.0.346.exe dosyasının güvenilir olduğundan emin olun
+   ControlType.Text | Dosya yaygın olarak indirilmediğinden Microsoft Defender SmartScreen bu dosyanın güvenli olup olmadığı doğrulayamadı. Açmadan önce indirdiğiniz dosyanın veya kaynağının güvenli olduğundan emin olun.
+   ControlType.Text | Ad: DpiBypass-Setup-1.1.0.346.exe
+   ControlType.Text | Yayımcı: Bilinmiyor
+   ControlType.Hyperlink | Bu uygulamayı güvenli olarak bildir
+   ControlType.Hyperlink | Microsoft Defender SmartScreen hakkında daha fazla bilgi edinin
+   ControlType.Button | İptal
+   ControlType.Button | Sil Open menu
+   ControlType.Button | Open menu
+   ControlType.MenuItem | Yine de sakla
+bas: Yine de sakla  ControlType.MenuItem  1536,817,157,48
+edge-6
+   ControlType.Button | Simge Durumuna Küçült
+   ControlType.Button | Ekranı Kapla
+   ControlType.Button | Kapat
+   ControlType.Button | Geri
+   ControlType.Button | Yenile
+   ControlType.Button | Site bilgilerini görüntüle
+   ControlType.Button | Bu sayfayı sık kullanılanlara ekle (Ctrl+D)
+   ControlType.Button | Sık Kullanılanlar
+   ControlType.Button | İndirmeler
+   ControlType.Button | Profil 1 Profili, Lütfen oturum açın
+   ControlType.Button | Ayarlar ve daha fazlası (Alt+F)
+   ControlType.Button | Sohbet et
+   ControlType.Text | Hızlı erişim için sık kullanılanlarınızı sık kullanılanlar çubuğunda buraya yerleştirin.
+   ControlType.Hyperlink | Sık kullanılanları şimdi yönetin
+   ControlType.Text | User-agent: *
+Allow: /
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+
+   ControlType.Button | Sekme ara
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Button | İndirmeler
+   ControlType.Button | İndirilenler klasörünü aç
+   ControlType.Button | İndirmeleri ara
+   ControlType.Button | Diğer seçenekler
+   ControlType.ListItem | DpiBypass-Setup-1.1.0.346.exe
+   ControlType.Text | DpiBypass-Setup-1.1.0.346.exe
+   ControlType.Hyperlink | Dosya aç
+edge-7
+
+Name                            Length
+----                            ------
+DpiBypass-Setup-1.1.0.346.exe 83874544
+
+
