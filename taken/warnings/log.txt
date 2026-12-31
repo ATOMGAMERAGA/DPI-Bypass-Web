@@ -1,0 +1,127 @@
+resize: 0 scale: get 0 (0,0,3) set 0
+dil paketi yetişmedi
+dil: 420 s
+If the Windows Display Language has changed, it will take effect after the next sign-in.
+edge-0
+edge-1
+edge-2
+edge-3
+edge-4
+ControlType.Pane | DPI Bypass Windows indir: VPN’siz Discord (10 ve 11) - Microsoft Edge
+ControlType.Button | Simge Durumuna Küçült
+ControlType.Button | Ekranı Kapla
+ControlType.Button | Kapat
+ControlType.ToolBar | Uygulama çubuğu
+ControlType.Button | Geri
+ControlType.Button | Yenile
+ControlType.Button | Site bilgilerini görüntüle
+ControlType.Edit | Adres ve arama çubuğu
+ControlType.Button | Okuma moduna gir (F9)
+ControlType.Button | Bu sayfayı sık kullanılanlara ekle (Ctrl+D)
+ControlType.Button | Sık Kullanılanlar
+ControlType.Button | İndirmeler, dosya uyarısı
+ControlType.Button | Profil 1 Profili, Lütfen oturum açın
+ControlType.Button | Ayarlar ve daha fazlası (Alt+F)
+ControlType.Button | Sohbet et
+ControlType.Text | Hızlı erişim için sık kullanılanlarınızı sık kullanılanlar çubuğunda buraya yerleştirin.
+ControlType.Hyperlink | Sık kullanılanları şimdi yönetin
+ControlType.Tab | Sekme çubuğu
+ControlType.Button | Sekme ara
+ControlType.TabItem | DPI Bypass Windows indir: VPN’siz Discord (10 ve 11) - Bellek kullanımı - 26,0 MB
+ControlType.Button | Sekmeyi kapat
+ControlType.Button | Yeni Sekme
+ControlType.Window | İndirmeler
+chrome-0
+chrome-1
+chrome-2
+chrome-3
+chrome-4
+ControlType.Pane | DPI Bypass Windows indir: VPN’siz Discord (10 ve 11) - Google Chrome
+ControlType.Button | Küçült
+ControlType.Button | Büyüt
+ControlType.Button | Kapat
+ControlType.Button | Geri
+ControlType.Button | İleri
+ControlType.Button | Yeniden Yükle
+ControlType.Button | Site bilgilerini görüntüle
+ControlType.Edit | Adres ve arama çubuğu
+ControlType.Button | Bu sekmeye yer işareti koy
+ControlType.Button | Yeni indirme mevcut
+ControlType.Button | Siz
+ControlType.Button | Chrome
+ControlType.Button | Sekme araması
+ControlType.TabItem | DPI Bypass Windows indir: VPN’siz Discord (10 ve 11) - Bellek kullanımı - 28,3 MB
+ControlType.Button | Kapat
+ControlType.Button | Yeni Sekme
+
+Name                             Length
+----                             ------
+DpiBypass-Setup-1.1.0.346.exe  83874544
+Onaylanmamış 860044.crdownload 83874544
+
+
+klasor
+uyari-1
+uyari-2
+uyari-3
+explorer | ControlType.Button | Filter dropdown
+explorer | ControlType.SplitButton | Type
+explorer | ControlType.Button | Filter dropdown
+explorer | ControlType.SplitButton | Size
+explorer | ControlType.Button | Filter dropdown
+explorer | ControlType.Group | Today
+explorer | ControlType.Group | Today
+explorer | ControlType.Button | Collapse Group
+explorer | ControlType.Edit | Name
+explorer | ControlType.ListItem | DpiBypass-Setup-1.1.0.346
+explorer | ControlType.Edit | Name
+explorer | ControlType.Edit | Date modified
+explorer | ControlType.Edit | Type
+explorer | ControlType.Edit | Size
+explorer | ControlType.TabItem | Downloads
+explorer | ControlType.Text | Downloads
+explorer | ControlType.Button | Sekmeyi Kapat
+explorer | ControlType.Button | Yeni Sekme Ekle
+explorer | ControlType.Button | Back
+explorer | ControlType.Button | Forward
+explorer | ControlType.Button | Up to "runneradmin" (Alt + Up Arrow)
+explorer | ControlType.Button | Refresh "Downloads" (F5)
+explorer | ControlType.Edit | Address Bar
+explorer | ControlType.SplitButton | This PC
+explorer | ControlType.SplitButton | Diğer
+explorer | ControlType.SplitButton | This PC
+explorer | ControlType.Text | This PC
+explorer | ControlType.SplitButton | Windows (C:)
+explorer | ControlType.Text | Windows (C:)
+explorer | ControlType.SplitButton | Users
+explorer | ControlType.Text | Users
+explorer | ControlType.SplitButton | runneradmin
+explorer | ControlType.Text | runneradmin
+explorer | ControlType.SplitButton | Downloads
+explorer | ControlType.Text | Downloads
+explorer | ControlType.Edit |  Search Downloads
+explorer | ControlType.Text |  Search Downloads
+explorer | ControlType.Button | New
+explorer | ControlType.Button | Cut
+explorer | ControlType.Button | Copy
+explorer | ControlType.Button | Paste
+explorer | ControlType.Button | Rename
+explorer | ControlType.Button | Share
+explorer | ControlType.Button | Delete
+explorer | ControlType.Button | Sort
+explorer | ControlType.Button | View
+explorer | ControlType.Button | More options
+explorer | ControlType.Button | Details
+explorer | ControlType.TitleBar | Downloads - File Explorer
+explorer | ControlType.MenuBar | System Menu Bar
+explorer | ControlType.MenuItem | System
+explorer | ControlType.Button | Minimize
+explorer | ControlType.Button | Maximize
+explorer | ControlType.Button | Close
+explorer | ControlType.List | Desktop
+explorer | ControlType.ListItem | Recycle Bin
+explorer | ControlType.ListItem | Firefox
+explorer | ControlType.ListItem | Google Chrome
+explorer | ControlType.ListItem | Microsoft Edge
+explorer | ControlType.ListItem | R 4.6.2
+uyari-ek-bilgi
