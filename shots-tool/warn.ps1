@@ -34,7 +34,41 @@ function Click($Element) {
 }
 $t = Get-Date
 $job = Start-Job { Install-Language tr-TR }
-if (Wait-Job $job -Timeout 420) { Receive-Job $job 2>&1 | Out-String | Write-Host } else { Write-Host 'dil paketi yetişmedi' }
+$downloads = Join-Path $env:USERPROFILE 'Downloads'
+New-Item -ItemType Directory -Force $downloads | Out-Null
+(New-Object -ComObject Shell.Application).MinimizeAll()
+function Press([string] $Process, [string] $Name, [string] $Shot) {
+    $all = @(Names $Process)
+    $found = $all | Where-Object { $_.Name -match $Name -and $_.Element.Current.BoundingRectangle.Width -gt 0 } | Select-Object -First 1
+    if (-not $found) { Write-Host "yok: $Name"; $all | ForEach-Object { "   $($_.Type) | $($_.Name)" } | Select-Object -Last 45 | Write-Host; Save "$Shot-yok"; return }
+    Write-Host "bas: $($found.Name)  $($found.Type)  $($found.Element.Current.BoundingRectangle)"
+    Click $found.Element; Start-Sleep 3; Save $Shot
+    @(Names $Process) | Where-Object { $_.Type -match 'Button|MenuItem|Text|ListItem|Hyperlink' } | ForEach-Object { "   $($_.Type) | $($_.Name)" } | Select-Object -Last 45 | Write-Host
+}
+reg.exe add 'HKLM\SOFTWARE\Policies\Microsoft\Edge' /v HideFirstRunExperience /t REG_DWORD /d 1 /f | Out-Null
+$edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"; $chrome = "$env:ProgramFiles\Google\Chrome\Application\chrome.exe"
+foreach ($b in @('chrome', $chrome), @('edge', $edge)) {
+    $common = "--lang=tr --force-renderer-accessibility --no-first-run --no-default-browser-check --user-data-dir=$env:TEMP\$($b[0])"
+    Start-Process $b[1] "$common --window-size=1280,700 --window-position=0,0 https://dpi.atomland.xyz/windows/"
+    Start-Sleep 12
+    Start-Process $b[1] "$common $Url"
+    Start-Sleep 22; Save "$($b[0])-1"
+    if ($b[0] -eq 'chrome') {
+        Press 'chrome' '^Yeni indirme mevcut|^İndirilenler' 'chrome-2'
+        Press 'chrome' 'DpiBypass-Setup|Güvenli olmayabilir|onaylanmamış' 'chrome-3'
+        Press 'chrome' '^Sakla|Yine de|^Koru|^İndir' 'chrome-4'
+        Press 'chrome' '^Sakla|Yine de' 'chrome-5'
+    } else {
+        [void][Desk]::SetCursorPos(1420, 270); Start-Sleep 1; Save 'edge-2'
+        Press 'msedge' '^Diğer eylemler|^Diğer işlemler|^Diğer seçenekler' 'edge-3'
+        Press 'msedge' '^Sakla|^Koru' 'edge-4'
+        Press 'msedge' '^Daha fazla göster|^Daha fazla' 'edge-5'
+        Press 'msedge' '^Yine de sakla|^Yine de' 'edge-6'
+    }
+    Get-Process msedge, chrome -ErrorAction Ignore | Stop-Process -Force
+}
+$left = [int](1140 - ((Get-Date) - $t).TotalSeconds)
+if (Wait-Job $job -Timeout $left) { Receive-Job $job 2>&1 | Out-String | Write-Host } else { Write-Host 'dil paketi yetişmedi' }
 Write-Host "dil: $([int]((Get-Date) - $t).TotalSeconds) s"
 Set-WinUserLanguageList tr-TR -Force; Set-WinUILanguageOverride -Language tr-TR; Set-Culture tr-TR
 Set-ItemProperty 'HKCU:\Control Panel\Desktop' PreferredUILanguages -Type MultiString -Value 'tr-TR'
@@ -47,20 +81,7 @@ Get-Process explorer -ErrorAction Ignore | Stop-Process -Force; Start-Sleep 5
 if (-not (Get-Process explorer -ErrorAction Ignore)) { Start-Process explorer.exe; Start-Sleep 5 }
 Get-Process WWAHost, CloudExperienceHost*, UserOOBEBroker, ServerManager -ErrorAction Ignore | Stop-Process -Force -ErrorAction Ignore
 
-$downloads = Join-Path $env:USERPROFILE 'Downloads'
-New-Item -ItemType Directory -Force $downloads | Out-Null
-# Tarayıcılar
-reg.exe add 'HKLM\SOFTWARE\Policies\Microsoft\Edge' /v HideFirstRunExperience /t REG_DWORD /d 1 /f | Out-Null
-$edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"; $chrome = "$env:ProgramFiles\Google\Chrome\Application\chrome.exe"
-foreach ($b in @('edge', $edge), @('chrome', $chrome)) {
-    if (-not (Test-Path $b[1])) { Write-Host "yok: $($b[0])"; continue }
-    Start-Process $b[1] "--lang=tr --no-first-run --no-default-browser-check --user-data-dir=$env:TEMP\$($b[0]) --window-size=1280,700 --window-position=0,0 https://dpi.atomland.xyz/windows/"
-    Start-Sleep 12; Save "$($b[0])-0"
-    Start-Process $b[1] "--lang=tr --user-data-dir=$env:TEMP\$($b[0]) $Url"
-    foreach ($i in 1..4) { Start-Sleep 6; Save "$($b[0])-$i" }
-    Names $(if ($b[0] -eq 'edge') { 'msedge' } else { 'chrome' }) | ForEach-Object { "$($_.Type) | $($_.Name)" } | Select-Object -First 160 | Write-Host
-    Get-Process msedge, chrome -ErrorAction Ignore | Stop-Process -Force
-}
+(New-Object -ComObject Shell.Application).MinimizeAll()
 Get-ChildItem $downloads | Format-Table Name, Length | Out-String | Write-Host
 Get-ChildItem $downloads -Exclude '*.exe' | Remove-Item -Force -Recurse
 $file = Join-Path $downloads ([IO.Path]::GetFileName($Url))

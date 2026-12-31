@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots7
+  group: shots8
   cancel-in-progress: true
 jobs:
   windows:
@@ -68,14 +68,13 @@ jobs:
         if: always()
         run: bash shots-tool/keep.sh android
   warnings:
-    if: false
     runs-on: windows-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Take the pictures
         shell: pwsh
-        timeout-minutes: 17
+        timeout-minutes: 24
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -84,11 +83,13 @@ jobs:
           $url = ($release.assets | Where-Object name -like 'DpiBypass-Setup-*.exe').url
           Write-Host $url
           ./shots-tool/warn.ps1 -Out shots -Url $url *>&1 | Tee-Object shots/log.txt
+          exit 0
       - name: Keep them
         if: always()
         shell: bash
-        run: bash shots-tool/keep.sh warnings
+        run: bash shots-tool/keep.sh warnings2
   server:
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
