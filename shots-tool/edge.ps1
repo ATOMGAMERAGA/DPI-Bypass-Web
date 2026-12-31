@@ -37,7 +37,7 @@ function Press([string] $Process, [string] $Name, [string] $Shot) {
     $found = $all | Where-Object { $_.Name -match $Name -and $_.Element.Current.BoundingRectangle.Width -gt 0 } | Select-Object -First 1
     if (-not $found) { Write-Host "yok: $Name"; $all | ForEach-Object { "   $($_.Type) | $($_.Name)" } | Select-Object -Last 45 | Write-Host; Save "$Shot-yok"; return }
     Write-Host "bas: $($found.Name)  $($found.Type)  $($found.Element.Current.BoundingRectangle)"
-    Click $found.Element; Start-Sleep 3; Save $Shot
+    Click $found.Element; Start-Sleep 1; [void][Desk]::SetCursorPos(400, 700); Start-Sleep 3; Save $Shot
     @(Names $Process) | Where-Object { $_.Type -match 'Button|MenuItem|Text|ListItem|Hyperlink' } | ForEach-Object { "   $($_.Type) | $($_.Name)" } | Select-Object -Last 45 | Write-Host
 }
 reg.exe add 'HKLM\SOFTWARE\Policies\Microsoft\Edge' /v HideFirstRunExperience /t REG_DWORD /d 1 /f | Out-Null
