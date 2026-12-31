@@ -1,0 +1,7 @@
+Thu Dec 31 23:56:21 UTC 2026
+site 443, yarım saniyede bir: 80/80 bağlandı, 0 tanesi yavaş, orta 182 ms, bağlanmayan sıra: []
+aynı sunucu 80: 80/80 bağlandı, 0 tanesi yavaş, orta 182 ms, bağlanmayan sıra: []
+aynı sunucu, Atom Remote: 80/80 bağlandı, 0 tanesi yavaş, orta 182 ms, bağlanmayan sıra: []
+kıyas example.com: 80/80 bağlandı, 0 tanesi yavaş, orta 6 ms, bağlanmayan sıra: []
+kıyas donanimhaber.com: 40/40 bağlandı, 0 tanesi yavaş, orta 178 ms, bağlanmayan sıra: []
+site 443, 2 saniyede bir: 12/12 bağlandı, 0 tanesi yavaş, orta 183 ms, bağlanmayan sıra: []
