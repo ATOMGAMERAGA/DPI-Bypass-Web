@@ -1,13 +1,11 @@
 #!/usr/bin/env bash
-# Canlı siteye ve indirme adreslerine dışarıdan bakar.
-exec > >(tee shots/log.txt) 2>&1
+# Canlı siteye ve indirme adreslerine dışarıdan bakar. Her istek en çok 10 saniye bekler.
+exec > shots/log.txt 2>&1
 S=https://dpi.atomland.xyz
-for i in $(seq 1 40); do curl -s "$S/" | grep -q 'class="go-list"' && break; sleep 5; done; echo "yeni sürüm: $((i * 5)) s"
-for i in $(seq 1 20); do curl -s "$S/surum.json" | grep -q android && break; sleep 5; done; curl -s "$S/surum.json"
-for os in windows android; do curl -sI "$S/indir/$os" | tr -d '\r' | grep -i "^HTTP\|^location"; curl -sIL "$S/indir/$os" | tr -d '\r' | grep -i "^HTTP\|^content-disp\|^content-length" | tail -3; done
-curl -s "$S/sitemap.xml" | grep -o "https://dpi[^<]*" | while read -r u; do curl -s -o /dev/null -w "%{http_code} %{time_total}s sertifika:%{ssl_verify_result} $u\n" "$u"; done
-for p in /robots.txt /sitemap.xml /healthz /yok /windows /assets/img/uygulama/windows-uyari.webp; do curl -s -o /dev/null -w "%{http_code} %{content_type} $p\n" "$S$p"; done
-curl -s "$S/robots.txt"; curl -sA "Googlebot" -o /dev/null -w "Googlebot %{http_code}\n" "$S/"; curl -sA "bingbot" -o /dev/null -w "bingbot %{http_code}\n" "$S/"
-echo | openssl s_client -connect dpi.atomland.xyz:443 -servername dpi.atomland.xyz 2>/dev/null | openssl x509 -noout -issuer -subject -dates
-curl -s "$S/" | grep -o "<title>[^<]*"
-true
+get() { curl -4 -sS -m 10 "$@"; }
+( get "$S/" | grep -c 'class="go-list"'; get "$S/surum.json" ) > a.txt 2>&1 &
+( for os in windows android; do get -I "$S/indir/$os" | tr -d '\r' | grep -i "^HTTP\|^location"; get -IL "$S/indir/$os" | tr -d '\r' | grep -i "^HTTP\|^content-disp\|^content-length" | tail -3; done ) > b.txt 2>&1 &
+( for u in / /windows/ /android/ /linux/ /discord/ /sorun-giderme/ /goodbyedpi-alternatifi/ /dpi-nedir/ /guvenli-mi/ /ping-dusurme/ /sinirsiz-paylasim/ /robots.txt /sitemap.xml /healthz /yok /windows /assets/img/uygulama/windows-uyari.webp; do get -o /dev/null -w "%{http_code} %{content_type} %{time_total}s sertifika:%{ssl_verify_result} $u\n" "$S$u"; done ) > c.txt 2>&1 &
+( get "$S/robots.txt"; get "$S/sitemap.xml" | grep -c "<loc>"; get -A "Googlebot" -o /dev/null -w "Googlebot %{http_code}\n" "$S/"; get -A "bingbot" -o /dev/null -w "bingbot %{http_code}\n" "$S/"
+  echo | timeout 10 openssl s_client -connect dpi.atomland.xyz:443 -servername dpi.atomland.xyz 2>/dev/null | openssl x509 -noout -issuer -subject -dates ) > d.txt 2>&1 &
+wait; cat a.txt b.txt c.txt d.txt; rm -f ?.txt
