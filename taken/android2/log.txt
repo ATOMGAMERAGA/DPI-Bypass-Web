@@ -1,0 +1,31 @@
+
+dil tr-TR
+
+adb ('shell', 'cat /sdcard/ui.xml') cat: /sdcard/ui.xml: No such file or directory
+
+kur-00 111158 ['Chrome bildirimleri birçok kolaylık sağlar', 'Medya kumandalarını, gizli oturumları, indirme işlemlerini ve daha fazlasını kolayca yönetebilirsiniz', 'Hayır, teşekkürler', 'Devam et']
+bas: Hayır, teşekkürler
+kur-01 71603 ['Web Görüntüleme', 'Ana Sayfa', 'Bu siteye bağlantınız güvenli değil', 'github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/latest/download/DPIBypass-2.10.2.apk', 'Sekme değiştirin veya kapatın', 'Diğer seçenekler', 'Dosya zararlı olabilir', 'DPIBypass-2.10.2.apk dosyasını yine de indirmek istiyor musunuz?', 'İptal', 'Yine de indir']
+bas: Yine de indir
+kur-02 62098 ['Web Görüntüleme', 'Ana Sayfa', 'Bu siteye bağlantınız güvenli değil', 'github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/latest/download/DPIBypass-2.10.2.apk', 'Sekme değiştirin veya kapatın', 'Diğer seçenekler', 'Dosya indirildi', '(23,19 MB) release-assets.githubusercontent.com', 'Aç']
+bas: Aç
+kur-03 108371 ['Chrome', "Güvenlik nedeniyle şu anda telefonunuzun bu kaynaktan bilinmeyen uygulamalar yüklemesine izin verilmemektedir. Bunu Ayarlar'da değiştirebilirsiniz.", 'İptal', 'Ayarlar']
+bas: Ayarlar
+kur-04 128752 ['Chrome', '113.0.5672.136', 'Bu kaynaktan izin ver', 'Telefonunuz ve kişisel verileriniz, bilinmeyen uygulamalardan gelen saldırılara karşı daha savunmasızdır. Bu kaynaktan uygulama yükleyerek, bu uygulamaları kullanmanız sonucunda telefonunuzun başına gelebilecek her tür hasardan ve veri kaybından kendinizin sorumlu olduğunu kabul etmiş olursunuz.', 'Yukarı git', 'Bilinmeyen uygulamaları yükleme']
+kur-izin-acik 128093 ['DPI Bypass', 'Bu uygulamayı yüklemek istiyor musunuz?', 'İptal', 'Yükle']
+kur-05 131414 ['DPI Bypass', 'Bu uygulamayı yüklemek istiyor musunuz?', 'İptal', 'Yükle']
+bas: Yükle
+kur-06 123835 ['DPI Bypass', 'Uygulama yüklendi.', 'Bitti', 'Aç']
+kur-07 126644 ['DPI Bypass', 'Uygulama yüklendi.', 'Bitti', 'Aç']
+bas: Aç
+kur-08 406664 ['DPI Bypass uygulamasının size bildirim göndermesine izin verilsin mi?', 'İzin ver', 'İzin verme']
+bas: İzin ver
+uygulama açıldı
+00-ilk 705093 ["DPI Bypass'a hoş geldiniz", 'Engellenen sitelere ve uygulamalara tek dokunuşla erişmenizi sağlar.\n\nİnternetinizi yavaşlatmaz, gecikmenizi artırmaz. Yavaşlatılan sitelerde hızınızı artırabilir.', 'Kuruluma başla', 'Şimdi değil']
+sihirbaz-0 665196 ['Hızlı Ayarlar kısayolu', "Google cihazınızın Hızlı Ayarlar'a (WiFi ve Bluetooth kutucuklarının olduğu yer) tek dokunuşla aç/kapat düğmesi ekleyelim mi? Uygulamayı açmadan bağlanabilirsiniz.", 'Evet, ekle', 'Şimdi değil']
+sihirbaz-1 652538 ['Hazırsınız', 'Ana ekrandaki büyük düğmeye dokunun. İlk bağlanışta size en uygun ayar aranır, bu birkaç saniye sürebilir.', 'Başla']
+sihirbaz-2 838430 ['DPI Bypass', 'Engellenen sitelere kolay erişim', 'OTOMATİK', 'Wİ-Fİ', 'Bağlan', 'BAĞLAN', 'Koruma kapalı', 'Bağlanmak için büyük düğmeye dokunun.', 'Bağlantı özeti', 'KAPALI', 'OPERATÖR', 'Diğer / Bilinmiyor', 'YÖNTEM', 'Otomatik', 'YANIT SÜRESİ', '—', 'SÜRE', '—', 'HIZLI İŞLEMLER', 'En iyisini bul', 'Yöntemleri dener', 'Uygulamalar', 'Hangilerinde çalışsın?', 'Durum', 'Strateji', 'Uygulamalar', 'Ayarlar']
+bulunamadı: ('Hayır, tüm uygulamalar', 'Şimdi değil', 'İzin ver', 'Başla') ['DPI Bypass', 'Engellenen sitelere kolay erişim', 'OTOMATİK', 'Wİ-Fİ', 'Bağlan', 'BAĞLAN', 'Koruma kapalı', 'Bağlanmak için büyük düğmeye dokunun.', 'Bağlantı özeti', 'KAPALI', 'OPERATÖR', 'Diğer / Bilinmiyor', 'YÖNTEM', 'Otomatik', 'YANIT SÜRESİ', '—', 'SÜRE', '—', 'HIZLI İŞLEMLER', 'En iyisini bul', 'Yöntemleri dener', 'Uygulamalar', 'Hangilerinde çalışsın?', 'Durum', 'Strateji', 'Uygulamalar', 'Ayarlar']
+01-acik-durum-kapali 808324 ['DPI Bypass', 'Engellenen sitelere kolay erişim', 'OTOMATİK', 'Wİ-Fİ', 'Bağlan', 'BAĞLAN', 'Koruma kapalı', 'Bağlanmak için büyük düğmeye dokunun.', 'Bağlantı özeti', 'KAPALI', 'OPERATÖR', 'Diğer / Bilinmiyor', 'YÖNTEM', 'Otomatik', 'YANIT SÜRESİ', '—', 'SÜRE', '—', 'HIZLI İŞLEMLER', 'En iyisini bul', 'Yöntemleri dener', 'Uygulamalar', 'Hangilerinde çalışsın?', 'Durum', 'Strateji', 'Uygulamalar', 'Ayarlar']
+    versionName=2.10.2
+
