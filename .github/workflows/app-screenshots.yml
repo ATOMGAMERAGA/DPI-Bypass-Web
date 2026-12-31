@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots10
+  group: shots11
   cancel-in-progress: true
 jobs:
   windows:
@@ -87,7 +87,7 @@ jobs:
       - name: Keep them
         if: always()
         shell: bash
-        run: bash shots-tool/keep.sh edge
+        run: bash shots-tool/keep.sh edge2
   server:
     if: false
     runs-on: ubuntu-latest
