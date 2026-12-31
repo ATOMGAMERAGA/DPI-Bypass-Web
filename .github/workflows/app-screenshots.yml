@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots2
+  group: shots3
   cancel-in-progress: true
 jobs:
   windows:
@@ -26,10 +26,8 @@ jobs:
           gh release download --repo ATOMGAMERAGA/DPI-Bypass-Windows --pattern 'DpiBypass-Setup-*.exe' --dir $env:RUNNER_TEMP
           $setup = (Get-ChildItem $env:RUNNER_TEMP -Filter 'DpiBypass-Setup-*.exe').FullName
           Write-Host $setup
-          # -Wait would also wait for the app that Setup opens at the end.
-          $p = Start-Process $setup '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART' -PassThru
-          [void]$p.WaitForExit(180000); Start-Sleep 5
-          Get-Process DpiBypass* | Stop-Process -Force
+          New-Item -ItemType Directory -Force shots | Out-Null
+          ./shots-tool/setup.ps1 -Setup $setup -Out shots *>&1 | Tee-Object shots/setup-log.txt
       - name: Take the pictures
         shell: pwsh
         timeout-minutes: 8
