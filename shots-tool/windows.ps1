@@ -21,7 +21,7 @@ function Set-Look([string] $Theme) {
     Start-Sleep 3
 }
 function Get-Shot([string] $Name) {
-    [void][Desk]::SetCursorPos(1919, 1079); Start-Sleep -Milliseconds 500
+    [void][Desk]::SetCursorPos(1915, 1075); Start-Sleep -Milliseconds 500
     $rect = New-Object Desk+Rect
     [void][Desk]::DwmGetWindowAttribute($script:window, 9, [ref]$rect, 16)
     $bitmap = New-Object Drawing.Bitmap ($rect.Right - $rect.Left), ($rect.Bottom - $rect.Top)
@@ -50,7 +50,8 @@ function Tour([string] $Prefix) {
     }
 }
 
-Write-Host "resize: $([Desk]::Resize(1920, 1080)); windows: $([Environment]::OSVersion.Version)"
+foreach ($size in @(2560, 1440), @(2048, 1152), @(1920, 1200), @(1920, 1080)) { $done = [Desk]::Resize($size[0], $size[1]); Write-Host "resize $size`: $done"; if ($done -eq 0) { break } }
+Write-Host "windows: $([Environment]::OSVersion.Version)"
 [void][Desk]::SetFlag(0x1043, 0, [IntPtr]1, 3)
 reg.exe add 'HKLM\SOFTWARE\Policies\Microsoft\Windows\OOBE' /v DisablePrivacyExperience /t REG_DWORD /d 1 /f | Out-Null
 Get-Process WWAHost, CloudExperienceHost*, UserOOBEBroker, WebExperienceHostApp -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
@@ -75,7 +76,7 @@ try {
     if ($script:window -eq [IntPtr]::Zero) { throw 'The window never came.' }
     [void][Desk]::SetForegroundWindow($script:window)
     Start-Sleep 4
-    Set-Size 1080 690
+    Set-Size 1080 655
     Get-Shot '01-acik-kapali'
     Click (Find 'Korumayı aç' 'Button')
     $names = @()
@@ -86,8 +87,12 @@ try {
     Tour '03-acik'
     Set-Look 'dark'
     Tour '04-koyu'
+    # Kapatılmadan öldürülürse DNS bu makineye bakar kalır.
+    Click (Find 'Korumayı kapat' 'Button'); Start-Sleep 12
+    Get-Shot '05-koyu-kapali'
 }
 finally {
     Get-Process DpiBypass, DpiBypass.Recovery -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
     $watch | Stop-Process -Force -ErrorAction SilentlyContinue
+    & $App restore-dns | Out-Null; Start-Sleep 5
 }

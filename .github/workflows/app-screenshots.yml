@@ -6,14 +6,14 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots
+  group: shots2
   cancel-in-progress: true
 jobs:
   windows:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, windows-11-arm]
+        os: [windows-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     steps:
@@ -41,6 +41,7 @@ jobs:
         shell: bash
         run: bash shots-tool/keep.sh "${{ matrix.os }}"
   android:
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
