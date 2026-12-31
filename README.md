@@ -1,88 +1,83 @@
-# DPI Bypass — Resmî indirme sitesi
+# DPI Bypass: resmî indirme sitesi
 
-**[dpi.atomland.xyz](https://dpi.atomland.xyz)** · Android, Windows ve Linux için
+**[dpi.atomland.xyz](https://dpi.atomland.xyz)** · Windows, Android ve Linux için
 ücretsiz, açık kaynak DPI Bypass uygulamaları.
 
-Sade açık/koyu tema, telefon ve tablet uyumu, klavyeyle kullanılabilen indirme
-penceresi ve platformlara özel kurulum rehberleri. HTML, CSS ve JavaScript ile
-çalışır; yayına almak için Node, paket kurulumu veya derleme gerekmez.
+HTML, CSS ve JavaScript'ten oluşan statik bir site. Yayına almak için Node, paket
+kurulumu ya da derleme gerekmez; Docker yalnızca `public/` klasörünü sunar.
 
 ## Sayfalar
 
-| Adres | İçerik |
+| Adres | Cevapladığı soru |
 | --- | --- |
-| `/` | Uygulama tanıtımı, platform seçimi ve kısa sorular |
-| `/android/` | Android APK, telefon ve tablet kurulumu |
-| `/windows/` | Windows 10 / 11 kurulumu |
-| `/linux/` | Linux dağıtımları, kurulum komutu ve gereksinimler |
-| `/sinirsiz-paylasim/` | Mobil erişim noktasında paylaşım modu |
+| `/` | DPI Bypass nedir, nereden indirilir? |
+| `/windows/`, `/android/`, `/linux/` | Nasıl kurulur, neyi kapsar, nasıl kaldırılır? |
+| `/discord/` | Discord'a VPN'siz nasıl girilir, yasak kalktı mı? |
+| `/sorun-giderme/` | Discord ya da bir site neden hâlâ açılmıyor? |
+| `/goodbyedpi-alternatifi/` | GoodbyeDPI, SplitWire, Zapret, ByeByeDPI, VPN: hangisi uygun? |
+| `/dpi-nedir/` | DPI nedir, DNS değiştirmek neden yetmiyor? |
+| `/guvenli-mi/` | Güvenli mi, yasal mı, dosya nasıl doğrulanır? |
+| `/ping-dusurme/` | Ping düşürme ne işe yarar, ne yaramaz? |
+| `/sinirsiz-paylasim/` | Vodafone Sınırsız Modu ne yapar, neyi riske atar? |
 
-## Her zaman güncel indirmeler
+## Klasörler
 
-- Android: `ATOMGAMERAGA/DPI-Bypass-Android` deposunun son kararlı APK dosyası.
-  Eski `DPI-Bypass-DC` deposu bu ada taşınmıştır.
-- Windows: `ATOMGAMERAGA/DPI-Bypass-Windows` deposunun son kararlı Setup EXE dosyası.
-- Linux: resmî depodaki güncel `main/install.sh` betiği.
+| Yol | İçerik |
+| --- | --- |
+| `scripts/site/` | Sayfa metinleri (`home`, `apps`, `guides`) ve ortak şablon (`layout`) |
+| `scripts/build-site.mjs` | Metinlerden HTML, 404, sitemap ve robots üretir |
+| `public/` | Yayınlanan her şey. HTML dosyaları üretilir, elle değiştirmeyin |
+| `public/assets/` | CSS, JavaScript, yazı tipleri ve görseller |
 
-İndirme penceresi açıldığında GitHub Releases API sorgulanır; dosya adı veya sürüm
-elle sabitlenmez. Taslak, ön sürüm ve debug dosyaları seçilmez. İstek zaman aşımına
-uğrarsa, API limiti dolarsa veya uygun dosya bulunamazsa düğme resmî
-`releases/latest` sayfasını açar. JavaScript olmadan platform rehberleri ve GitHub
-bağlantıları kullanılabilir.
+## İçerik değiştirmek
 
-## İçeriği düzenlemek
+1. `scripts/site/` içindeki metni düzenleyin. Bilgi değiştiyse o sayfanın `updated`
+   tarihini de değiştirin; sitemap'e ve sayfadaki "Güncelleme" satırına bu tarih yazılır.
+2. Üretin ve denetleyin:
 
-Sayfaların ortak şablonu ve metinleri `scripts/build-site.mjs` içinde tutulur.
-CSS ve tarayıcı davranışları `assets/css/style.css` ve `assets/js/` içindedir.
+   ```bash
+   node scripts/build-site.mjs
+   node --test tests/downloads.test.cjs
+   python3 scripts/check-site.py
+   ```
 
-```powershell
-node scripts/build-site.mjs
-```
+3. Üretilen `public/` dosyalarıyla birlikte `main` dalına gönderin.
 
-Bu komut beş HTML sayfasını, 404 sayfasını, sitemap ve robots dosyalarını üretir.
-Üretilmiş dosyalar Git'e eklenir; Docker sadece bu statik dosyaları sunar.
-CSS/JS değiştiğinde komutu tekrar çalıştırın: içerik hash'i içeren varlık URL'leri,
-eski tarayıcı önbelleğinin yeni tasarımı gizlemesini önler.
+Yerelde bakmak için `python3 -m http.server 4173 --directory public` çalıştırıp
+`http://127.0.0.1:4173` adresini açın.
 
-Sosyal paylaşım görselinin kaynağı `assets/img/social.svg`, yayın dosyası
-`assets/img/social.png` (1200×630) şeklindedir. İsteğe bağlı geliştirme aracı:
-`sharp` kurulu bir ortamda `node scripts/render-social.cjs`.
+CSS ve JavaScript adresleri içerik özeti taşır, bu yüzden değişiklik ziyaretçiye hemen
+ulaşır. Yazı tipi dosyasını değiştirirseniz adını da değiştirin: sunucu onu bir yıl
+önbellekte tutar.
 
-## Yerel önizleme ve kontrol
+Yeni sayfanın paylaşım görseli `scripts/render-images.mjs` ile üretilir. Bu araç
+Chromium, `playwright-core` ve `sharp` ister; komutu dosyanın başında yazar.
 
-```powershell
-python -m http.server 4173 --bind 127.0.0.1
-# http://127.0.0.1:4173
-```
+## İndirmeler
 
-```powershell
-node --test --test-isolation=none tests/downloads.test.cjs
-python scripts/check-site.py
-git diff --check
-```
+- **Windows ve Android:** Düğmeler GitHub'daki `releases/latest` sayfasını gösterir.
+  JavaScript açıksa son kararlı Setup EXE ya da APK dosyası bulunur ve doğrudan iner.
+  Taslak, ön sürüm ve debug dosyaları seçilmez.
+- **Linux:** Komut, resmî deponun `main/install.sh` betiğini kullanır.
 
-Testler cihaz algılamasını, son sürüm dosyası seçimini, bağlantı hatalarını ve
-zaman aşımını doğrular. Site kontrolü tüm iç bağlantıları, dosyaları, sayfa
-başlıklarını, canonical adreslerini, JSON-LD ve sitemap içeriğini doğrular.
+Sürüm numarası sitede hiçbir yerde sabit değildir; yeni sürümde siteyi güncellemek gerekmez.
 
-## SEO ve yayın
+## Arama motorları
 
-Her sayfanın özgün başlığı, açıklaması ve canonical adresi vardır. Platform
-sayfaları `SoftwareApplication` ve `BreadcrumbList` yapılandırılmış verilerini
-içerir. İçerik JavaScript beklemeden HTML içinde okunabilir. Sitemap:
-**https://dpi.atomland.xyz/sitemap.xml**.
+- [Google Search Console](https://search.google.com/search-console) ve
+  [Bing Webmaster Tools](https://www.bing.com/webmasters) hesabına
+  `https://dpi.atomland.xyz/sitemap.xml` adresini ekleyin. DuckDuckGo sonuçlarının
+  büyük bölümünü Bing'den alır.
+- Yayından sonra `node scripts/indexnow.mjs` değişen sayfaları Bing ve Yandex'e bildirir.
+  Anahtarı `public/` içindeki 32 karakterlik `.txt` dosyasıdır; gizli değildir, silmeyin.
+- "Discord yasağı kalktı mı" bölümünü durum değiştikçe güncelleyin. Eski bilgi hem
+  ziyaretçiyi yanıltır hem sıralamayı düşürür.
 
-Google Search Console'da `dpi.atomland.xyz` alan adını doğrulayıp sitemap'i
-gönderin. İndeksleme ve arama performansını oradan takip edebilirsiniz. Sıralama
-garantisi yoktur; yararlı içerik, site performansı ve proje bilinirliği de etkilidir.
+Kimse arama sonuçlarında sıra garantisi veremez.
 
-Nginx bilinmeyen adresleri gerçek HTTP 404 ile yanıtlar. HTML ve sitemap yeniden
-doğrulanır; sürümlenen varlıklar önbelleklenir. Docker / Dokploy kurulumu:
-[DOKPLOY.md](DOKPLOY.md).
+Sunucu kurulumu: [DOKPLOY.md](DOKPLOY.md).
 
-Tasarım ve SEO referansları:
-[NN/g görsel hiyerarşi](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/),
-[web.dev responsive tasarım](https://web.dev/learn/design/),
-[Google SEO başlangıç rehberi](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
+Yazı tipleri: [Archivo](https://github.com/Omnibus-Type/Archivo) ve
+[Red Hat Mono](https://github.com/RedHatOfficial/RedHatFont), SIL Open Font License.
 
-Yapımcı: **Atom Gamer Arda A.G.A** · Lisans: [GPL-3.0](LICENSE).
+Yapan: **Atom Gamer Arda A.G.A** · Lisans: [GPL-3.0](LICENSE).
