@@ -1,0 +1,20 @@
+resize 2560 1440: -2
+resize 2048 1152: -2
+resize 1920 1200: -2
+resize 1920 1080: 0
+windows: 10.0.26100.0
+scale: get 0 (0,0,3) set 0
+01-acik-kapali 1602x973
+after 0 s: DPI Bypass | Durum | _Durum | Korumayı kapat | Koruma açık | Discord ve engelli siteler açılabilir. Bu pencereyi kapatsan da çalışmaya devam eder. | discord.com deneniyor… | Korunan: Engelli siteler ve tarayıcıdaki her site. Değiştir | Korunan: Engelli siteler ve tarayıcıdaki her site | Bir sorun mu var? | Discord ya da bir site hâlâ açılmıyor: Yeniden dene | Açılmayan site listede yok: Site ekle | Telefonumun internetini kullanıyorum: Modu göster | Oyunda ping yüksek: Pingi düşür | Ayrıntılar | Ayrıntılar | Ayrıntılar | Scroll Up | Scroll Down | Neler korunsun | _Neler korunsun | Siteler | _Siteler | Yöntem | _Yöntem | Ayarlar | _Ayarlar | Günlük | _Günlük | Sürüm 1.1.0.346  · VPN değildir, trafiğin başka yere gitmez | Çıkış | _Çıkış
+02-acik-koruma 1602x973
+03-acik-neler-korunsun 1602x973
+03-acik-siteler 1602x973
+03-acik-yontem 1602x973
+03-acik-ayarlar 1602x973
+03-acik-durum 1602x973
+04-koyu-neler-korunsun 1602x973
+04-koyu-siteler 1602x973
+04-koyu-yontem 1602x973
+04-koyu-ayarlar 1602x973
+04-koyu-durum 1602x973
+05-koyu-kapali 1602x973
