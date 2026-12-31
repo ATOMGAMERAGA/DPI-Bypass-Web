@@ -1,0 +1,4 @@
+resize: 0 scale: get 0 (0,0,3) set 0
+kur-1 760x470
+kur-2 760x470
+kur-3 760x470
