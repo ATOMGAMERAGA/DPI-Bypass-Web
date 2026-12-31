@@ -1,0 +1,125 @@
+resize: 0 scale: get 0 (0,0,3) set 0
+edge-1
+edge-2
+edge-3
+bas: Sakla  ControlType.MenuItem  1539,338,381,48
+edge-4
+   ControlType.Button | Simge Durumuna Küçült
+   ControlType.Button | Ekranı Kapla
+   ControlType.Button | Kapat
+   ControlType.Button | Geri
+   ControlType.Button | Yenile
+   ControlType.Button | Site bilgilerini görüntüle
+   ControlType.Button | Bu sayfayı sık kullanılanlara ekle (Ctrl+D)
+   ControlType.Button | Sık Kullanılanlar
+   ControlType.Button | İndirmeler, dosya uyarısı
+   ControlType.Button | Profil 1 Profili, Lütfen oturum açın
+   ControlType.Button | Ayarlar ve daha fazlası (Alt+F)
+   ControlType.Button | Sohbet et
+   ControlType.Text | Hızlı erişim için sık kullanılanlarınızı sık kullanılanlar çubuğunda buraya yerleştirin.
+   ControlType.Hyperlink | Sık kullanılanları şimdi yönetin
+   ControlType.Text | User-agent: *
+Allow: /
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+
+   ControlType.Button | Sekme ara
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Button | Kapat
+   ControlType.Text | Açmadan önce DpiBypass-Setup-1.1.0.346.exe dosyasının güvenilir olduğundan emin olun
+   ControlType.Text | Dosya yaygın olarak indirilmediğinden Microsoft Defender SmartScreen bu dosyanın güvenli olup olmadığı doğrulayamadı. Açmadan önce indirdiğiniz dosyanın veya kaynağının güvenli olduğundan emin olun.
+   ControlType.Text | Ad: DpiBypass-Setup-1.1.0.346.exe
+   ControlType.Text | Yayımcı: Bilinmiyor
+   ControlType.Hyperlink | Bu uygulamayı güvenli olarak bildir
+   ControlType.Hyperlink | Microsoft Defender SmartScreen hakkında daha fazla bilgi edinin
+   ControlType.Button | İptal
+   ControlType.Button | Sil Open menu
+   ControlType.Button | Open menu
+yok: ^Daha fazla göster|^Daha fazlasını göster|^Diğer$
+   ControlType.Pane | dpi.atomland.xyz/robots.txt - Microsoft Edge
+   ControlType.Button | Simge Durumuna Küçült
+   ControlType.Button | Ekranı Kapla
+   ControlType.Button | Kapat
+   ControlType.ToolBar | Uygulama çubuğu
+   ControlType.Button | Geri
+   ControlType.Button | Yenile
+   ControlType.Button | Site bilgilerini görüntüle
+   ControlType.Edit | Adres ve arama çubuğu
+   ControlType.Button | Bu sayfayı sık kullanılanlara ekle (Ctrl+D)
+   ControlType.Button | Sık Kullanılanlar
+   ControlType.Button | İndirmeler, dosya uyarısı
+   ControlType.Button | Profil 1 Profili, Lütfen oturum açın
+   ControlType.Button | Ayarlar ve daha fazlası (Alt+F)
+   ControlType.Button | Sohbet et
+   ControlType.Text | Hızlı erişim için sık kullanılanlarınızı sık kullanılanlar çubuğunda buraya yerleştirin.
+   ControlType.Hyperlink | Sık kullanılanları şimdi yönetin
+   ControlType.Text | User-agent: *
+Allow: /
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+
+   ControlType.Tab | Sekme çubuğu
+   ControlType.Button | Sekme ara
+   ControlType.TabItem | dpi.atomland.xyz/robots.txt - Bellek kullanımı - 19,5 MB
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Window | İndirmeler
+   ControlType.Document | İndirmeler
+   ControlType.Window | Açmadan önce DpiBypass-Setup-1.1.0.346.exe dosyasının güvenilir olduğundan emin olun
+   ControlType.Button | Kapat
+   ControlType.Text | Açmadan önce DpiBypass-Setup-1.1.0.346.exe dosyasının güvenilir olduğundan emin olun
+   ControlType.Text | Dosya yaygın olarak indirilmediğinden Microsoft Defender SmartScreen bu dosyanın güvenli olup olmadığı doğrulayamadı. Açmadan önce indirdiğiniz dosyanın veya kaynağının güvenli olduğundan emin olun.
+   ControlType.Text | Ad: DpiBypass-Setup-1.1.0.346.exe
+   ControlType.Text | Yayımcı: Bilinmiyor
+   ControlType.Hyperlink | Bu uygulamayı güvenli olarak bildir
+   ControlType.Hyperlink | Microsoft Defender SmartScreen hakkında daha fazla bilgi edinin
+   ControlType.Button | İptal
+   ControlType.Button | Sil Open menu
+   ControlType.Group | Sil
+   ControlType.Button | Open menu
+edge-5-yok
+yok: ^Yine de sakla|^Yine de
+   ControlType.Pane | dpi.atomland.xyz/robots.txt - Microsoft Edge
+   ControlType.Button | Simge Durumuna Küçült
+   ControlType.Button | Ekranı Kapla
+   ControlType.Button | Kapat
+   ControlType.ToolBar | Uygulama çubuğu
+   ControlType.Button | Geri
+   ControlType.Button | Yenile
+   ControlType.Button | Site bilgilerini görüntüle
+   ControlType.Edit | Adres ve arama çubuğu
+   ControlType.Button | Bu sayfayı sık kullanılanlara ekle (Ctrl+D)
+   ControlType.Button | Sık Kullanılanlar
+   ControlType.Button | İndirmeler, dosya uyarısı
+   ControlType.Button | Profil 1 Profili, Lütfen oturum açın
+   ControlType.Button | Ayarlar ve daha fazlası (Alt+F)
+   ControlType.Button | Sohbet et
+   ControlType.Text | Hızlı erişim için sık kullanılanlarınızı sık kullanılanlar çubuğunda buraya yerleştirin.
+   ControlType.Hyperlink | Sık kullanılanları şimdi yönetin
+   ControlType.Text | User-agent: *
+Allow: /
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+
+   ControlType.Tab | Sekme çubuğu
+   ControlType.Button | Sekme ara
+   ControlType.TabItem | dpi.atomland.xyz/robots.txt - Bellek kullanımı - 19,5 MB
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Window | İndirmeler
+   ControlType.Document | İndirmeler
+   ControlType.Window | Açmadan önce DpiBypass-Setup-1.1.0.346.exe dosyasının güvenilir olduğundan emin olun
+   ControlType.Button | Kapat
+   ControlType.Text | Açmadan önce DpiBypass-Setup-1.1.0.346.exe dosyasının güvenilir olduğundan emin olun
+   ControlType.Text | Dosya yaygın olarak indirilmediğinden Microsoft Defender SmartScreen bu dosyanın güvenli olup olmadığı doğrulayamadı. Açmadan önce indirdiğiniz dosyanın veya kaynağının güvenli olduğundan emin olun.
+   ControlType.Text | Ad: DpiBypass-Setup-1.1.0.346.exe
+   ControlType.Text | Yayımcı: Bilinmiyor
+   ControlType.Hyperlink | Bu uygulamayı güvenli olarak bildir
+   ControlType.Hyperlink | Microsoft Defender SmartScreen hakkında daha fazla bilgi edinin
+   ControlType.Button | İptal
+   ControlType.Button | Sil Open menu
+   ControlType.Group | Sil
+   ControlType.Button | Open menu
+edge-6-yok
+edge-7
