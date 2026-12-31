@@ -1,0 +1,53 @@
+sha256:75958a78bed0071c728825cf8d217a49b6c3780be14482d0c25316c772b73027
+cec9ddac1ffcb89e426c5a89284a55ff5afd7a1b5c12682ee16edade030d3fe9
+== açılışta
+HTTP/1.1 302 Moved Temporarily
+Location: https://github.com/ATOMGAMERAGA/DPI-Bypass-Windows/releases/download/v1.1.0.346/DpiBypass-Setup-1.1.0.346.exe
+{"windows":{"url":"https://github.com/ATOMGAMERAGA/DPI-Bypass-Windows/releases/download/v1.1.0.346/DpiBypass-Setup-1.1.0.346.exe","version":"1.1.0.346"},"android":{"url":"https://github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/download/v2.10.2/DPIBypass-2.10.2.apk","version":"2.10.2"}}
+== 2 s sonra
+{"windows":{"url":"https://github.com/ATOMGAMERAGA/DPI-Bypass-Windows/releases/download/v1.1.0.346/DpiBypass-Setup-1.1.0.346.exe","version":"1.1.0.346"},"android":{"url":"https://github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/download/v2.10.2/DPIBypass-2.10.2.apk","version":"2.10.2"}}
+HTTP/1.1 302 Moved Temporarily
+Location: https://github.com/ATOMGAMERAGA/DPI-Bypass-Windows/releases/download/v1.1.0.346/DpiBypass-Setup-1.1.0.346.exe
+Cache-Control: no-cache
+HTTP/2 200 
+content-disposition: attachment; filename=DpiBypass-Setup-1.1.0.346.exe
+content-length: 83874544
+HTTP/1.1 302 Moved Temporarily
+Location: https://github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/download/v2.10.2/DPIBypass-2.10.2.apk
+Cache-Control: no-cache
+HTTP/2 200 
+content-disposition: attachment; filename=DPIBypass-2.10.2.apk
+content-length: 24318238
+HTTP/1.1 301 Moved Permanently
+Location: /windows/
+User-agent: *
+Allow: /
+Disallow: /indir/
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "GET /surum.json HTTP/1.1" 200 291 "-" "curl/8.18.0" "-"
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "GET /surum.json HTTP/1.1" 200 291 "-" "curl/8.18.0" "-"
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "HEAD /indir/windows HTTP/1.1" 302 0 "-" "curl/8.18.0" "-"
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "HEAD /indir/windows HTTP/1.1" 302 0 "-" "curl/8.18.0" "-"
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "HEAD /indir/android HTTP/1.1" 302 0 "-" "curl/8.18.0" "-"
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "HEAD /indir/android HTTP/1.1" 302 0 "-" "curl/8.18.0" "-"
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "HEAD /windows HTTP/1.1" 301 0 "-" "curl/8.18.0" "-"
+172.17.0.1 - - [31/Dec/2026:23:12:32 +0000] "GET /robots.txt HTTP/1.1" 200 88 "-" "curl/8.18.0" "-"
+starting
+== canlı site
+/ 200 text/html; charset=utf-8 0.807892s sertifika:0
+/robots.txt 200 text/plain; charset=utf-8 0.653991s sertifika:0
+/sitemap.xml 200 text/xml; charset=utf-8 0.671377s sertifika:0
+/windows/ 200 text/html; charset=utf-8 0.859614s sertifika:0
+/healthz 200 text/plain; charset=utf-8 0.651253s sertifika:0
+HTTP/1.1 308 Permanent Redirect
+Location: https://dpi.atomland.xyz/
+issuer=C=US, O=Let's Encrypt, CN=YR2
+subject=CN=dpi.atomland.xyz
+notBefore=Dec 31 21:09:45 2026 GMT
+notAfter=Mar 31 21:09:44 2027 GMT
+User-agent: *
+Allow: /
+
+Sitemap: https://dpi.atomland.xyz/sitemap.xml
+11
