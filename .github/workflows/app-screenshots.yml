@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots8
+  group: shots9
   cancel-in-progress: true
 jobs:
   windows:
@@ -35,7 +35,6 @@ jobs:
         shell: bash
         run: bash shots-tool/keep.sh "${{ matrix.os }}"
   android:
-    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -66,8 +65,9 @@ jobs:
           timeout 900 python3 -u shots-tool/android.py "$(ls "$RUNNER_TEMP"/DPIBypass-*.apk | head -1)" shots 2>&1 | tee shots/log.txt
       - name: Keep them
         if: always()
-        run: bash shots-tool/keep.sh android
+        run: bash shots-tool/keep.sh android2
   warnings:
+    if: false
     runs-on: windows-latest
     timeout-minutes: 30
     steps:

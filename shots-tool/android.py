@@ -85,22 +85,27 @@ sh('am set-debug-app --persistent com.android.chrome')
 sh(f"am start -a android.intent.action.VIEW -d '{URL}' -p com.android.chrome")
 time.sleep(8)
 order = ['Kabul et ve devam et', 'Hesap olmadan kullan', 'Hayır, teşekkürler', 'Yine de indir', 'İndir', 'Dosyayı aç', 'Aç',
-         'Bu kaynaktan izin ver', 'Ayarlar', 'Yükle', 'Yine de yükle', 'İzin ver', 'Tamam', 'Anladım']
+         'Bu kaynaktan izin ver', 'Yükle', 'Ayarlar', 'Yine de yükle', 'İzin ver', 'Tamam', 'Anladım']
 seen, allowed = {}, False
 for step in range(40):
     now = words(nodes())
     if any('Kuruluma başla' in w for w in now):
-        break
+        print('uygulama açıldı'); break
     key = '|'.join(now)
     if key not in seen:
         shot(f'kur-{step:02d}')
     seen[key] = seen.get(key, 0) + 1
     label = next((l for l in order if l in now and not (l == 'Ayarlar' and allowed)), None)
     if label == 'Bu kaynaktan izin ver':
-        tap(label, exact=True, wait=1.5, tries=1)
+        tap(label, exact=True, wait=0.4, tries=1)
         allowed = True
         shot('kur-izin-acik')
-        sh('input keyevent BACK')
+        for _ in range(5):
+            time.sleep(1.5)
+            if 'Yükle' in words(nodes()):
+                break
+        else:
+            sh('input keyevent BACK')
     elif label:
         print('bas:', label)
         tap(label, exact=True, wait=1.5, tries=1)
@@ -118,35 +123,5 @@ for step in range(6):
     shot(f'sihirbaz-{step}')
     if not tap('Hayır, tüm uygulamalar', 'Şimdi değil', 'İzin ver', 'Başla', exact=True, tries=1):
         break
-time.sleep(1)
 shot('01-acik-durum-kapali')
-tabs = ('Durum', 'Strateji', 'Uygulamalar', 'Ayarlar')
-
-
-def tour(prefix):
-    for tab in tabs:
-        tap(tab, exact=True, wait=2)
-        shot(f'{prefix}-{tab.lower()}')
-    tap('Durum', exact=True, wait=2)
-
-
-tour('02-acik-kapali')
-sh('cmd uimode night yes'); time.sleep(4)
-tour('03-koyu-kapali')
-sh('cmd uimode night no'); time.sleep(4)
-# Büyük düğme: açıklaması "Bağlan" ile başlar.
-if not tap('Bağlan', wait=3):
-    sh('input tap 540 1000'); time.sleep(3)
-shot('04-izin')
-tap('Tamam', 'OK', exact=True, wait=2)
-for i in range(40):
-    now = words(nodes())
-    if any(w.startswith('Bağlandı') for w in now):
-        break
-    time.sleep(3)
-time.sleep(4)
-shot('05-acik-bagli')
-tour('06-acik-bagli')
-sh('cmd uimode night yes'); time.sleep(4)
-tour('07-koyu-bagli')
 print(sh(f'dumpsys package {APP} | grep versionName'))
