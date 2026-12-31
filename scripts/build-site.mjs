@@ -34,6 +34,7 @@ ${pages.map(page => `  <url><loc>${site}${page.route}</loc><lastmod>${page.updat
 `);
 write('robots.txt', `User-agent: *
 Allow: /
+Disallow: /indir/
 
 Sitemap: ${site}/sitemap.xml
 `);

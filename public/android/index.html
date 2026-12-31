@@ -21,11 +21,11 @@
 <meta property="og:image:alt" content="DPI Bypass Android">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/archivo-tr.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=18019aecfe">
+<link rel="stylesheet" href="/assets/css/style.css?v=4fdbf0f11b">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<script>(function(d){d.className='js';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
+<script>(function(d){var u=navigator.userAgent;d.className='js';d.dataset.os=/Android/i.test(u)?'android':/iPhone|iPad|iPod|Mac|CrOS/i.test(u)?'yok':/Linux|X11/i.test(u)?'linux':'windows';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://dpi.atomland.xyz/android/#uygulama","name":"DPI Bypass Android","url":"https://dpi.atomland.xyz/android/","description":"DPI Bypass Android APK’sının son sürümünü indirin. Root gerekmez. Android 8.0 ve üzeri telefon ve tabletlerde kurulum, yerel VPN izni ve uygulama seçimi.","inLanguage":"tr","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 8.0 ve üzeri","isAccessibleForFree":true,"downloadUrl":"https://github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/latest","image":"https://dpi.atomland.xyz/assets/img/logo-512.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"author":{"@type":"Person","@id":"https://dpi.atomland.xyz/#yapimci","name":"Atom Gamer Arda A.G.A","url":"https://github.com/ATOMGAMERAGA"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DPI Bypass","item":"https://dpi.atomland.xyz/"},{"@type":"ListItem","position":2,"name":"Android","item":"https://dpi.atomland.xyz/android/"}]}]}</script>
 </head>
 <body data-page="android">
@@ -40,17 +40,16 @@
 <main id="icerik" class="wrap guide">
 <header class="guide-head"><nav class="crumbs" aria-label="Konum"><a href="/">DPI Bypass</a><span aria-hidden="true">/</span><span aria-current="page">Android</span></nav>
 <h1>DPI Bypass Android</h1>
-<div class="lead"><p>Discord’u ve engelli siteleri telefonunuzda ya da tabletinizde root olmadan açar. Ana ekrandaki büyük düğmeye dokunursunuz, yöntemi uygulama arar.</p></div>
-<div class="dl-one" id="indir"><a class="btn btn-l" data-release="android" href="https://github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/latest"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M12 4v11m-4.500-4.500L12 15l4.500-4.500M5 20h14"/></svg><span>APK indir</span></a>
-<p class="dl-note" data-dl-note role="status">Açılan sayfada <b>.apk</b> ile biten dosyayı seçin.</p></div>
-<p class="byline">Güncelleme: <time datetime="2027-01-01">1 Ocak 2027</time></p></header>
-<div class="guide-grid"><aside class="toc"><details open><summary>Bu sayfada</summary><ol><li><a href="#kurulum">Kurulum</a></li><li><a href="#vpn-izni">Neden VPN izni istiyor?</a></li><li><a href="#uygulamalar">Hangi uygulamaları kapsasın?</a></li><li><a href="#vpn-tuneli">VPN’inizle birlikte kullanmak</a></li><li><a href="#kolayliklar">İşinize yarayabilecekler</a></li><li><a href="#guncelleme">Güncelleme</a></li><li><a href="#sorular">Sık sorulanlar</a></li></ol></details><script>if(matchMedia('(max-width:959px)').matches)document.querySelector('.toc details').open=false</script></aside>
+<div class="lead"><p>Discord’u ve engelli siteleri telefonunuzda VPN’siz açan ücretsiz uygulama. Android 8.0 ve üzerinde çalışır, root gerekmez.</p></div>
+<div class="dl-one" id="indir" data-dl="android"><a class="btn btn-l" data-release="android" href="/indir/android" rel="nofollow"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M12 4v11m-4.500-4.500L12 15l4.500-4.500M5 20h14"/></svg><span>Android için indir</span></a>
+<p class="dl-note" data-dl-note role="status">Ücretsiz. Android 8.0 ve üzeri içindir.</p>
+<p class="tip wrong on-windows">Şu an bilgisayardasınız. Bu dosya yalnızca Android telefon ve tablette açılır. <a href="/windows/#indir">Bilgisayar için olan burada</a>.</p><p class="tip wrong on-yok">iPhone, iPad ve Mac’te çalışan bir sürüm yok.</p>
+<p class="tip" data-inapp hidden>Bu sayfa başka bir uygulamanın içinde açılmış. Dosya inmezse köşedeki <b>⋮</b> düğmesine, sonra <b>Tarayıcıda aç</b> yazısına dokunun.</p></div>
+</header>
+<section class="walk-box" aria-labelledby="kurulum"><h2 id="kurulum">İndirdikten sonra ne yapacaksınız?</h2>
+<ol class="walk"><li><div class="walk-text"><h3>İnen dosyaya dokunun</h3><p>İndirme bitince ekranda çıkan <b>Aç</b> yazısına dokunun.</p></div><figure class="shot phone"><img src="/assets/img/uygulama/android-indi.webp" width="1080" height="2400" loading="lazy" decoding="async" alt="x"></figure></li><li><div class="walk-text"><h3>Kuruluma izin verin</h3><p>…</p></div><figure class="shot phone"><img src="/assets/img/uygulama/android-izin.webp" width="1080" height="2400" loading="lazy" decoding="async" alt="x"></figure></li><li><div class="walk-text"><h3>“Yükle” deyin</h3><p>…</p></div><figure class="shot phone"><img src="/assets/img/uygulama/android-yukle.webp" width="1080" height="2400" loading="lazy" decoding="async" alt="x"></figure></li><li><div class="walk-text"><h3>Büyük düğmeye dokunun</h3><p>…</p></div><figure class="shot phone"><img src="/assets/img/uygulama/android-bagli.webp" width="1080" height="2400" loading="lazy" decoding="async" alt="x"></figure></li></ol></section><p class="byline">Güncelleme: <time datetime="2027-01-01">1 Ocak 2027</time></p>
+<div class="guide-grid"><aside class="toc"><details open><summary>Bu sayfada</summary><ol><li><a href="#vpn-izni">Neden VPN izni istiyor?</a></li><li><a href="#uygulamalar">Hangi uygulamaları kapsasın?</a></li><li><a href="#vpn-tuneli">VPN’inizle birlikte kullanmak</a></li><li><a href="#kolayliklar">İşinize yarayabilecekler</a></li><li><a href="#guncelleme">Güncelleme</a></li><li><a href="#sorular">Sık sorulanlar</a></li></ol></details><script>if(matchMedia('(max-width:959px)').matches)document.querySelector('.toc details').open=false</script></aside>
 <article class="prose">
-<h2 id="kurulum">Kurulum</h2>
-<ol class="steps"><li><h3>APK dosyasını indirin</h3><p>Düğme en yeni kararlı sürümü getirir. Dosya telefonun <b>İndirilenler</b> klasörüne iner.</p></li>
-<li><h3>Dosyayı açıp kurun</h3><p>Android ilk seferde “bu kaynaktan yüklemeye izin ver” diye sorar. İzni, dosyayı açtığınız uygulamaya (tarayıcı ya da dosya yöneticisi) verirsiniz. Kurduktan sonra bu izni kapatabilirsiniz.</p></li>
-<li><h3>Kapsamı seçin</h3><p>Telefonda Discord varsa uygulama yalnızca Discord için çalışmak isteyip istemediğinizi sorar. Bunu sonra <b>Uygulamalar</b> sekmesinden değiştirebilirsiniz.</p></li>
-<li><h3>Bağlanın</h3><p>Büyük düğmeye dokunun ve Android’in VPN bağlantısı isteğini onaylayın. <b>Bağlandı</b> yazınca Discord’u kapatıp yeniden açın.</p></li></ol>
 <h2 id="vpn-izni">Neden VPN izni istiyor?</h2>
 <p>Root olmayan bir telefonda uygulamaların trafiğine dokunmanın yolu, Android’in VPN arayüzünü kullanmaktır. DPI Bypass bu arayüzü telefonun <em>içinde</em> bir tünel açmak için kullanır. Trafiğiniz uzaktaki bir VPN sunucusuna gitmez, IP adresiniz değişmez.</p>
 <p>Android aynı anda tek bir VPN uygulamasına izin verir. Başka bir VPN açıksa DPI Bypass’ı açtığınızda o kapanır.</p>
@@ -77,7 +76,7 @@
 <p class="foot-note">DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.</p>
 </div></footer>
 <div class="toast" data-toast role="status" aria-live="polite"></div>
-<script src="/assets/js/downloads.js?v=18019aecfe" defer></script>
-<script src="/assets/js/app.js?v=18019aecfe" defer></script>
+<script src="/assets/js/downloads.js?v=4fdbf0f11b" defer></script>
+<script src="/assets/js/app.js?v=4fdbf0f11b" defer></script>
 </body>
 </html>

@@ -112,7 +112,7 @@ ${page.noindex ? '' : `<meta property="og:locale" content="tr_TR">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<script>(function(d){d.className='js';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
+<script>(function(d){var u=navigator.userAgent;d.className='js';d.dataset.os=/Android/i.test(u)?'android':/iPhone|iPad|iPod|Mac|CrOS/i.test(u)?'yok':/Linux|X11/i.test(u)?'linux':'windows';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
 ${schema(page)}
 </head>`;
 }
@@ -142,24 +142,46 @@ ${col('Destek', [['/sorun-giderme/', 'Sorun giderme'], ['/guvenli-mi/', 'Güvenl
 </div></footer>`;
 }
 
-/** Bölünmüş paket gibi duran üçlü indirme çubuğu. JS yoksa üç bağlantı da çalışır. */
+/** Cihazın kendi düğmesi büyük, diğerleri altında küçük durur. JS yoksa üçü de görünür ve çalışır. */
 export function downloads() {
-  const seg = (id, href, small) => `<a class="dl-seg" data-os="${id}"${id === 'linux' ? '' : ` data-release="${id}"`} href="${href}">${icon(id)}<span><b>${platforms[id].name}</b><small>${small}</small></span></a>`;
-  return `<div class="dl" id="indir"><div class="dl-bar">${seg('windows', latest('windows'), '10 ve 11 · EXE')}${seg('android', latest('android'), '8.0 ve üzeri · APK')}${seg('linux', '/linux/#kurulum', 'Tek komutla kurulum')}</div>
-<p class="dl-note" data-dl-note role="status">Ücretsiz. Dosyalar doğrudan projenin GitHub sayfasından iner.</p></div>`;
+  const one = (id, href, small) => `<a class="go-to" data-os="${id}"${id === 'linux' ? '' : ` data-start="${id}"`} href="${href}">${icon(id)}<span><b>${platforms[id].name} için indir</b><small>${small}</small></span></a>`;
+  return `<div class="go" id="indir"><p class="go-none">iPhone, iPad ve Mac için uygulama yok. Windows bilgisayarınız ya da Android telefonunuz varsa o cihazda bu sayfayı açın.</p>
+<div class="go-list">${one('windows', '/windows/#indir', 'Windows 10 ve 11')}${one('android', '/android/#indir', 'Android telefon ve tablet')}${one('linux', '/linux/#kurulum', 'Ubuntu, Fedora, Arch…')}</div>
+${inApp}</div>`;
 }
 
-/** Tek platformun indirme düğmesi. Bağlantı JS olmadan GitHub'daki son sürüm sayfasıdır. */
+/* TikTok, Instagram gibi uygulamaların içindeki tarayıcılar dosya indiremez. app.js gerektiğinde açar. */
+const inApp = '<p class="tip" data-inapp hidden>Bu sayfa başka bir uygulamanın içinde açılmış. Dosya inmezse köşedeki <b>⋮</b> düğmesine, sonra <b>Tarayıcıda aç</b> yazısına dokunun.</p>';
+
+const wrong = {
+  windows: `<p class="tip wrong on-android">Şu an telefondasınız. Bu dosya yalnızca Windows bilgisayarda açılır. <a href="/android/#indir">Telefon için olan burada</a>.</p>`,
+  android: `<p class="tip wrong on-windows">Şu an bilgisayardasınız. Bu dosya yalnızca Android telefon ve tablette açılır. <a href="/windows/#indir">Bilgisayar için olan burada</a>.</p>`
+};
+
+/** Tek platformun indirme düğmesi. /indir/… adresi sunucuda son sürümün dosyasına yönlenir, JS gerekmez. */
 export function download(id) {
-  return `<div class="dl-one" id="indir"><a class="btn btn-l" data-release="${id}" href="${latest(id)}">${icon('download')}<span>${platforms[id].file} indir</span></a>
-<p class="dl-note" data-dl-note role="status">${id === 'windows' ? 'Açılan sayfada <b>DpiBypass-Setup</b> ile başlayan dosyayı seçin.' : 'Açılan sayfada <b>.apk</b> ile biten dosyayı seçin.'}</p></div>`;
+  return `<div class="dl-one" id="indir" data-dl="${id}"><a class="btn btn-l" data-release="${id}" href="/indir/${id}" rel="nofollow">${icon('download')}<span>${platforms[id].name} için indir</span></a>
+<p class="dl-note" data-dl-note role="status">Ücretsiz. ${id === 'windows' ? 'Windows 10 ve 11 içindir.' : 'Android 8.0 ve üzeri içindir.'}</p>
+${wrong[id]}<p class="tip wrong on-yok">iPhone, iPad ve Mac’te çalışan bir sürüm yok.</p>
+${id === 'android' ? inApp : ''}</div>`;
 }
+
+const picture = ({ src, alt, w, h, small, dark }) => {
+  const img = (tone, text) => `<img${dark ? ` class="on-${tone}"` : ''} src="/assets/img/uygulama/${src}${tone === 'dark' ? '-koyu' : ''}.webp"${small ? ` srcset="/assets/img/uygulama/${src}${tone === 'dark' ? '-koyu' : ''}-${small}.webp ${small}w, /assets/img/uygulama/${src}${tone === 'dark' ? '-koyu' : ''}.webp ${w}w" sizes="(min-width: 960px) 560px, 92vw"` : ''} width="${w}" height="${h}" loading="lazy" decoding="async" alt="${text}">`;
+  return img('light', alt) + (dark ? img('dark', alt) : '');
+};
+export const shot = (image, caption = '', cls = '') => `<figure class="shot ${cls}">${picture(image)}${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
+
+/** Resimli adımlar: her adımda basılacak tek şey. */
+export const walk = steps => `<ol class="walk">${steps.map(([title, text, media = '']) => `<li><div class="walk-text"><h3>${title}</h3>${text}</div>${media}</li>`).join('')}</ol>`;
 
 export const faq = items => `<div class="faq">${items.map(([q, a]) => `<details><summary><h3>${q}</h3></summary><div>${a}</div></details>`).join('')}</div>`;
 
 export const table = (caption, headRow, rows, cls = '') => `<div class="table ${cls}" tabindex="0" role="region" aria-label="${caption}"><table><caption>${caption}</caption><thead><tr>${headRow.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i ? `<td data-label="${headRow[i]}">${c}</td>` : `<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 export const next = items => `<nav class="next" aria-label="Sıradaki okumalar"><h2>Buradan devam edin</h2><ul>${items.map(([h, t, d]) => `<li><a href="${h}">${t}</a><p>${d}</p></li>`).join('')}</ul></nav>`;
+
+const byline = page => `<p class="byline">Güncelleme: <time datetime="${page.updated}">${trDate(page.updated)}</time></p>`;
 
 /** Rehber düzeni: gövdedeki <h2 id="…"> başlıklarından içindekiler listesi çıkarır. */
 export function guide(page) {
@@ -169,7 +191,8 @@ export function guide(page) {
 <h1>${page.h1}</h1>
 <div class="lead">${page.lead}</div>
 ${page.hero ?? ''}
-<p class="byline">Güncelleme: <time datetime="${page.updated}">${trDate(page.updated)}</time></p></header>
+${page.walk ? '' : byline(page)}</header>
+${page.walk ? `<section class="walk-box" aria-labelledby="kurulum">${page.walk}</section>${byline(page)}` : ''}
 <div class="guide-grid"><aside class="toc"><details open><summary>Bu sayfada</summary><ol>${toc}</ol></details><script>if(matchMedia('(max-width:959px)').matches)document.querySelector('.toc details').open=false</script></aside>
 <article class="prose">${page.body}
 ${page.next ? next(page.next) : ''}</article></div>

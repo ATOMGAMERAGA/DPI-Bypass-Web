@@ -1,29 +1,47 @@
-import { download, code, ext, faq, table, repo, latest, linuxInstall, linuxRemove, windowsInstall } from './layout.mjs';
+import { download, code, ext, faq, table, repo, latest, linuxInstall, linuxRemove, windowsInstall, shot, walk } from './layout.mjs';
+import { pictures } from './pictures.mjs';
 
 const updated = '2027-01-01';
+
+const windowsWalk = `<h2 id="kurulum">İndirdikten sonra ne yapacaksınız?</h2>
+${walk([
+  ['İnen dosyayı açın', '<p>Klavyede <kbd>Ctrl</kbd> ve <kbd>J</kbd> tuşlarına birlikte basın. İndirdikleriniz açılır. Adı <b>DpiBypass-Setup</b> ile başlayan dosyaya tıklayın.</p>', shot(pictures.browser)],
+  ['Uyarı çıkarsa “Ek bilgi”ye basın', '<p>Mavi bir pencere çıkabilir. Önce <b>Ek bilgi</b> yazısına, sonra <b>Yine de çalıştır</b> düğmesine basın.</p><p>Windows ardından bir kez daha sorar. <b>Evet</b> deyin.</p><p class="small">Uyarı, programın ücretli dijital imzası olmadığı için çıkar. Dosyanın zararlı olduğunu söylemez, güvenli olduğunu da söylemez. Yalnızca bu siteden indirdiğiniz dosyada devam edin. Emin değilseniz önce <a href="/guvenli-mi/#dogrulama">gerçek dosya olduğunu doğrulayın</a>.</p>', shot(pictures.windowsWarning)],
+  ['“Kur” düğmesine basın', '<p>Kutuları olduğu gibi bırakın, başka bir şey seçmeniz gerekmez. Yüzde yazısı 100 olana kadar bekleyin.</p>', shot(pictures.windowsSetup)],
+  ['“Uygulamayı aç” düğmesine basın', '<p>Kurulum bitince <b>Her şey hazır</b> yazar. Mavi düğmeye basınca program açılır.</p>', shot(pictures.windowsDone)],
+  ['Büyük yuvarlak düğmeye basın', '<p>Windows izin sorarsa <b>Evet</b> deyin. Program çalışan yolu kendisi arar, biraz bekleyin. Yeşil <b>Koruma açık</b> yazısını görünce hazırsınız.</p><p>Discord önceden açıksa tamamen kapatıp yeniden açın: saatin yanındaki <b>^</b> okuna basın, Discord simgesine sağ tıklayın, <b>Discord’dan çık</b> deyin.</p>', shot(pictures.windowsOn)]
+])}
+<h3>Takıldığınız yer</h3>
+${faq([
+  ['“Yine de çalıştır” yazısı yok', '<p>Windows 11’deki <b>Akıllı Uygulama Denetimi</b> açıksa imzasız programların hiçbirine izin vermez, tek programa izin verme seçeneği de yoktur. <b>Windows Güvenliği → Uygulama ve tarayıcı denetimi</b> bölümünden kapatılabilir. Bu, bütün programlar için bir korumayı kapatmak demektir. İstemiyorsanız bu bilgisayara kurmayın.</p>'],
+  ['Kurdum ama programı bulamıyorum', '<p>Klavyedeki Windows tuşuna basın, <b>DPI Bypass</b> yazın ve Enter’a basın. Program zaten açıksa simgesi saatin yanındaki <b>^</b> okunun altındadır.</p>'],
+  ['Koruma açık ama Discord açılmıyor', '<p>Discord’dan tamamen çıkıp yeniden açın. Olmazsa programın ana ekranındaki <b>Yeniden dene</b> yazısına basın. <a href="/sorun-giderme/">Diğer çözümler</a></p>']
+])}`;
+
+const androidWalk = `<h2 id="kurulum">İndirdikten sonra ne yapacaksınız?</h2>
+${walk([
+  ['İnen dosyaya dokunun', '<p>İndirme bitince ekranda çıkan <b>Aç</b> yazısına dokunun.</p>', shot(pictures.androidOpen, '', 'phone')],
+  ['Kuruluma izin verin', '<p>…</p>', shot(pictures.androidAllow, '', 'phone')],
+  ['“Yükle” deyin', '<p>…</p>', shot(pictures.androidInstall, '', 'phone')],
+  ['Büyük düğmeye dokunun', '<p>…</p>', shot(pictures.androidOn, '', 'phone')]
+])}`;
 
 export const windows = {
   route: '/windows/', app: 'windows', os: 'Windows 10, Windows 11', crumb: 'Windows', updated,
   title: 'DPI Bypass Windows indir: VPN’siz Discord (10 ve 11)',
   description: 'DPI Bypass’ın Windows 10 ve 11 sürümünü indirin. Discord’a ve engelli sitelere VPN’siz bağlanın. Kurulum, kapsam ayarı, güncelleme ve kaldırma adımları.',
   h1: 'DPI Bypass Windows', card: 'Windows 10 ve 11 için DPI Bypass',
-  lead: '<p>Discord’u ve engelli siteleri Windows 10 ve 11’de VPN kullanmadan açar. Kurduktan sonra tek düğmeyle çalışır, ağınıza uyan yöntemi kendisi bulur.</p>',
+  lead: '<p>Discord’u ve engelli siteleri bilgisayarınızda VPN’siz açan ücretsiz program. Windows 10 ve 11’de çalışır.</p>',
   hero: download('windows'),
+  walk: windowsWalk,
   body: `
-<h2 id="kurulum">Kurulum</h2>
-<ol class="steps"><li><h3>Dosyayı indirin</h3><p>Düğme sizi en yeni kararlı sürüme götürür. Kurulum istemiyorsanız ${ext(latest('windows'), 'sürüm sayfasındaki')} <b>DpiBypass-Portable</b> zip dosyasını kullanabilirsiniz.</p></li>
-<li><h3>Çalıştırın</h3><p>Dosya henüz imzalı olmadığı için Windows “bilinmeyen yayımcı” uyarısı gösterebilir. Dosyayı bu projeden indirdiğinizden eminseniz <b>Ek bilgi</b>, sonra <b>Yine de çalıştır</b> deyin. Emin değilseniz önce <a href="/guvenli-mi/#dogrulama">dosyayı doğrulayın</a>.</p></li>
-<li><h3>Korumayı açın</h3><p>Durum sayfasındaki büyük düğmeye basın ve yönetici onayını verin. Uygulama yöntemleri sırayla dener; <b>Koruma açık</b> yazınca hazırdır.</p></li>
-<li><h3>Discord’u yeniden başlatın</h3><p>Discord açıksa görev çubuğundaki simgesinden tamamen çıkıp yeniden açın.</p></li></ol>
-<h3>Tek satırla kurmak isterseniz</h3>
-<p>PowerShell’i açıp yapıştırın. Betik son sürümü indirir, yayımlanan SHA256 listesiyle doğrular ve kurar. Aynı komut güncelleme için de çalışır. Betiği çalıştırmadan önce ${ext(`${repo.windows}/blob/main/scripts/install.ps1`, 'GitHub’da okuyabilirsiniz')}.</p>
-${code(windowsInstall)}
 <h2 id="kapsam">Neyi koruyacağını seçin</h2>
-<p><b>Neler korunsun</b> sayfasında dört seçenek vardır. Emin değilseniz önerilen seçenekte kalın.</p>
+<p>Bir şey seçmek zorunda değilsiniz, hazır gelen seçenekle başlayın. Değiştirmek isterseniz <b>Neler korunsun</b> sayfasında dört seçenek vardır.</p>
+${shot(pictures.windowsScope, '', 'wide')}
 ${table('Windows sürümündeki kapsam seçenekleri', ['Seçenek', 'Ne zaman uygun?'], [
   ['Yalnızca Discord', 'Discord uygulaması ve Discord adresleri dışında hiçbir şeye dokunulmasın istiyorsanız.'],
   ['Discord ve engelli siteler (önerilen)', 'Discord’un yanında listedeki engelli siteler de açılsın istiyorsanız. Hangi programdan girdiğiniz fark etmez.'],
-  ['Engelli siteler + tarayıcılar', 'Bir site uygulamada açılıyor ama tarayıcıda açılmıyorsa.'],
+  ['Engelli siteler ve tarayıcıdaki her site', 'Bir site uygulamada açılıyor ama tarayıcıda açılmıyorsa.'],
   ['Tüm sistem', 'Bütün programlar kapsansın istiyorsanız.']
 ])}
 <p>Listede olmayan bir siteyi <b>Siteler</b> sayfasından ekleyebilirsiniz. Alt alan adları kendiliğinden kapsanır.</p>
@@ -32,6 +50,10 @@ ${table('Windows sürümündeki kapsam seçenekleri', ['Seçenek', 'Ne zaman uyg
 <li><b>Ağ değişince yeniden arar.</b> Daha önce gördüğü ağda kayıtlı yöntemi ilk sırada dener. Bağlantıyı yarım saatte bir de kendisi denetler.</li>
 <li><b>Şifreli DNS kullanır.</b> Sorgular Cloudflare’e, ulaşılamazsa Google ve Quad9’a şifreli gider.</li>
 <li><b>Ping düşürme</b> özelliği, hattınız indirme ya da yükleme ile dolduğunda devreye girer. <a href="/ping-dusurme/">Neyi düşürüp neyi düşüremediğini okuyun.</a></li></ul>
+<h2 id="diger-yollar">Başka kurulum yolları</h2>
+<p><b>Kurmadan kullanmak:</b> ${ext(latest('windows'), 'Sürüm sayfasındaki')} <b>DpiBypass-Portable</b> zip dosyasını bir klasöre çıkarıp çalıştırın.</p>
+<p><b>Tek satırla kurmak:</b> PowerShell’i açıp yapıştırın. Betik son sürümü indirir, yayımlanan SHA256 listesiyle doğrular ve kurar. Çalıştırmadan önce ${ext(`${repo.windows}/blob/main/scripts/install.ps1`, 'GitHub’da okuyabilirsiniz')}.</p>
+${code(windowsInstall)}
 <h2 id="guncelleme">Güncelleme ve kaldırma</h2>
 <p>Yeni sürüm çıkınca uygulama neler değiştiğini gösterir ve sorar. <b>İndir ve kur</b> derseniz dosyayı indirir, özetini doğrular ve kurar. Taşınabilir sürüm kendini kurmaz, indirme sayfasını açar.</p>
 <p>Kaldırmak için <b>Windows Ayarları → Uygulamalar</b> bölümünden DPI Bypass’ı seçin. DNS ve ağ kartı ayarlarınız eski hâline döner, paket sürücüsü de kaldırılır.</p>
@@ -52,14 +74,10 @@ export const android = {
   title: 'DPI Bypass APK indir: Android’de VPN’siz Discord',
   description: 'DPI Bypass Android APK’sının son sürümünü indirin. Root gerekmez. Android 8.0 ve üzeri telefon ve tabletlerde kurulum, yerel VPN izni ve uygulama seçimi.',
   h1: 'DPI Bypass Android', card: 'Android 8.0 ve üzeri için DPI Bypass APK',
-  lead: '<p>Discord’u ve engelli siteleri telefonunuzda ya da tabletinizde root olmadan açar. Ana ekrandaki büyük düğmeye dokunursunuz, yöntemi uygulama arar.</p>',
+  lead: '<p>Discord’u ve engelli siteleri telefonunuzda VPN’siz açan ücretsiz uygulama. Android 8.0 ve üzerinde çalışır, root gerekmez.</p>',
   hero: download('android'),
+  walk: androidWalk,
   body: `
-<h2 id="kurulum">Kurulum</h2>
-<ol class="steps"><li><h3>APK dosyasını indirin</h3><p>Düğme en yeni kararlı sürümü getirir. Dosya telefonun <b>İndirilenler</b> klasörüne iner.</p></li>
-<li><h3>Dosyayı açıp kurun</h3><p>Android ilk seferde “bu kaynaktan yüklemeye izin ver” diye sorar. İzni, dosyayı açtığınız uygulamaya (tarayıcı ya da dosya yöneticisi) verirsiniz. Kurduktan sonra bu izni kapatabilirsiniz.</p></li>
-<li><h3>Kapsamı seçin</h3><p>Telefonda Discord varsa uygulama yalnızca Discord için çalışmak isteyip istemediğinizi sorar. Bunu sonra <b>Uygulamalar</b> sekmesinden değiştirebilirsiniz.</p></li>
-<li><h3>Bağlanın</h3><p>Büyük düğmeye dokunun ve Android’in VPN bağlantısı isteğini onaylayın. <b>Bağlandı</b> yazınca Discord’u kapatıp yeniden açın.</p></li></ol>
 <h2 id="vpn-izni">Neden VPN izni istiyor?</h2>
 <p>Root olmayan bir telefonda uygulamaların trafiğine dokunmanın yolu, Android’in VPN arayüzünü kullanmaktır. DPI Bypass bu arayüzü telefonun <em>içinde</em> bir tünel açmak için kullanır. Trafiğiniz uzaktaki bir VPN sunucusuna gitmez, IP adresiniz değişmez.</p>
 <p>Android aynı anda tek bir VPN uygulamasına izin verir. Başka bir VPN açıksa DPI Bypass’ı açtığınızda o kapanır.</p>
