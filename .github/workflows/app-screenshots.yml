@@ -6,11 +6,10 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots5
+  group: shots3
   cancel-in-progress: true
 jobs:
   windows:
-    if: false
     strategy:
       fail-fast: false
       matrix:
@@ -29,12 +28,7 @@ jobs:
           Write-Host $setup
           New-Item -ItemType Directory -Force shots | Out-Null
           ./shots-tool/setup.ps1 -Setup $setup -Out shots *>&1 | Tee-Object shots/setup-log.txt
-      - name: Take the pictures
-        shell: pwsh
-        timeout-minutes: 8
-        run: |
-          New-Item -ItemType Directory -Force shots | Out-Null
-          ./shots-tool/windows.ps1 -App "$env:ProgramFiles/DPI Bypass/DpiBypass.exe" -Out shots *>&1 | Tee-Object shots/log.txt
+          exit 0
       - name: Keep them
         if: always()
         shell: bash
@@ -73,6 +67,7 @@ jobs:
         if: always()
         run: bash shots-tool/keep.sh android
   warnings:
+    if: false
     runs-on: windows-latest
     timeout-minutes: 25
     steps:

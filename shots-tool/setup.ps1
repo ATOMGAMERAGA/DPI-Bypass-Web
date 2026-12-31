@@ -32,7 +32,8 @@ Save 'kur-1'
 [System.Windows.Forms.SendKeys]::SendWait('{ENTER}')
 Start-Sleep 2; Save 'kur-2'
 Start-Sleep 40; Save 'kur-3'
-[void][Desk]::SetForegroundWindow((Get-SetupWindow)); [System.Windows.Forms.SendKeys]::SendWait('{ENTER}')
-[void]$process.WaitForExit(60000)
-Start-Sleep 5
-Get-Process DpiBypass* | Stop-Process -Force
+# Uygulamayı açtırmadan kapat: açık kalan koruma DNS'i kendine çevirir, görüntüler gönderilemez.
+Get-Process DpiBypass* -ErrorAction Ignore | Stop-Process -Force
+Start-Sleep 2
+$app = "$env:ProgramFiles/DPI Bypass/DpiBypass.exe"
+if (Test-Path $app) { Start-Process $app 'restore-dns' -Wait }
