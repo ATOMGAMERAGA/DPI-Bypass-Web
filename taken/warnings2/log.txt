@@ -1,0 +1,455 @@
+resize: 0 scale: get 0 (0,0,3) set 0
+chrome-1
+bas: Yeni indirme mevcut  ControlType.Button  1742,69,52,51
+chrome-2
+   ControlType.Text | Oyunların hile korumasıyla sorun çıkar mı?
+   ControlType.Text | Buradan devam edin
+   ControlType.ListItem | Discord’a VPN’siz giriş rehberiKurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.Hyperlink | Discord’a VPN’siz giriş rehberi
+   ControlType.Text | Kurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.ListItem | Windows’ta sorun gidermeAçılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | Windows’ta sorun giderme
+   ControlType.Text | Açılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | DPI Bypass
+   ControlType.Text | Türkiye’deki DPI engelleri için ücretsiz ve açık kaynak uygulamalar. Lisans GPL-3.0.
+   ControlType.Text | Yapan: 
+   ControlType.Hyperlink | Atom Gamer Arda A.G.A
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Button | Sekme araması
+   ControlType.Button | Kapat
+   ControlType.Button | Yeni Sekme
+bas: Son sürüm: 1.1.0.346 · DpiBypass-Setup-1.1.0.346.exe  ControlType.Text  121,710,554,26
+chrome-3
+   ControlType.Text | Oyunların hile korumasıyla sorun çıkar mı?
+   ControlType.Text | Buradan devam edin
+   ControlType.ListItem | Discord’a VPN’siz giriş rehberiKurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.Hyperlink | Discord’a VPN’siz giriş rehberi
+   ControlType.Text | Kurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.ListItem | Windows’ta sorun gidermeAçılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | Windows’ta sorun giderme
+   ControlType.Text | Açılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | DPI Bypass
+   ControlType.Text | Türkiye’deki DPI engelleri için ücretsiz ve açık kaynak uygulamalar. Lisans GPL-3.0.
+   ControlType.Text | Yapan: 
+   ControlType.Hyperlink | Atom Gamer Arda A.G.A
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Button | Sekme araması
+   ControlType.Button | Kapat
+   ControlType.Button | Yeni Sekme
+bas: İndir  ControlType.Hyperlink  1675,149,102,66
+chrome-4
+   ControlType.Text | Buradan devam edin
+   ControlType.ListItem | Discord’a VPN’siz giriş rehberiKurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.Hyperlink | Discord’a VPN’siz giriş rehberi
+   ControlType.Text | Kurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.ListItem | Windows’ta sorun gidermeAçılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | Windows’ta sorun giderme
+   ControlType.Text | Açılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | DPI Bypass
+   ControlType.Text | Türkiye’deki DPI engelleri için ücretsiz ve açık kaynak uygulamalar. Lisans GPL-3.0.
+   ControlType.Text | Yapan: 
+   ControlType.Hyperlink | Atom Gamer Arda A.G.A
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Button | Sekme araması
+   ControlType.Button | Kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Text | https://dpi.atomland.xyz/windows/#indir
+bas: 2ÇalıştırınDosya henüz imzalı olmadığı için Windows “bilinmeyen yayımcı” uyarısı gösterebilir. Dosyayı bu projeden indirdiğinizden eminseniz Ek bilgi, sonra Yine de çalıştır deyin. Emin değilseniz önce dosyayı doğrulayın.  ControlType.ListItem  577,856,1140,170
+chrome-5
+   ControlType.Text | Oyunların hile korumasıyla sorun çıkar mı?
+   ControlType.Text | Buradan devam edin
+   ControlType.ListItem | Discord’a VPN’siz giriş rehberiKurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.Hyperlink | Discord’a VPN’siz giriş rehberi
+   ControlType.Text | Kurulumdan ilk girişe kadar, telefonla birlikte.
+   ControlType.ListItem | Windows’ta sorun gidermeAçılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | Windows’ta sorun giderme
+   ControlType.Text | Açılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | DPI Bypass
+   ControlType.Text | Türkiye’deki DPI engelleri için ücretsiz ve açık kaynak uygulamalar. Lisans GPL-3.0.
+   ControlType.Text | Yapan: 
+   ControlType.Hyperlink | Atom Gamer Arda A.G.A
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Button | Sekme araması
+   ControlType.Button | Kapat
+   ControlType.Button | Yeni Sekme
+edge-1
+edge-2
+bas: Diğer seçenekler  ControlType.Button  1641,129,48,48
+edge-3
+   ControlType.Text | Yapan: 
+   ControlType.Hyperlink | Atom Gamer Arda A.G.A
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Button | Sekme ara
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Button | İndirmeler
+   ControlType.Button | İndirilenler klasörünü aç
+   ControlType.Button | İndirmeleri ara
+   ControlType.Button | Diğer seçenekler
+   ControlType.ListItem | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+   ControlType.Text | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+   ControlType.MenuItem | İndirilenler sayfasını aç
+   ControlType.MenuItem | Tüm indirme geçmişini temizle
+   ControlType.MenuItem | İndirme ayarları
+   ControlType.MenuItem | Araç çubuğunda göster
+bas: Korumayı açın  ControlType.Text  661,1388,1056,38
+edge-4
+   ControlType.Hyperlink | Windows’ta sorun giderme
+   ControlType.Text | Açılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | DPI Bypass
+   ControlType.Text | Türkiye’deki DPI engelleri için ücretsiz ve açık kaynak uygulamalar. Lisans GPL-3.0.
+   ControlType.Text | Yapan: 
+   ControlType.Hyperlink | Atom Gamer Arda A.G.A
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Button | Sekme ara
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Button | İndirmeler
+   ControlType.Button | İndirilenler klasörünü aç
+   ControlType.Button | İndirmeleri ara
+   ControlType.Button | Diğer seçenekler
+   ControlType.ListItem | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+   ControlType.Text | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+yok: ^Daha fazla göster|^Daha fazla
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Tab | Sekme çubuğu
+   ControlType.Button | Sekme ara
+   ControlType.TabItem | DPI Bypass Windows indir: VPN’siz Discord (10 ve 11) - Bellek kullanımı - 28,6 MB
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Window | İndirmeler
+   ControlType.Document | İndirmeler
+   ControlType.Group | İndirmeler
+   ControlType.Button | İndirmeler
+   ControlType.Button | İndirilenler klasörünü aç
+   ControlType.Button | İndirmeleri ara
+   ControlType.Button | Diğer seçenekler
+   ControlType.List | 31 Aralık 2026
+   ControlType.ListItem | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+   ControlType.Text | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+edge-5-yok
+bas: Yine de çalıştır  ControlType.Text  1263,1273,176,28
+edge-6
+   ControlType.Hyperlink | Windows’ta sorun giderme
+   ControlType.Text | Açılmayan site, görünmeyen pencere, bozulan DNS.
+   ControlType.Hyperlink | DPI Bypass
+   ControlType.Text | Türkiye’deki DPI engelleri için ücretsiz ve açık kaynak uygulamalar. Lisans GPL-3.0.
+   ControlType.Text | Yapan: 
+   ControlType.Hyperlink | Atom Gamer Arda A.G.A
+   ControlType.Text | İndir
+   ControlType.ListItem | DPI Bypass Windows
+   ControlType.Hyperlink | DPI Bypass Windows
+   ControlType.ListItem | DPI Bypass Android APK
+   ControlType.Hyperlink | DPI Bypass Android APK
+   ControlType.ListItem | DPI Bypass Linux
+   ControlType.Hyperlink | DPI Bypass Linux
+   ControlType.Text | Rehberler
+   ControlType.ListItem | Discord’a VPN’siz giriş
+   ControlType.Hyperlink | Discord’a VPN’siz giriş
+   ControlType.ListItem | DPI nedir?
+   ControlType.Hyperlink | DPI nedir?
+   ControlType.ListItem | GoodbyeDPI alternatifleri
+   ControlType.Hyperlink | GoodbyeDPI alternatifleri
+   ControlType.ListItem | Ping düşürme
+   ControlType.Hyperlink | Ping düşürme
+   ControlType.ListItem | Paylaşım modu
+   ControlType.Hyperlink | Paylaşım modu
+   ControlType.Text | Destek
+   ControlType.ListItem | Sorun giderme
+   ControlType.Hyperlink | Sorun giderme
+   ControlType.ListItem | Güvenlik ve izinler
+   ControlType.Hyperlink | Güvenlik ve izinler
+   ControlType.ListItem | Windows için sorun bildir
+   ControlType.Hyperlink | Windows için sorun bildir
+   ControlType.ListItem | Android için sorun bildir
+   ControlType.Hyperlink | Android için sorun bildir
+   ControlType.ListItem | Linux için sorun bildir
+   ControlType.Hyperlink | Linux için sorun bildir
+   ControlType.Text | DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.
+   ControlType.Button | Sekme ara
+   ControlType.Button | Sekmeyi kapat
+   ControlType.Button | Yeni Sekme
+   ControlType.Button | İndirmeler
+   ControlType.Button | İndirilenler klasörünü aç
+   ControlType.Button | İndirmeleri ara
+   ControlType.Button | Diğer seçenekler
+   ControlType.ListItem | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+   ControlType.Text | DpiBypass-Setup-1.1.0.346 (1).exe yaygın olarak indirilen bir dosya değil. Açmadan önce DpiBypass-Setup-1.1.0.346 (1).exe dosyasının güvenilir olduğundan emin olun.
+dil paketi yetişmedi
+dil: 1140 s
+If the Windows Display Language has changed, it will take effect after the next sign-in.
+
+Name                             Length
+----                             ------
+DpiBypass-Setup-1.1.0.346.exe  83874544
+Onaylanmamış 447710.crdownload 83874544
+
+
+klasor
+uyari-1
+uyari-2
+uyari-3
+explorer | ControlType.Button | Filter dropdown
+explorer | ControlType.SplitButton | Type
+explorer | ControlType.Button | Filter dropdown
+explorer | ControlType.SplitButton | Size
+explorer | ControlType.Button | Filter dropdown
+explorer | ControlType.Group | Today
+explorer | ControlType.Group | Today
+explorer | ControlType.Button | Collapse Group
+explorer | ControlType.Edit | Name
+explorer | ControlType.ListItem | DpiBypass-Setup-1.1.0.346
+explorer | ControlType.Edit | Name
+explorer | ControlType.Edit | Date modified
+explorer | ControlType.Edit | Type
+explorer | ControlType.Edit | Size
+explorer | ControlType.TabItem | Downloads
+explorer | ControlType.Text | Downloads
+explorer | ControlType.Button | Sekmeyi Kapat
+explorer | ControlType.Button | Yeni Sekme Ekle
+explorer | ControlType.Button | Back
+explorer | ControlType.Button | Forward
+explorer | ControlType.Button | Up to "runneradmin" (Alt + Up Arrow)
+explorer | ControlType.Button | Refresh "Downloads" (F5)
+explorer | ControlType.Edit | Address Bar
+explorer | ControlType.SplitButton | This PC
+explorer | ControlType.SplitButton | Diğer
+explorer | ControlType.SplitButton | This PC
+explorer | ControlType.Text | This PC
+explorer | ControlType.SplitButton | Windows (C:)
+explorer | ControlType.Text | Windows (C:)
+explorer | ControlType.SplitButton | Users
+explorer | ControlType.Text | Users
+explorer | ControlType.SplitButton | runneradmin
+explorer | ControlType.Text | runneradmin
+explorer | ControlType.SplitButton | Downloads
+explorer | ControlType.Text | Downloads
+explorer | ControlType.Edit |  Search Downloads
+explorer | ControlType.Text |  Search Downloads
+explorer | ControlType.Button | New
+explorer | ControlType.Button | Cut
+explorer | ControlType.Button | Copy
+explorer | ControlType.Button | Paste
+explorer | ControlType.Button | Rename
+explorer | ControlType.Button | Share
+explorer | ControlType.Button | Delete
+explorer | ControlType.Button | Sort
+explorer | ControlType.Button | View
+explorer | ControlType.Button | More options
+explorer | ControlType.Button | Details
+explorer | ControlType.TitleBar | Downloads - File Explorer
+explorer | ControlType.MenuBar | System Menu Bar
+explorer | ControlType.MenuItem | System
+explorer | ControlType.Button | Minimize
+explorer | ControlType.Button | Maximize
+explorer | ControlType.Button | Close
+explorer | ControlType.List | Desktop
+explorer | ControlType.ListItem | Recycle Bin
+explorer | ControlType.ListItem | Firefox
+explorer | ControlType.ListItem | Google Chrome
+explorer | ControlType.ListItem | Microsoft Edge
+explorer | ControlType.ListItem | R 4.6.2
+uyari-ek-bilgi
