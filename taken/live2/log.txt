@@ -1,0 +1,26 @@
+istek: 166
+     16 000
+    134 200
+     16 curl:
+en yavaşlar
+curl: (28) Connection timed out after 12002 milliseconds
+curl: (28) Connection timed out after 12002 milliseconds
+curl: (28) Connection timed out after 12002 milliseconds
+curl: (28) Connection timed out after 12002 milliseconds
+curl: (28) Connection timed out after 12002 milliseconds
+sorunlu
+curl: (28) Connection timed out after 12002 milliseconds
+000 dns:0.000524 tcp:0.000000 tls:0.000000 ilk:0.000000 /windows/
+curl: (28) Connection timed out after 12001 milliseconds
+000 dns:0.000496 tcp:0.000000 tls:0.000000 ilk:0.000000 /sitemap.xml
+curl: (28) Connection timed out after 12002 milliseconds
+000 dns:0.000525 tcp:0.000000 tls:0.000000 ilk:0.000000 /windows/
+curl: (28) Connection timed out after 12002 milliseconds
+000 dns:0.000518 tcp:0.000000 tls:0.000000 ilk:0.000000 /sitemap.xml
+curl: (28) Connection timed out after 12001 milliseconds
+000 dns:0.000485 tcp:0.000000 tls:0.000000 ilk:0.000000 /android/
+1
+issuer=C=US, O=Let's Encrypt, CN=YR2
+subject=CN=dpi.atomland.xyz
+notBefore=Dec 31 21:09:45 2026 GMT
+notAfter=Mar 31 21:09:44 2027 GMT
