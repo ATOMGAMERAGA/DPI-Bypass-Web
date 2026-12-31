@@ -1,0 +1,147 @@
+import { download, code, ext, faq, table, repo, latest, linuxInstall, linuxRemove, windowsInstall } from './layout.mjs';
+
+const updated = '2027-01-01';
+
+export const windows = {
+  route: '/windows/', app: 'windows', os: 'Windows 10, Windows 11', crumb: 'Windows', updated,
+  title: 'DPI Bypass Windows indir: VPN’siz Discord (10 ve 11)',
+  description: 'DPI Bypass’ın Windows 10 ve 11 sürümünü indirin. Discord’a ve engelli sitelere VPN’siz bağlanın. Kurulum, kapsam ayarı, güncelleme ve kaldırma adımları.',
+  h1: 'DPI Bypass Windows', card: 'Windows 10 ve 11 için DPI Bypass',
+  lead: '<p>Discord’u ve engelli siteleri Windows 10 ve 11’de VPN kullanmadan açar. Kurduktan sonra tek düğmeyle çalışır, ağınıza uyan yöntemi kendisi bulur.</p>',
+  hero: download('windows'),
+  body: `
+<h2 id="kurulum">Kurulum</h2>
+<ol class="steps"><li><h3>Dosyayı indirin</h3><p>Düğme sizi en yeni kararlı sürüme götürür. Kurulum istemiyorsanız ${ext(latest('windows'), 'sürüm sayfasındaki')} <b>DpiBypass-Portable</b> zip dosyasını kullanabilirsiniz.</p></li>
+<li><h3>Çalıştırın</h3><p>Dosya henüz imzalı olmadığı için Windows “bilinmeyen yayımcı” uyarısı gösterebilir. Dosyayı bu projeden indirdiğinizden eminseniz <b>Ek bilgi</b>, sonra <b>Yine de çalıştır</b> deyin. Emin değilseniz önce <a href="/guvenli-mi/#dogrulama">dosyayı doğrulayın</a>.</p></li>
+<li><h3>Korumayı açın</h3><p>Durum sayfasındaki büyük düğmeye basın ve yönetici onayını verin. Uygulama yöntemleri sırayla dener; <b>Koruma açık</b> yazınca hazırdır.</p></li>
+<li><h3>Discord’u yeniden başlatın</h3><p>Discord açıksa görev çubuğundaki simgesinden tamamen çıkıp yeniden açın.</p></li></ol>
+<h3>Tek satırla kurmak isterseniz</h3>
+<p>PowerShell’i açıp yapıştırın. Betik son sürümü indirir, yayımlanan SHA256 listesiyle doğrular ve kurar. Aynı komut güncelleme için de çalışır. Betiği çalıştırmadan önce ${ext(`${repo.windows}/blob/main/scripts/install.ps1`, 'GitHub’da okuyabilirsiniz')}.</p>
+${code(windowsInstall)}
+<h2 id="kapsam">Neyi koruyacağını seçin</h2>
+<p><b>Neler korunsun</b> sayfasında dört seçenek vardır. Emin değilseniz önerilen seçenekte kalın.</p>
+${table('Windows sürümündeki kapsam seçenekleri', ['Seçenek', 'Ne zaman uygun?'], [
+  ['Yalnızca Discord', 'Discord uygulaması ve Discord adresleri dışında hiçbir şeye dokunulmasın istiyorsanız.'],
+  ['Discord ve engelli siteler (önerilen)', 'Discord’un yanında listedeki engelli siteler de açılsın istiyorsanız. Hangi programdan girdiğiniz fark etmez.'],
+  ['Engelli siteler + tarayıcılar', 'Bir site uygulamada açılıyor ama tarayıcıda açılmıyorsa.'],
+  ['Tüm sistem', 'Bütün programlar kapsansın istiyorsanız.']
+])}
+<p>Listede olmayan bir siteyi <b>Siteler</b> sayfasından ekleyebilirsiniz. Alt alan adları kendiliğinden kapsanır.</p>
+<h2 id="ozellikler">Bilmenizde fayda olanlar</h2>
+<ul><li><b>Arka planda kalır.</b> Pencereyi kapatmak korumayı kapatmaz. Simge, saatin yanındaki <b>^</b> okunun altında olabilir.</li>
+<li><b>Ağ değişince yeniden arar.</b> Daha önce gördüğü ağda kayıtlı yöntemi ilk sırada dener. Bağlantıyı yarım saatte bir de kendisi denetler.</li>
+<li><b>Şifreli DNS kullanır.</b> Sorgular Cloudflare’e, ulaşılamazsa Google ve Quad9’a şifreli gider.</li>
+<li><b>Ping düşürme</b> özelliği, hattınız indirme ya da yükleme ile dolduğunda devreye girer. <a href="/ping-dusurme/">Neyi düşürüp neyi düşüremediğini okuyun.</a></li></ul>
+<h2 id="guncelleme">Güncelleme ve kaldırma</h2>
+<p>Yeni sürüm çıkınca uygulama neler değiştiğini gösterir ve sorar. <b>İndir ve kur</b> derseniz dosyayı indirir, özetini doğrular ve kurar. Taşınabilir sürüm kendini kurmaz, indirme sayfasını açar.</p>
+<p>Kaldırmak için <b>Windows Ayarları → Uygulamalar</b> bölümünden DPI Bypass’ı seçin. DNS ve ağ kartı ayarlarınız eski hâline döner, paket sürücüsü de kaldırılır.</p>
+<h2 id="gereksinimler">Gereksinimler</h2>
+<ul><li>Windows 10 sürüm 1809 veya sonrası ya da Windows 11.</li><li>64 bit işletim sistemi.</li><li>Ağ işlemleri için yönetici onayı.</li></ul>
+<h2 id="sorular">Sık sorulanlar</h2>
+${faq([
+  ['Windows 7, 8 ya da 32 bit destekleniyor mu?', '<p>Hayır. Windows 7 ve 8 kullanıyorsanız GoodbyeDPI bu sürümleri destekler. <a href="/goodbyedpi-alternatifi/">Karşılaştırmaya bakın.</a></p>'],
+  ['Discord’un Microsoft Store sürümünde çalışır mı?', '<p>Uygulama kararlı, PTB, Canary ve Microsoft Store sürümlerini otomatik algılar.</p>'],
+  ['GoodbyeDPI ya da Zapret ile birlikte açık kalabilir mi?', '<p>Önermiyoruz. İkisi de aynı paketleri değiştirmeye çalışır. Önce diğerini kaldırın. <a href="/goodbyedpi-alternatifi/#gecis">Geçiş adımları</a></p>'],
+  ['Oyunların hile korumasıyla sorun çıkar mı?', '<p>Uygulama WinDivert adlı açık kaynak paket sürücüsünü kullanır ve bazı hile korumaları bu sürücüyü engelleyebilir. Oyununuz uyarı verirse oynarken DPI Bypass’ı kapatın. <a href="/guvenli-mi/#oyunlar">Ayrıntılar</a></p>']
+])}`,
+  next: [['/discord/', 'Discord’a VPN’siz giriş rehberi', 'Kurulumdan ilk girişe kadar, telefonla birlikte.'], ['/sorun-giderme/#windows', 'Windows’ta sorun giderme', 'Açılmayan site, görünmeyen pencere, bozulan DNS.']]
+};
+
+export const android = {
+  route: '/android/', app: 'android', os: 'Android 8.0 ve üzeri', crumb: 'Android', updated,
+  title: 'DPI Bypass APK indir: Android’de VPN’siz Discord',
+  description: 'DPI Bypass Android APK’sının son sürümünü indirin. Root gerekmez. Android 8.0 ve üzeri telefon ve tabletlerde kurulum, yerel VPN izni ve uygulama seçimi.',
+  h1: 'DPI Bypass Android', card: 'Android 8.0 ve üzeri için DPI Bypass APK',
+  lead: '<p>Discord’u ve engelli siteleri telefonunuzda ya da tabletinizde root olmadan açar. Ana ekrandaki büyük düğmeye dokunursunuz, yöntemi uygulama arar.</p>',
+  hero: download('android'),
+  body: `
+<h2 id="kurulum">Kurulum</h2>
+<ol class="steps"><li><h3>APK dosyasını indirin</h3><p>Düğme en yeni kararlı sürümü getirir. Dosya telefonun <b>İndirilenler</b> klasörüne iner.</p></li>
+<li><h3>Dosyayı açıp kurun</h3><p>Android ilk seferde “bu kaynaktan yüklemeye izin ver” diye sorar. İzni, dosyayı açtığınız uygulamaya (tarayıcı ya da dosya yöneticisi) verirsiniz. Kurduktan sonra bu izni kapatabilirsiniz.</p></li>
+<li><h3>Kapsamı seçin</h3><p>Telefonda Discord varsa uygulama yalnızca Discord için çalışmak isteyip istemediğinizi sorar. Bunu sonra <b>Uygulamalar</b> sekmesinden değiştirebilirsiniz.</p></li>
+<li><h3>Bağlanın</h3><p>Büyük düğmeye dokunun ve Android’in VPN bağlantısı isteğini onaylayın. <b>Bağlandı</b> yazınca Discord’u kapatıp yeniden açın.</p></li></ol>
+<h2 id="vpn-izni">Neden VPN izni istiyor?</h2>
+<p>Root olmayan bir telefonda uygulamaların trafiğine dokunmanın yolu, Android’in VPN arayüzünü kullanmaktır. DPI Bypass bu arayüzü telefonun <em>içinde</em> bir tünel açmak için kullanır. Trafiğiniz uzaktaki bir VPN sunucusuna gitmez, IP adresiniz değişmez.</p>
+<p>Android aynı anda tek bir VPN uygulamasına izin verir. Başka bir VPN açıksa DPI Bypass’ı açtığınızda o kapanır.</p>
+<h2 id="uygulamalar">Hangi uygulamaları kapsasın?</h2>
+${table('Android sürümündeki kapsam seçenekleri', ['Seçenek', 'Ne olur?'], [
+  ['Tümü', 'Telefondaki bütün uygulamalar DPI Bypass üzerinden bağlanır.'],
+  ['Yalnızca seçili', 'Sadece işaretledikleriniz girer. Banka ve oyun uygulamalarınız hiç etkilenmez.'],
+  ['Seçili hariç', 'İşaretledikleriniz dışarıda kalır.']
+])}
+<h2 id="vpn-tuneli">VPN’inizle birlikte kullanmak</h2>
+<p>Windscribe ya da Proton VPN gibi bir hizmetin <b>WireGuard yapılandırma dosyası</b> varsa DPI Bypass’ın <b>VPN Tüneli</b> ekranına ekleyebilirsiniz. Seçtiğiniz uygulamalar VPN’den, Discord gibi uygulamalar yerel yöntemden, kalanı doğrudan çıkar. Böylece iki uygulama arasında seçim yapmanız gerekmez.</p>
+<h2 id="kolayliklar">İşinize yarayabilecekler</h2>
+<ul><li><b>Hızlı Panel düğmesi:</b> Wi-Fi ve Bluetooth düğmelerinin yanından açıp kapatın.</li>
+<li><b>Duraklat:</b> VPN açıkken çalışmayan bir uygulama için bağlantıyı 5 dakika kapatır, sonra kendisi bağlanır.</li>
+<li><b>Bir sorun mu var?:</b> Ayarlar’daki bu ekran ağı, DNS’i ve engelli siteleri sırayla denetler, ne yapacağınızı söyler.</li>
+<li><b>Cihaz açılınca otomatik bağlan:</b> Telefonu yeniden başlatınca bağlantı kendiliğinden kurulur.</li></ul>
+<h2 id="guncelleme">Güncelleme</h2>
+<p>Yeni sürüm çıkınca uygulama haber verir ve neler eklendiğini gösterir. İndirme tarayıcıda yapılır, kurulumu Android’in kendisi yapar ve imzayı denetler. Yeni APK’yı eskisinin üzerine kurmanız yeterlidir, ayarlarınız kalır.</p>
+<h2 id="sorular">Sık sorulanlar</h2>
+${faq([
+  ['Google Play’de var mı?', `<p>Hayır. Dosyayı yalnızca projenin ${ext(latest('android'), 'GitHub sürüm sayfasından')} indirin. Aynı adla başka yerlerde paylaşılan APK’lar bize ait değildir.</p>`],
+  ['iPhone’da çalışır mı?', '<p>Hayır, APK yalnızca Android içindir. iPhone ve iPad için bir DPI Bypass uygulaması yok.</p>'],
+  ['Pilimi tüketir mi?', '<p>Bağlantı açık kaldığı sürece uygulama arka planda çalışır. Kullanımı <b>Ayarlar → Bu uygulama ne kadar kaynak yiyor?</b> bölümünden görebilirsiniz. Kapsamı “Yalnızca seçili” yapmak işlenen trafiği azaltır.</p>'],
+  ['Hotspot’a bağlanan bilgisayarda da işe yarar mı?', '<p>Hayır. Uygulama yalnızca kurulu olduğu telefonun trafiğini işler. Bilgisayara <a href="/windows/">Windows</a> ya da <a href="/linux/">Linux</a> sürümünü kurun.</p>']
+])}`,
+  next: [['/discord/', 'Discord’a VPN’siz giriş rehberi', 'Kurulumdan ilk girişe kadar.'], ['/sorun-giderme/#android', 'Android’de sorun giderme', 'Bağlanmıyor, arka planda kapanıyor, bir uygulama açılmıyor.']]
+};
+
+export const linux = {
+  route: '/linux/', app: 'linux', os: 'Linux', crumb: 'Linux', updated,
+  title: 'DPI Bypass Linux: Ubuntu, Fedora, Arch kurulumu',
+  description: 'DPI Bypass’ı Ubuntu, Debian, Mint, Fedora, Arch ve openSUSE’ye tek komutla kurun. Discord’u VPN’siz açın. Masaüstü uygulaması, komutlar ve kaldırma.',
+  h1: 'DPI Bypass Linux', card: 'Ubuntu, Fedora, Arch ve diğerleri için DPI Bypass',
+  lead: '<p>Discord’u ve engelli siteleri Linux’ta VPN’siz açar. Tek komutla kurulur, sistemle birlikte başlar. Masaüstü uygulamasından ya da terminalden yönetirsiniz.</p>',
+  body: `
+<h2 id="kurulum">Kurulum</h2>
+<ol class="steps"><li><h3>Komutu çalıştırın</h3><p>Betik dağıtımınızı tanır, gereken paketleri kurar ve servisi başlatır. Yönetici yetkisi ister; önce ${ext(`${repo.linux}/blob/main/install.sh`, 'GitHub’da okumanızı')} öneririz.</p>${code(linuxInstall)}</li>
+<li><h3>Uygulamayı açın</h3><p>Uygulamalar menüsünde <b>DPI Bypass</b> adıyla görünür. Terminalden <code>dpi-bypass-gui</code> ile de açılır.</p></li>
+<li><h3>Discord’u yeniden başlatın</h3><p>Durum sayfasında <b>Koruma etkin</b> yazınca Discord’u ya da tarayıcınızı kapatıp açın.</p></li></ol>
+<figure class="shot wide"><img class="on-light" src="/assets/img/linux-durum-light-872.webp" srcset="/assets/img/linux-durum-light-872.webp 872w, /assets/img/linux-durum-light.webp 1744w" sizes="(min-width: 960px) 680px, 92vw" width="872" height="650" loading="lazy" decoding="async" alt="DPI Bypass Linux uygulamasının Durum sayfası: Koruma etkin yazısı, Korumayı kapat düğmesi, operatör, ağ, yöntem ve DNS bilgileri."><img class="on-dark" src="/assets/img/linux-durum-dark-872.webp" srcset="/assets/img/linux-durum-dark-872.webp 872w, /assets/img/linux-durum-dark.webp 1744w" sizes="(min-width: 960px) 680px, 92vw" width="872" height="650" loading="lazy" decoding="async" alt="DPI Bypass Linux uygulamasının Durum sayfası, koyu tema."><figcaption>Durum sayfası. Ağ bilgileri ve sayılar örnektir.</figcaption></figure>
+<h2 id="dagitimlar">Hangi dağıtımlarda çalışır?</h2>
+<ul><li>Ubuntu, Debian, Linux Mint, Pop!_OS, Kali</li><li>Fedora, RHEL, Rocky, Alma</li><li>Arch, Manjaro, EndeavourOS</li><li>openSUSE</li></ul>
+<p>systemd, Python 3.8 ve üstü, nftables ya da iptables gerekir. Masaüstü uygulaması için GTK 4 ve libadwaita 1.2 de gerekir. Bunlar yoksa servis ve terminal komutları yine çalışır.</p>
+<h2 id="komutlar">Sık kullanılan komutlar</h2>
+${table('dpi-bypass komutları', ['Komut', 'Ne yapar?'], [
+  ['<code>dpi-bypass status</code>', 'Genel durumu gösterir.'],
+  ['<code>dpi-bypass search --wait</code>', 'Bu ağ için yöntemi yeniden arar.'],
+  ['<code>dpi-bypass test</code>', 'discord.com’a erişimi sınar.'],
+  ['<code>dpi-bypass set mode=all</code>', 'Bütün siteleri kapsar. Eski hâli için <code>mode=smart</code>.'],
+  ['<code>dpi-bypass logs -f</code>', 'Günlüğü canlı izler.'],
+  ['<code>dpi-bypass doctor</code>', 'Erişim ve grup sorunlarının nedenini söyler.']
+])}
+<h2 id="guncelleme">Güncelleme ve kaldırma</h2>
+<p>Güncellemek için kurulum komutunu yeniden çalıştırın. Kaldırmak için:</p>
+${code(linuxRemove)}
+<p>Servis durduğunda ağ kuralları geri alınır. Ayar dosyalarınız <code>/etc/dpi-bypass</code> içinde kalır, isterseniz elle silebilirsiniz.</p>
+<h2 id="sorular">Sık sorulanlar</h2>
+${faq([
+  ['Çekirdek modülü kuruyor mu?', '<p>Hayır. Yöntemler kullanıcı alanında çalışır, trafik nftables ya da iptables kurallarıyla yönlendirilir.</p>'],
+  ['Oyun ve sesli görüşme etkilenir mi?', '<p>UDP trafiği, ping ve VPN bağlantıları yerel aracıdan geçmez. Yalnızca engelli sitelere giden web bağlantıları işlenir.</p>'],
+  ['Masaüstü ortamı olmadan kullanılabilir mi?', '<p>Evet. Servisi ve ayarları <code>dpi-bypass</code> komutuyla yönetebilirsiniz.</p>']
+])}`,
+  next: [['/discord/', 'Discord’a VPN’siz giriş rehberi', 'Telefonunuz ve Windows bilgisayarınız için de adımlar.'], ['/sorun-giderme/#linux', 'Linux’ta sorun giderme', 'Erişim reddedildi, servis çalışmıyor, site açılmıyor.']]
+};
+
+export const sharing = {
+  route: '/sinirsiz-paylasim/', article: true, crumb: 'Paylaşım modu', published: '2026-10-01', updated,
+  title: 'Vodafone Sınırsız Modu ve internet paylaşımı rehberi',
+  description: 'DPI Bypass’taki Vodafone Sınırsız Modu telefondan paylaşılan internette ne yapar, nasıl açılır, operatör sözleşmesi açısından ne anlama gelir?',
+  h1: 'Telefonun internetini paylaşma modu', card: 'Vodafone Sınırsız Modu ne yapar, ne yapmaz?',
+  lead: '<p>Vodafone Sınırsız Modu, telefonunuzun mobil erişim noktasına bağlanan bilgisayar, telefon ya da tablette çalışır. Paketlerin TTL değerini, bağlantı telefondan geliyormuş gibi görünecek şekilde ayarlar.</p>',
+  body: `
+<div class="warn"><h2 id="once">Açmadan önce bilin</h2><p>Bazı tarifelerde telefondaki internet sınırsız, paylaşım ise kotalıdır. Bu modla kotayı aşmak <b>operatör sözleşmenizin kullanım koşullarına aykırıdır</b>. Operatör yüksek kullanımı ayrıca inceleyebilir. Karar ve sonuçları size aittir.</p><p>Paylaşım hakkınızı tarifenizin koşullarından ya da operatörünüzün uygulamasından kontrol edin.</p></div>
+<h2 id="nasil">Nasıl çalışır?</h2>
+<p>Her internet paketinde, kaç cihazdan geçebileceğini söyleyen bir sayı vardır: TTL. Telefonun kendi paketleri operatöre 64 ile ulaşır. Paylaşılan bağlantıda telefon bu sayıyı bir azalttığı için 63 görünür. Mod, paketleri 65 ile yollar ve telefondan geçince yine 64 olur.</p>
+<p>Mod Vodafone hatları için yazıldı. Başka operatörlerde aynı sonucu vereceğine dair bir ölçümümüz yok.</p>
+<h2 id="acma">Nasıl açılır?</h2>
+<p>DPI Bypass’ı interneti <em>paylaşan</em> telefona değil, paylaşıma <em>bağlanan</em> cihaza kurun.</p>
+<ol class="steps"><li><h3>Bağlanın</h3><p>Telefonunuzda mobil erişim noktasını açın ve diğer cihazı ona bağlayın.</p></li>
+<li><h3>Modu açın</h3><ul><li><b>Windows:</b> Ayarlar → Vodafone Sınırsız Modu. Ardından <b>Bu ağı kaydet</b> deyin.</li><li><b>Android:</b> Ayarlar → Vodafone Sınırsız Modu. DPI Bypass bağlantısı açık olmalıdır.</li><li><b>Linux:</b> Ayarlar → Gelişmiş → Vodafone sınırsız modu.</li></ul></li>
+<li><h3>Durumu kontrol edin</h3><p>Windows’ta kartta <b>Aktif</b> ve ağınızın adı yazmalıdır. Linux’ta <code>dpi-bypass vodafone status</code> paket sayacını gösterir.</p></li></ol>
+<h2 id="sinirlar">Sınırları</h2>
+<ul><li>Windows ve Linux’ta mod yalnızca kaydettiğiniz ağda çalışır, ev Wi-Fi’ına dönünce kapanır.</li><li>Mod açıkken IPv6 trafiği kapatılabilir; IPv6 gerektiren ağlarda bağlantı etkilenebilir.</li><li>Uygulama tarifenizi göremez ve değiştiremez. Kotadan düşülmeyeceğini garanti etmez.</li></ul>`,
+  next: [['/windows/', 'DPI Bypass Windows', 'Mobil internete bağladığınız bilgisayar için.'], ['/ping-dusurme/', 'Ping düşürme', 'Mobil hatta indirme sürerken oyun neden takılır?']]
+};

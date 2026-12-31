@@ -2,7 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const modulePath = path.join(__dirname, '../assets/js/downloads.js');
+const modulePath = path.join(__dirname, '../public/assets/js/downloads.js');
 const api = fs.existsSync(modulePath) ? require(modulePath) : {};
 function feature(name) {
   assert.equal(typeof api[name], 'function', `${name} download behavior is not implemented`);
