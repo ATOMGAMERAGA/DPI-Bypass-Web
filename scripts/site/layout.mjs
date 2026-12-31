@@ -170,7 +170,7 @@ export function guide(page) {
 <div class="lead">${page.lead}</div>
 ${page.hero ?? ''}
 <p class="byline">Güncelleme: <time datetime="${page.updated}">${trDate(page.updated)}</time></p></header>
-<div class="guide-grid"><aside class="toc"><details open><summary>Bu sayfada</summary><ol>${toc}</ol></details></aside>
+<div class="guide-grid"><aside class="toc"><details open><summary>Bu sayfada</summary><ol>${toc}</ol></details><script>if(matchMedia('(max-width:959px)').matches)document.querySelector('.toc details').open=false</script></aside>
 <article class="prose">${page.body}
 ${page.next ? next(page.next) : ''}</article></div>
 </main>`;

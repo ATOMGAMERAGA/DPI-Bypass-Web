@@ -126,10 +126,6 @@
     }, { threshold: 0.35 }).observe(wire);
   }
 
-  /* Geniş ekranda içindekiler açık, telefonda kapalı başlar. */
-  var toc = one('.toc details');
-  if (toc && window.matchMedia('(max-width: 959px)').matches) toc.open = false;
-
   /* #kimlik ile gelinen kapalı soru açılır. */
   function openTarget() {
     var target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
