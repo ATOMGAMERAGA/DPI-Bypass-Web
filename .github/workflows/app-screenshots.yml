@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots4
+  group: shots5
   cancel-in-progress: true
 jobs:
   windows:
@@ -40,6 +40,7 @@ jobs:
         shell: bash
         run: bash shots-tool/keep.sh "${{ matrix.os }}"
   android:
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -71,3 +72,23 @@ jobs:
       - name: Keep them
         if: always()
         run: bash shots-tool/keep.sh android
+  warnings:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take the pictures
+        shell: pwsh
+        timeout-minutes: 17
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          New-Item -ItemType Directory -Force shots | Out-Null
+          $release = gh release view --repo ATOMGAMERAGA/DPI-Bypass-Windows --json assets,tagName | ConvertFrom-Json
+          $url = ($release.assets | Where-Object name -like 'DpiBypass-Setup-*.exe').url
+          Write-Host $url
+          ./shots-tool/warn.ps1 -Out shots -Url $url *>&1 | Tee-Object shots/log.txt
+      - name: Keep them
+        if: always()
+        shell: bash
+        run: bash shots-tool/keep.sh warnings
