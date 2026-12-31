@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shots12
+  group: shots13
   cancel-in-progress: true
 jobs:
   windows:
@@ -68,6 +68,7 @@ jobs:
         if: always()
         run: bash shots-tool/keep.sh android2
   warnings:
+    if: false
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -89,16 +90,15 @@ jobs:
         shell: bash
         run: bash shots-tool/keep.sh edge3
   server:
-    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          ref: claude/simple-steps
+          ref: main
           path: site
-      - run: mkdir -p shots && bash shots-tool/server.sh
+      - run: mkdir -p shots && bash shots-tool/live.sh
       - name: Keep them
         if: always()
-        run: rm -rf site && bash shots-tool/keep.sh server
+        run: rm -rf site && bash shots-tool/keep.sh live
