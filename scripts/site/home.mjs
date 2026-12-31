@@ -25,7 +25,7 @@ ${downloads()}
 <ol class="walk walk-3">
 <li><div class="walk-text"><h3>İndirin</h3><p>Yukarıdaki mavi düğmeye basın. Dosya inerken sırada ne olduğunu resimlerle gösteririz.</p></div></li>
 <li><div class="walk-text"><h3>Kurun</h3><p class="on-pc">İnen dosyayı açın ve <b>Kur</b> düğmesine basın.</p><p class="on-phone">İnen dosyaya dokunun ve <b>Yükle</b> deyin.</p></div><div class="on-pc">${shot(pictures.windowsSetup)}</div><div class="on-phone">${shot(pictures.androidInstall, '', 'phone')}</div></li>
-<li><div class="walk-text"><h3>Açın</h3><p class="on-pc">Programdaki büyük düğmeye basın. <b>Koruma açık</b> yazınca Discord’u açın.</p><p class="on-phone">Uygulamadaki büyük düğmeye dokunun. <b>Bağlandı</b> yazınca Discord’u açın.</p></div><div class="on-pc">${shot(pictures.windowsButton)}</div><div class="on-phone">${shot(pictures.androidOn, '', 'phone')}</div></li>
+<li><div class="walk-text"><h3>Açın</h3><p class="on-pc">Programdaki büyük düğmeye basın. <b>Koruma açık</b> yazınca Discord’u açın.</p><p class="on-phone">Uygulamadaki büyük düğmeye dokunun. <b>Koruma açık</b> yazınca Discord’u açın.</p></div><div class="on-pc">${shot(pictures.windowsButton)}</div><div class="on-phone">${shot(pictures.androidOn, '', 'phone')}</div></li>
 </ol>
 <p class="three-more">Kurarken bir uyarı mı çıktı? <a href="/windows/#kurulum">Windows adımları</a> ve <a href="/android/#kurulum">Android adımları</a> her uyarıda neye basacağınızı gösterir. Hâlâ açılmıyorsa <a href="/sorun-giderme/">sorun giderme</a> sayfasına bakın.</p></section>
 <section class="wrap sec honest" aria-labelledby="ne-yapar"><h2 id="ne-yapar">Ne yapar, ne yapmaz</h2>
@@ -43,7 +43,7 @@ ${downloads()}
 <section class="wrap sec" id="cihazlar" aria-labelledby="cihaz-baslik"><h2 id="cihaz-baslik">Cihazınıza göre</h2>
 <ul class="devs">
 ${device('windows', 'Kurduktan sonra tek düğmeyle çalışır ve arka planda kalır. Neyin korunacağını siz seçersiniz: yalnızca Discord, engelli siteler, tarayıcıdaki her site ya da bütün bilgisayar.', 'Windows 10 (1809 ve sonrası) ve 11, 64 bit. Kurulumlu ya da taşınabilir.', `<a class="btn" data-start="windows" href="/windows/#indir">${icon('download')}<span>Windows için indir</span></a>`)}
-${device('android', 'Root gerekmez, tek dokunuşla bağlanır. Bütün uygulamaları, yalnızca seçtiklerinizi ya da seçtikleriniz dışındakileri kapsar. Hızlı Panel’den açıp kapatabilirsiniz.', 'Android 8.0 ve üzeri telefon ve tabletler.', `<a class="btn" data-start="android" href="/android/#indir">${icon('download')}<span>Android için indir</span></a>`)}
+${device('android', 'Root gerekmez, tek dokunuşla bağlanır. Bütün uygulamaları, yalnızca seçtiklerinizi ya da seçtikleriniz dışındakileri kapsar. Bildirim panelindeki düğmeden de açıp kapatabilirsiniz.', 'Android 8.0 ve üzeri telefon ve tabletler.', `<a class="btn" data-start="android" href="/android/#indir">${icon('download')}<span>Android için indir</span></a>`)}
 ${device('linux', 'Tek komutla kurulur, sistem servisi olarak çalışır. Bir masaüstü uygulaması ve komut satırı aracı vardır.', 'Ubuntu, Debian, Mint, Fedora, Arch, openSUSE ve systemd kullanan benzerleri.', '<a class="btn" href="/linux/#kurulum">Komutu göster</a>')}
 </ul>
 <p class="aside">iPhone, iPad ve Mac için DPI Bypass uygulaması yoktur.</p></section>

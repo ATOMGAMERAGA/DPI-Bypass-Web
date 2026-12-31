@@ -3,27 +3,37 @@ import { pictures } from './pictures.mjs';
 
 const updated = '2027-01-01';
 
-const windowsWalk = `<h2 id="kurulum">İndirdikten sonra ne yapacaksınız?</h2>
+const windowsWalk = `<h2 id="kurulum">Düğmeye bastıktan sonra ne yapacaksınız?</h2>
 ${walk([
-  ['İnen dosyayı açın', '<p>Klavyede <kbd>Ctrl</kbd> ve <kbd>J</kbd> tuşlarına birlikte basın. İndirdikleriniz açılır. Adı <b>DpiBypass-Setup</b> ile başlayan dosyaya tıklayın.</p>', shot(pictures.browser)],
+  ['İnen dosyayı açın', '<p>Dosya yaklaşık 80 MB. İnmesi birkaç dakika sürebilir, bitmesini bekleyin.</p><p>Sonra klavyede <kbd>Ctrl</kbd> ve <kbd>J</kbd> tuşlarına birlikte basın. İndirdikleriniz açılır. Adı <b>DpiBypass-Setup</b> ile başlayan dosyaya tıklayın.</p>', shot(pictures.browser)],
   ['Uyarı çıkarsa “Ek bilgi”ye basın', '<p>Mavi bir pencere çıkabilir. Önce <b>Ek bilgi</b> yazısına, sonra <b>Yine de çalıştır</b> düğmesine basın.</p><p>Windows ardından bir kez daha sorar. <b>Evet</b> deyin.</p><p class="small">Uyarı, programın ücretli dijital imzası olmadığı için çıkar. Dosyanın zararlı olduğunu söylemez, güvenli olduğunu da söylemez. Yalnızca bu siteden indirdiğiniz dosyada devam edin. Emin değilseniz önce <a href="/guvenli-mi/#dogrulama">gerçek dosya olduğunu doğrulayın</a>.</p>', shot(pictures.windowsWarning)],
   ['“Kur” düğmesine basın', '<p>Kutuları olduğu gibi bırakın, başka bir şey seçmeniz gerekmez. Yüzde yazısı 100 olana kadar bekleyin.</p>', shot(pictures.windowsSetup)],
   ['“Uygulamayı aç” düğmesine basın', '<p>Kurulum bitince <b>Her şey hazır</b> yazar. Mavi düğmeye basınca program açılır.</p>', shot(pictures.windowsDone)],
   ['Büyük yuvarlak düğmeye basın', '<p>Windows izin sorarsa <b>Evet</b> deyin. Program çalışan yolu kendisi arar, biraz bekleyin. Yeşil <b>Koruma açık</b> yazısını görünce hazırsınız.</p><p>Discord önceden açıksa tamamen kapatıp yeniden açın: saatin yanındaki <b>^</b> okuna basın, Discord simgesine sağ tıklayın, <b>Discord’dan çık</b> deyin.</p>', shot(pictures.windowsOn)]
 ])}
-<h3>Takıldığınız yer</h3>
+<h3>Takıldınız mı?</h3>
 ${faq([
   ['“Yine de çalıştır” yazısı yok', '<p>Windows 11’deki <b>Akıllı Uygulama Denetimi</b> açıksa imzasız programların hiçbirine izin vermez, tek programa izin verme seçeneği de yoktur. <b>Windows Güvenliği → Uygulama ve tarayıcı denetimi</b> bölümünden kapatılabilir. Bu, bütün programlar için bir korumayı kapatmak demektir. İstemiyorsanız bu bilgisayara kurmayın.</p>'],
   ['Kurdum ama programı bulamıyorum', '<p>Klavyedeki Windows tuşuna basın, <b>DPI Bypass</b> yazın ve Enter’a basın. Program zaten açıksa simgesi saatin yanındaki <b>^</b> okunun altındadır.</p>'],
   ['Koruma açık ama Discord açılmıyor', '<p>Discord’dan tamamen çıkıp yeniden açın. Olmazsa programın ana ekranındaki <b>Yeniden dene</b> yazısına basın. <a href="/sorun-giderme/">Diğer çözümler</a></p>']
 ])}`;
 
-const androidWalk = `<h2 id="kurulum">İndirdikten sonra ne yapacaksınız?</h2>
+const androidWalk = `<h2 id="kurulum">Düğmeye bastıktan sonra ne yapacaksınız?</h2>
 ${walk([
-  ['İnen dosyaya dokunun', '<p>İndirme bitince ekranda çıkan <b>Aç</b> yazısına dokunun.</p>', shot(pictures.androidOpen, '', 'phone')],
-  ['Kuruluma izin verin', '<p>…</p>', shot(pictures.androidAllow, '', 'phone')],
-  ['“Yükle” deyin', '<p>…</p>', shot(pictures.androidInstall, '', 'phone')],
-  ['Büyük düğmeye dokunun', '<p>…</p>', shot(pictures.androidOn, '', 'phone')]
+  ['“Yine de indir”e dokunun', '<p>Chrome “Dosya zararlı olabilir” diye sorarsa <b>Yine de indir</b> yazısına dokunun.</p><p class="small">Chrome bunu mağaza dışından inen uygulama dosyalarında sorar. Soru dosyanın zararlı olduğunu söylemez, güvenli olduğunu da söylemez. Yalnızca bu siteden indirdiğiniz dosyada devam edin.</p>', shot(pictures.androidKeep, '', 'phone')],
+  ['“Aç”a dokunun', '<p>İndirme bitince <b>Dosya indirildi</b> yazar. Yanındaki <b>Aç</b> yazısına dokunun.</p><p class="small">Kaçırdıysanız köşedeki <b>⋮</b> düğmesine, sonra <b>İndirilenler</b>’e dokunun. Dosya listenin başındadır.</p>', shot(pictures.androidOpen, '', 'phone')],
+  ['Kuruluma izin verin', '<p><b>Ayarlar</b>’a dokunun. Açılan sayfada <b>Bu kaynaktan izin ver</b> düğmesini açın.</p><p class="small">Bunu bir kez yaparsınız. Kurduktan sonra aynı yerden kapatabilirsiniz.</p>', shot(pictures.androidSettings, '', 'phone') + shot(pictures.androidAllow, '', 'phone')],
+  ['“Yükle”ye, sonra “Aç”a dokunun', '<p>Soru kendiliğinden gelmezse bir kez geri dönün. <b>Yükle</b> deyin, birkaç saniye bekleyin, sonra <b>Aç</b>’a dokunun.</p>', shot(pictures.androidInstall, '', 'phone') + shot(pictures.androidInstalled, '', 'phone')],
+  ['“Kuruluma başla”ya dokunun', '<p>Bildirim izni isterse <b>İzin ver</b> deyin. Sonra <b>Kuruluma başla</b>’ya dokunun.</p><p>“Yalnızca Discord için mi çalışsın?” diye sorarsa ve engelli siteleri de açmak istiyorsanız <b>Hayır, tüm uygulamalar</b> deyin. Kısayol sorusunda <b>Şimdi değil</b> diyebilirsiniz. En sonda <b>Başla</b>’ya dokunun.</p>', shot(pictures.androidStart, '', 'phone')],
+  ['Büyük yuvarlak düğmeye dokunun', '<p>Üzerinde <b>Bağlan</b> yazar.</p>', shot(pictures.androidButton, '', 'phone')],
+  ['“Tamam”a dokunun', '<p>Android VPN izni ister, <b>Tamam</b> deyin. Birkaç saniye bekleyin. <b>Koruma açık</b> yazınca hazırsınız.</p><p>Discord açıksa kapatıp yeniden açın.</p><p class="small">Bu izin telefonun içinde kalır. Trafiğiniz bir VPN sunucusuna gitmez. <a href="#vpn-izni">Neden gerekiyor?</a></p>', shot(pictures.androidVpn, '', 'phone') + shot(pictures.androidOn, '', 'phone')]
+])}
+<p class="small walk-note">Resimler uygulamanın yayındaki sürümünden, Android 14’te alındı. Telefonunuzun markasına göre yazılar biraz değişebilir.</p>
+<h3>Takıldınız mı?</h3>
+${faq([
+  ['Samsung’da “Otomatik Engelleyici” yüklemeye izin vermiyor', '<p>Samsung telefonlarda bu koruma, mağaza dışındaki uygulamaları durdurur. <b>Ayarlar → Güvenlik ve gizlilik → Otomatik Engelleyici</b> bölümünden kapatın, DPI Bypass’ı kurun, sonra yeniden açın.</p>'],
+  ['Google Play Protect uyarı veriyor', '<p>Play Protect, tanımadığı uygulamalarda <b>Uygulamayı tara</b> seçeneğini gösterir. Ona dokunun, tarama bitince kurulum devam eder. Tarama uygulamanın zararlı olduğunu söylerse kurmayın ve ' + ext(`${repo.android}/issues`, 'bize bildirin') + '.</p>'],
+  ['Koruma açık ama Discord açılmıyor', '<p>Discord’u son uygulamalar ekranından kapatıp yeniden açın. Olmazsa <b>Ayarlar → Bir sorun mu var?</b> bölümüne bakın. <a href="/sorun-giderme/#android">Diğer çözümler</a></p>']
 ])}`;
 
 export const windows = {
@@ -82,16 +92,18 @@ export const android = {
 <p>Root olmayan bir telefonda uygulamaların trafiğine dokunmanın yolu, Android’in VPN arayüzünü kullanmaktır. DPI Bypass bu arayüzü telefonun <em>içinde</em> bir tünel açmak için kullanır. Trafiğiniz uzaktaki bir VPN sunucusuna gitmez, IP adresiniz değişmez.</p>
 <p>Android aynı anda tek bir VPN uygulamasına izin verir. Başka bir VPN açıksa DPI Bypass’ı açtığınızda o kapanır.</p>
 <h2 id="uygulamalar">Hangi uygulamaları kapsasın?</h2>
+<p>Bir şey seçmek zorunda değilsiniz. Değiştirmek isterseniz <b>Uygulamalar</b> sekmesinde üç seçenek vardır.</p>
+${shot(pictures.androidScope, '', 'phone')}
 ${table('Android sürümündeki kapsam seçenekleri', ['Seçenek', 'Ne olur?'], [
   ['Tümü', 'Telefondaki bütün uygulamalar DPI Bypass üzerinden bağlanır.'],
-  ['Yalnızca seçili', 'Sadece işaretledikleriniz girer. Banka ve oyun uygulamalarınız hiç etkilenmez.'],
-  ['Seçili hariç', 'İşaretledikleriniz dışarıda kalır.']
+  ['Seçili', 'Sadece işaretledikleriniz girer. Banka ve oyun uygulamalarınız hiç etkilenmez.'],
+  ['Hariç', 'İşaretledikleriniz dışarıda kalır.']
 ])}
 <h2 id="vpn-tuneli">VPN’inizle birlikte kullanmak</h2>
 <p>Windscribe ya da Proton VPN gibi bir hizmetin <b>WireGuard yapılandırma dosyası</b> varsa DPI Bypass’ın <b>VPN Tüneli</b> ekranına ekleyebilirsiniz. Seçtiğiniz uygulamalar VPN’den, Discord gibi uygulamalar yerel yöntemden, kalanı doğrudan çıkar. Böylece iki uygulama arasında seçim yapmanız gerekmez.</p>
 <h2 id="kolayliklar">İşinize yarayabilecekler</h2>
-<ul><li><b>Hızlı Panel düğmesi:</b> Wi-Fi ve Bluetooth düğmelerinin yanından açıp kapatın.</li>
-<li><b>Duraklat:</b> VPN açıkken çalışmayan bir uygulama için bağlantıyı 5 dakika kapatır, sonra kendisi bağlanır.</li>
+<ul><li><b>Hızlı Ayarlar düğmesi:</b> Wi-Fi ve Bluetooth düğmelerinin yanından açıp kapatın.</li>
+<li><b>5 dakika ara ver:</b> VPN açıkken çalışmayan bir uygulama için bağlantıyı 5 dakika kapatır, sonra kendisi bağlanır.</li>
 <li><b>Bir sorun mu var?:</b> Ayarlar’daki bu ekran ağı, DNS’i ve engelli siteleri sırayla denetler, ne yapacağınızı söyler.</li>
 <li><b>Cihaz açılınca otomatik bağlan:</b> Telefonu yeniden başlatınca bağlantı kendiliğinden kurulur.</li></ul>
 <h2 id="guncelleme">Güncelleme</h2>
@@ -100,7 +112,7 @@ ${table('Android sürümündeki kapsam seçenekleri', ['Seçenek', 'Ne olur?'], 
 ${faq([
   ['Google Play’de var mı?', `<p>Hayır. Dosyayı yalnızca projenin ${ext(latest('android'), 'GitHub sürüm sayfasından')} indirin. Aynı adla başka yerlerde paylaşılan APK’lar bize ait değildir.</p>`],
   ['iPhone’da çalışır mı?', '<p>Hayır, APK yalnızca Android içindir. iPhone ve iPad için bir DPI Bypass uygulaması yok.</p>'],
-  ['Pilimi tüketir mi?', '<p>Bağlantı açık kaldığı sürece uygulama arka planda çalışır. Kullanımı <b>Ayarlar → Bu uygulama ne kadar kaynak yiyor?</b> bölümünden görebilirsiniz. Kapsamı “Yalnızca seçili” yapmak işlenen trafiği azaltır.</p>'],
+  ['Pilimi tüketir mi?', '<p>Bağlantı açık kaldığı sürece uygulama arka planda çalışır. Kullanımı <b>Ayarlar → Bu uygulama ne kadar kaynak yiyor?</b> bölümünden görebilirsiniz. Kapsamı “Seçili” yapmak işlenen trafiği azaltır.</p>'],
   ['Hotspot’a bağlanan bilgisayarda da işe yarar mı?', '<p>Hayır. Uygulama yalnızca kurulu olduğu telefonun trafiğini işler. Bilgisayara <a href="/windows/">Windows</a> ya da <a href="/linux/">Linux</a> sürümünü kurun.</p>']
 ])}`,
   next: [['/discord/', 'Discord’a VPN’siz giriş rehberi', 'Kurulumdan ilk girişe kadar.'], ['/sorun-giderme/#android', 'Android’de sorun giderme', 'Bağlanmıyor, arka planda kapanıyor, bir uygulama açılmıyor.']]

@@ -57,7 +57,7 @@ function schema(page) {
     graph.push({
       '@type': 'SoftwareApplication', '@id': `${url}#uygulama`, name: `DPI Bypass ${p.name}`, url, description: page.description, inLanguage: 'tr',
       applicationCategory: 'UtilitiesApplication', operatingSystem: page.os, isAccessibleForFree: true,
-      downloadUrl: page.app === 'linux' ? repo.linux : latest(page.app), image: `${site}/assets/img/logo-512.png`,
+      downloadUrl: page.app === 'linux' ? repo.linux : latest(page.app), image: `${site}/assets/img/logo-512.png`, screenshot: `${site}/assets/img/${{ windows: 'uygulama/windows-acik', android: 'uygulama/android-acik', linux: 'linux-durum-light' }[page.app]}.webp`,
       license: 'https://www.gnu.org/licenses/gpl-3.0.html', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, author: maker
     });
   }
@@ -161,19 +161,20 @@ const wrong = {
 /** Tek platformun indirme düğmesi. /indir/… adresi sunucuda son sürümün dosyasına yönlenir, JS gerekmez. */
 export function download(id) {
   return `<div class="dl-one" id="indir" data-dl="${id}"><a class="btn btn-l" data-release="${id}" href="/indir/${id}" rel="nofollow">${icon('download')}<span>${platforms[id].name} için indir</span></a>
-<p class="dl-note" data-dl-note role="status">Ücretsiz. ${id === 'windows' ? 'Windows 10 ve 11 içindir.' : 'Android 8.0 ve üzeri içindir.'}</p>
+<p class="dl-note" data-dl-note role="status">Ücretsiz. ${id === 'windows' ? 'EXE dosyası, yaklaşık 80 MB. Windows 10 ve 11 içindir.' : 'APK dosyası, yaklaşık 24 MB. Android 8.0 ve üzeri içindir.'}</p>
 ${wrong[id]}<p class="tip wrong on-yok">iPhone, iPad ve Mac’te çalışan bir sürüm yok.</p>
 ${id === 'android' ? inApp : ''}</div>`;
 }
 
-const picture = ({ src, alt, w, h, small, dark }) => {
+const picture = ({ src, alt, w, h, small, dark, ring }) => {
   const img = (tone, text) => `<img${dark ? ` class="on-${tone}"` : ''} src="/assets/img/uygulama/${src}${tone === 'dark' ? '-koyu' : ''}.webp"${small ? ` srcset="/assets/img/uygulama/${src}${tone === 'dark' ? '-koyu' : ''}-${small}.webp ${small}w, /assets/img/uygulama/${src}${tone === 'dark' ? '-koyu' : ''}.webp ${w}w" sizes="(min-width: 960px) 560px, 92vw"` : ''} width="${w}" height="${h}" loading="lazy" decoding="async" alt="${text}">`;
-  return img('light', alt) + (dark ? img('dark', alt) : '');
+  const mark = ring ? `<i class="ring" style="left:${ring[0]}%;top:${ring[1]}%;width:${ring[2]}%;height:${ring[3]}%"></i>` : '';
+  return `<span class="pic">${img('light', alt)}${dark ? img('dark', alt) : ''}${mark}</span>`;
 };
 export const shot = (image, caption = '', cls = '') => `<figure class="shot ${cls}">${picture(image)}${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>`;
 
 /** Resimli adımlar: her adımda basılacak tek şey. */
-export const walk = steps => `<ol class="walk">${steps.map(([title, text, media = '']) => `<li><div class="walk-text"><h3>${title}</h3>${text}</div>${media}</li>`).join('')}</ol>`;
+export const walk = steps => `<ol class="walk">${steps.map(([title, text, media = '']) => `<li><div class="walk-text"><h3>${title}</h3>${text}</div>${media && `<div class="walk-media">${media}</div>`}</li>`).join('')}</ol>`;
 
 export const faq = items => `<div class="faq">${items.map(([q, a]) => `<details><summary><h3>${q}</h3></summary><div>${a}</div></details>`).join('')}</div>`;
 
@@ -185,7 +186,7 @@ const byline = page => `<p class="byline">Güncelleme: <time datetime="${page.up
 
 /** Rehber düzeni: gövdedeki <h2 id="…"> başlıklarından içindekiler listesi çıkarır. */
 export function guide(page) {
-  const toc = [...page.body.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)].map(([, id, text]) => `<li><a href="#${id}">${text.replace(/<[^>]+>/g, '')}</a></li>`).join('');
+  const toc = (page.walk ? '<li><a href="#kurulum">Kurulum adımları</a></li>' : '') + [...page.body.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)].map(([, id, text]) => `<li><a href="#${id}">${text.replace(/<[^>]+>/g, '')}</a></li>`).join('');
   return `<main id="icerik" class="wrap guide">
 <header class="guide-head"><nav class="crumbs" aria-label="Konum"><a href="/">DPI Bypass</a><span aria-hidden="true">/</span><span aria-current="page">${page.crumb}</span></nav>
 <h1>${page.h1}</h1>

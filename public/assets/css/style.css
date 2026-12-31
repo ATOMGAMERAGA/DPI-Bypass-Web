@@ -121,9 +121,14 @@ em{padding-right:.06em}
 .walk-text::before{content:counter(w);position:absolute;left:0;top:-5px;width:48px;height:40px;display:grid;place-items:center;border-radius:99px 6px 6px 99px;background:var(--blue);color:var(--on-blue);font-weight:700;font-size:1.25rem;font-variant-numeric:tabular-nums}
 .walk h3{font-size:clamp(1.375rem,1.2rem + .7vw,1.625rem);line-height:1.2;margin-bottom:10px}
 .walk p{font-size:1.125rem}.walk p+p{margin-top:12px}.walk .small{font-size:1rem}
-.walk .shot{max-width:640px}.shot.phone{max-width:270px}.shot.phone img{border-radius:24px}
+.walk .shot{max-width:640px}.shot.phone{max-width:400px}.walk-media{display:grid;gap:20px;align-content:start}
+.prose .shot{margin-block:28px}
+.pic{display:block;position:relative}
+/* Basılacak yer. Resim gerçek ekrandır, halka sonradan eklenir. */
+.ring{position:absolute;border:3px solid #e5484f;border-radius:12px;box-shadow:0 0 0 2px #fff}
 .walk-box{padding-top:clamp(36px,5vw,56px)}
-.walk-box>.faq{margin-top:20px}
+.walk-box>.faq{margin-top:20px}.walk-box+.byline{margin-top:28px}
+.walk-note{margin-top:22px}
 .walk-box>h3{margin-top:28px;font-size:1.375rem}
 .pair{display:flex;flex-wrap:wrap;gap:18px}
 .pair .shot{flex:1 1 200px}
