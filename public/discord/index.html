@@ -21,11 +21,11 @@
 <meta property="og:image:alt" content="Discord’a VPN’siz nasıl girilir?">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/archivo-tr.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=18019aecfe">
+<link rel="stylesheet" href="/assets/css/style.css?v=49a92475cb">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<script>(function(d){d.className='js';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
+<script>(function(d){var u=navigator.userAgent;d.className='js';if(/Edg/.test(u))d.dataset.edge='';d.dataset.os=/Android/i.test(u)?'android':/iPhone|iPad|iPod|Mac|CrOS/i.test(u)?'yok':/Linux|X11/i.test(u)?'linux':'windows';try{var t=localStorage.getItem('dpib-theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})(document.documentElement)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://dpi.atomland.xyz/discord/#yazi","headline":"Discord’a VPN’siz nasıl girilir?","description":"Discord’a VPN kullanmadan girmek için Windows, Android ve Linux adımları. DNS değiştirmek neden yetmiyor, Discord yasağı kalktı mı, açılmazsa ne yapmalı?","inLanguage":"tr","mainEntityOfPage":"https://dpi.atomland.xyz/discord/","image":"https://dpi.atomland.xyz/assets/img/social/discord.png","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Organization","name":"DPI Bypass","url":"https://dpi.atomland.xyz/"},"publisher":{"@type":"Organization","@id":"https://dpi.atomland.xyz/#proje","name":"DPI Bypass","url":"https://dpi.atomland.xyz/","logo":"https://dpi.atomland.xyz/assets/img/logo-512.png","founder":{"@type":"Person","@id":"https://dpi.atomland.xyz/#yapimci","name":"Atom Gamer Arda A.G.A","url":"https://github.com/ATOMGAMERAGA"},"sameAs":["https://github.com/ATOMGAMERAGA/DPI-Bypass-Windows","https://github.com/ATOMGAMERAGA/DPI-Bypass-Android","https://github.com/ATOMGAMERAGA/DPI-Bypass-Linux"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DPI Bypass","item":"https://dpi.atomland.xyz/"},{"@type":"ListItem","position":2,"name":"Discord’a giriş","item":"https://dpi.atomland.xyz/discord/"}]}]}</script>
 </head>
 <body data-page="discord">
@@ -41,21 +41,23 @@
 <header class="guide-head"><nav class="crumbs" aria-label="Konum"><a href="/">DPI Bypass</a><span aria-hidden="true">/</span><span aria-current="page">Discord’a giriş</span></nav>
 <h1>Discord’a VPN’siz nasıl girilir?</h1>
 <div class="lead"><p>Cihazınıza DPI Bypass’ı kurun, açın ve Discord’u yeniden başlatın. Discord engeli, bağlantının ilk paketindeki site adına bakarak çalışır. Uygulama bu paketi cihazınızda böldüğü için VPN sunucusuna gerek kalmaz.</p></div>
-<div class="dl" id="indir"><div class="dl-bar"><a class="dl-seg" data-os="windows" data-release="windows" href="https://github.com/ATOMGAMERAGA/DPI-Bypass-Windows/releases/latest"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 4.5 11 3.4v8.1H3zM12.5 3.2 21 2v9.5h-8.500zM3 13h8v8.100L3 20zM12.500 13H21v9l-8.500-1.200z" fill="currentColor" stroke="none"/></svg><span><b>Windows</b><small>10 ve 11 · EXE</small></span></a><a class="dl-seg" data-os="android" data-release="android" href="https://github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/latest"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3.500 17a8.500 8.500 0 0 1 17 0zM7 9.500 5.200 6.400M17 9.500l1.800-3.100"/><path d="M8.600 13.600h.01M15.400 13.600h.01" stroke-width="2.600"/></svg><span><b>Android</b><small>8.0 ve üzeri · APK</small></span></a><a class="dl-seg" data-os="linux" href="/linux/#kurulum"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect x="2.500" y="4" width="19" height="16" rx="2.500"/><path d="m6.500 9 3.200 3-3.200 3M12 15.500h5"/></svg><span><b>Linux</b><small>Tek komutla kurulum</small></span></a></div>
-<p class="dl-note" data-dl-note role="status">Ücretsiz. Dosyalar doğrudan projenin GitHub sayfasından iner.</p></div>
+<div class="go" id="indir"><p class="go-none">iPhone, iPad ve Mac için uygulama yok. Windows bilgisayarınız ya da Android telefonunuz varsa o cihazda bu sayfayı açın.</p>
+<div class="go-list"><a class="go-to" data-os="windows" data-start="windows" href="/windows/#indir"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 4.5 11 3.4v8.1H3zM12.5 3.2 21 2v9.5h-8.500zM3 13h8v8.100L3 20zM12.500 13H21v9l-8.500-1.200z" fill="currentColor" stroke="none"/></svg><span><b>Windows için indir</b><small>Windows 10 ve 11</small></span></a><a class="go-to" data-os="android" data-start="android" href="/android/#indir"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3.500 17a8.500 8.500 0 0 1 17 0zM7 9.500 5.200 6.400M17 9.500l1.800-3.100"/><path d="M8.600 13.600h.01M15.400 13.600h.01" stroke-width="2.600"/></svg><span><b>Android için indir</b><small>Android telefon ve tablet</small></span></a><a class="go-to" data-os="linux" href="/linux/#kurulum"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect x="2.500" y="4" width="19" height="16" rx="2.500"/><path d="m6.500 9 3.200 3-3.200 3M12 15.500h5"/></svg><span><b>Linux için indir</b><small>Ubuntu, Fedora, Arch…</small></span></a></div>
+<p class="tip" data-inapp hidden>Bu sayfa başka bir uygulamanın içinde açılmış. Dosya inmezse köşedeki <b>⋮</b> düğmesine, sonra <b>Tarayıcıda aç</b> yazısına dokunun.</p></div>
 <p class="byline">Güncelleme: <time datetime="2027-01-01">1 Ocak 2027</time></p></header>
+
 <div class="guide-grid"><aside class="toc"><details open><summary>Bu sayfada</summary><ol><li><a href="#durum">Discord yasağı kalktı mı?</a></li><li><a href="#windows">Bilgisayarda (Windows 10 ve 11)</a></li><li><a href="#android">Telefonda (Android)</a></li><li><a href="#linux">Linux’ta</a></li><li><a href="#iphone-mac">iPhone, iPad ve Mac’te</a></li><li><a href="#dns">DNS değiştirmek yeter mi?</a></li><li><a href="#acilmazsa">Yine de açılmıyorsa</a></li><li><a href="#sorular">Sık sorulanlar</a></li></ol></details><script>if(matchMedia('(max-width:959px)').matches)document.querySelector('.toc details').open=false</script></aside>
 <article class="prose">
 <h2 id="durum">Discord yasağı kalktı mı?</h2>
 <p><b>1 Ocak 2027 itibarıyla hayır.</b> Discord’a erişim Ekim 2024’te Ankara 1. Sulh Ceza Hakimliği kararıyla engellendi. <a href="https://www.kocaelitv.com.tr/discord-neden-acilmiyor-coktu-mu-14-aralik-discord-erisim-engeli-kalkti-mi" target="_blank" rel="noopener">14 Aralık 2026 tarihli habere göre</a> engelin kaldırıldığına dair resmî bir karar yok. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu’nun <a href="https://www.gzt.com/gundem/robloxun-ardindan-gozler-discorda-cevrildi-discord-erisim-engeli-kalkti-mi-bakanliktan-yesil-isik-muhtemelen-acacagiz-4233744" target="_blank" rel="noopener">Haziran 2026’da haberlere yansıyan sözü</a> “Muhtemelen bir müddet sonra açacağız” oldu, ancak tarih verilmedi.</p>
 <p>Engel kalktığında bu sayfayı güncelleyeceğiz. O gün DPI Bypass’a Discord için ihtiyacınız kalmaz.</p>
 <h2 id="windows">Bilgisayarda (Windows 10 ve 11)</h2>
-<ol class="steps"><li><h3>Kurun</h3><p><a href="/windows/#indir">DPI Bypass Windows’u indirin</a> ve kurulum dosyasını çalıştırın.</p></li>
+<ol class="steps"><li><h3>Kurun</h3><p><a href="/windows/#indir">DPI Bypass Windows’u indirin</a> ve kurulum dosyasını açın. <a href="/windows/#kurulum">Çıkan her pencerede neye basacağınız burada.</a></p></li>
 <li><h3>Korumayı açın</h3><p>Büyük düğmeye basın, yönetici onayını verin. Uygulama <b>Koruma açık</b> diyene kadar bekleyin.</p></li>
 <li><h3>Discord’dan tamamen çıkın</h3><p>Pencereyi kapatmak yetmez. Saatin yanındaki Discord simgesine sağ tıklayıp <b>Discord’dan çık</b> deyin, sonra yeniden açın.</p></li></ol>
 <p>Discord’u tarayıcıdan kullanıyorsanız <b>Neler korunsun</b> sayfasında önerilen seçenekte kalın ve tarayıcıyı yeniden başlatın.</p>
 <h2 id="android">Telefonda (Android)</h2>
-<ol class="steps"><li><h3>APK’yı kurun</h3><p><a href="/android/#indir">DPI Bypass Android’i indirin</a>, açın ve kurulum iznini verin. Root gerekmez.</p></li>
+<ol class="steps"><li><h3>APK’yı kurun</h3><p><a href="/android/#indir">DPI Bypass Android’i indirin</a>, açın ve kurulum iznini verin. Root gerekmez. <a href="/android/#kurulum">Resimli adımlar burada.</a></p></li>
 <li><h3>“Sadece Discord”u seçin</h3><p>Uygulama telefonda Discord’u bulursa sorar. Bunu seçerseniz banka ve oyun uygulamalarınız hiç etkilenmez.</p></li>
 <li><h3>Bağlanın</h3><p>Büyük düğmeye dokunup VPN isteğini onaylayın. Bu yerel bir izindir, trafiğiniz bir VPN sunucusuna gitmez.</p></li></ol>
 <h2 id="linux">Linux’ta</h2>
@@ -78,7 +80,7 @@
 <p class="foot-note">DPI Bypass bir VPN değildir; IP adresinizi gizlemez ve anonimlik sağlamaz. Discord ve adı geçen diğer markalar sahiplerine aittir, bu proje onlarla bağlantılı değildir.</p>
 </div></footer>
 <div class="toast" data-toast role="status" aria-live="polite"></div>
-<script src="/assets/js/downloads.js?v=18019aecfe" defer></script>
-<script src="/assets/js/app.js?v=18019aecfe" defer></script>
+<script src="/assets/js/downloads.js?v=49a92475cb" defer></script>
+<script src="/assets/js/app.js?v=49a92475cb" defer></script>
 </body>
 </html>

@@ -70,6 +70,7 @@ Cloudflare kullanıyorsanız sertifika gelene kadar bulut simgesini gri (DNS onl
 curl -I https://dpi.atomland.xyz            # 200
 curl    https://dpi.atomland.xyz/healthz    # ok
 curl -I https://dpi.atomland.xyz/windows    # 301, location: /windows/
+curl -I https://dpi.atomland.xyz/indir/windows   # 302, location: …/DpiBypass-Setup-….exe
 ```
 
 Autodeploy açıksa `main` dalına gelen her değişiklik kendiliğinden yayınlanır.
@@ -83,6 +84,7 @@ Autodeploy açıksa `main` dalına gelen her değişiklik kendiliğinden yayınl
 | **404, Traefik'in düz metin sayfası** | Domain kaydı eksik ya da Host yanlış yazılmış. |
 | **Sertifika gelmiyor** | DNS kaydı henüz yayılmamış ya da Cloudflare proxy'si açık. Proxy'yi gri yapıp yeniden dağıtın. |
 | **`failed to read dockerfile`** | **Docker File** alanına `Dockerfile` yazın. |
+| **`/indir/windows` dosya yerine sürüm sayfasını açıyor** | Sunucu `api.github.com` adresine ulaşamıyor. Servisin günlüğünde `Son sürüm:` satırı olmalı; dağıtımdan sonra bir dakika bekleyin. |
 | **Gönderdim, site değişmedi** | **Autodeploy** kapalı ya da **Branch** `main` değil. **Deploy** düğmesi elle de dağıtır. |
 
 ## Yayından sonra

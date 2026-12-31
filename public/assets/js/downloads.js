@@ -9,14 +9,36 @@
     android: 'ATOMGAMERAGA/DPI-Bypass-Android'
   };
 
-  function detectOS(nav) {
-    var ua = nav.userAgent || '';
-    var platform = (nav.userAgentData && nav.userAgentData.platform) || nav.platform || '';
-    if (/Android/i.test(ua + platform)) return 'android';
-    if (/iPhone|iPad|iPod|Mac|CrOS/i.test(ua + platform)) return null;
-    if (/Windows|Win32|Win64|WOW64/i.test(ua + platform)) return 'windows';
-    if (/Linux|X11/i.test(ua + platform)) return 'linux';
-    return null;
+  var files = {
+    windows: /^https:\/\/github\.com\/ATOMGAMERAGA\/DPI-Bypass-Windows\/releases\/download\/[\w.-]+\/(DpiBypass-Setup-[\d.]+\.exe)$/,
+    android: /^https:\/\/github\.com\/ATOMGAMERAGA\/DPI-Bypass-Android\/releases\/download\/[\w.-]+\/(DPIBypass-[\d.]+\.apk)$/
+  };
+
+  /* Sunucunun bildiği son sürüm. Bilmiyorsa null döner. */
+  async function serverRelease(platform, options) {
+    options = options || {};
+    var controller = new AbortController();
+    var timer = setTimeout(function () { controller.abort(); }, options.timeout || 3000);
+    try {
+      var response = await (options.fetch || fetch)('/surum.json', { signal: controller.signal, credentials: 'omit' });
+      if (!response.ok) return null;
+      var release = (await response.json())[platform];
+      var match = release && files[platform].exec(release.url);
+      return match ? { href: release.url, version: release.version, fileName: match[1], fallback: false } : null;
+    } catch (_) {
+      return null;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function findRelease(platform, options) {
+    return (await serverRelease(platform, options)) || latestRelease(platform, options);
+  }
+
+  /* TikTok, Instagram gibi uygulamaların kendi içinde açtığı tarayıcı mı? */
+  function inApp(nav) {
+    return /; wv\)|Instagram|FBA[NV]|FB_IAB|BytedanceWebview|musical_ly|TikTok|Snapchat/i.test(nav.userAgent || '');
   }
 
   async function latestRelease(platform, options) {
@@ -64,5 +86,5 @@
     }
   }
 
-  return { detectOS: detectOS, latestRelease: latestRelease };
+  return { latestRelease: latestRelease, serverRelease: serverRelease, findRelease: findRelease, inApp: inApp };
 });

@@ -41,53 +41,54 @@
     });
   }
 
-  /* İndirme: bağlantılar GitHub'daki son sürüm sayfasını gösterir; dosyanın kendisi bulunursa oraya döner. */
+  /* İndirme. Ana sayfadaki düğme cihazın sayfasını açar ve indirmeyi orada başlatır; böylece
+     dosya inerken kurulum adımları ekranda olur. Düğmenin kendisi JS olmadan da çalışır. */
   var helper = window.DPIBypassDownloads;
-  var links = all('[data-release]');
-  var lookups = {};
-  function lookup(platform) {
-    if (!lookups[platform]) {
-      lookups[platform] = helper.latestRelease(platform).then(function (release) {
-        links.forEach(function (link) {
-          if (link.dataset.release !== platform) return;
-          link.href = release.href;
-          link.dataset.ready = '1';
-        });
-        if (!release.fallback && links.length && (one('.dl-one') || root.dataset.os === platform)) {
-          var note = one('[data-dl-note]');
-          if (note && !note.dataset.keep) note.textContent = 'Son sürüm: ' + release.version.replace(/^v/, '') + ' · ' + release.fileName;
-        }
-        return release;
-      });
-    }
-    return lookups[platform];
-  }
-  if (helper) {
-    var os = helper.detectOS(navigator);
-    if (os) {
-      root.dataset.os = os;
-      all('.dl-seg').forEach(function (segment) { segment.classList.toggle('is-mine', segment.dataset.os === os); });
-    } else {
-      all('.dl [data-dl-note]').forEach(function (note) {
-        note.dataset.keep = '1';
-        note.textContent = 'iPhone, iPad ve Mac için uygulama yok. Bu dosyalar Windows, Android ve Linux içindir.';
-      });
-    }
-    links.forEach(function (link) {
-      var platform = link.dataset.release;
-      ['pointerenter', 'focus', 'touchstart'].forEach(function (name) {
-        link.addEventListener(name, function () { lookup(platform); }, { passive: true, once: true });
-      });
-      link.addEventListener('click', function (event) {
-        if (link.dataset.ready || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        notify('Son sürüm hazırlanıyor…');
-        lookup(platform).then(function (release) { window.location.href = release.href; });
-      });
+  var pending = 'dpib-indir';
+  all('[data-start]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      try { sessionStorage.setItem(pending, link.dataset.start); } catch (_) {}
     });
-    var first = one('.dl-one [data-release]');
-    var mine = first ? first.dataset.release : (os === 'windows' || os === 'android') && one('.dl') ? os : '';
-    if (mine) setTimeout(function () { lookup(mine); }, 400);
+  });
+  if (helper && root.dataset.os === 'android' && helper.inApp(navigator)) all('[data-inapp]').forEach(function (tip) { tip.hidden = false; });
+
+  var box = one('[data-dl]');
+  if (box && helper) {
+    var platform = box.dataset.dl;
+    var button = box.querySelector('[data-release]');
+    var note = box.querySelector('[data-dl-note]');
+    var file = platform === 'windows' ? 'DpiBypass-Setup' : 'DPIBypass';
+    var found = helper.findRelease(platform).then(function (release) {
+      button.href = release.href;
+      if (release.fallback) {
+        button.target = '_blank';
+        button.rel = 'noopener nofollow';
+        note.innerHTML = 'Açılan sayfada adı <b>' + file + '</b> ile başlayan yazıya basın, dosya iner.';
+      } else if (!box.classList.contains('is-started')) {
+        note.textContent += ' Sürüm ' + release.version.replace(/^v/, '') + '.';
+      }
+      return release;
+    });
+    var started = function (release) {
+      if (release.fallback) return;
+      box.classList.add('is-started');
+      note.innerHTML = '<b>İndirme başladı.</b> Dosyanın adı <span></span>. Başlamadıysa <a rel="nofollow">buraya basın</a>. Sonra aşağıdaki adımları sırayla yapın.';
+      note.querySelector('span').textContent = release.fileName;
+      note.querySelector('a').href = release.href;
+      box.scrollIntoView({ block: 'start' });
+    };
+    button.addEventListener('click', function (event) {
+      if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      found.then(started);
+    });
+    var wanted = null;
+    try { wanted = sessionStorage.getItem(pending); sessionStorage.removeItem(pending); } catch (_) {}
+    if (wanted === platform) found.then(function (release) {
+      if (release.fallback) return;
+      started(release);
+      window.location.href = release.href;
+    });
   }
 
   /* Komut kopyalama */

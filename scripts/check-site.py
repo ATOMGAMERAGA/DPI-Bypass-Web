@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent / 'public'
 SITE = 'https://dpi.atomland.xyz'
 NS = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+NGINX = (ROOT.parent / 'nginx.conf').read_text(encoding='utf-8')
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 
 
@@ -139,6 +140,10 @@ for route, page in pages.items():
         target_route = url.path or route
         assert target_route.startswith('/'), (route, href, 'İç bağlantı kökten başlamalı')
         assert not target_route.endswith('index.html'), (route, href, 'Klasör adresi kullanın')
+        if target_route.startswith('/indir/'):
+            name = target_route.removeprefix('/indir/')
+            assert f'location = {target_route} {{' in NGINX and (ROOT.parent / f'docker/son-surum/{name}.conf').is_file(), (route, href, 'Sunucuda bu indirme adresi yok')
+            continue
         target = local_file(target_route)
         assert target.is_file(), (route, href, 'Bağlantının hedefi yok')
         if url.fragment:

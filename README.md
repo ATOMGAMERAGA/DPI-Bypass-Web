@@ -26,6 +26,7 @@ kurulumu ya da derleme gerekmez; Docker yalnızca `public/` klasörünü sunar.
 | --- | --- |
 | `scripts/site/` | Sayfa metinleri (`home`, `apps`, `guides`) ve ortak şablon (`layout`) |
 | `scripts/build-site.mjs` | Metinlerden HTML, 404, sitemap ve robots üretir |
+| `docker/` | İndirme adreslerini güncel tutan betik ve ilk değerleri |
 | `public/` | Yayınlanan her şey. HTML dosyaları üretilir, elle değiştirmeyin |
 | `public/assets/` | CSS, JavaScript, yazı tipleri ve görseller |
 
@@ -44,7 +45,11 @@ kurulumu ya da derleme gerekmez; Docker yalnızca `public/` klasörünü sunar.
 3. Üretilen `public/` dosyalarıyla birlikte `main` dalına gönderin.
 
 Yerelde bakmak için `python3 -m http.server 4173 --directory public` çalıştırıp
-`http://127.0.0.1:4173` adresini açın.
+`http://127.0.0.1:4173` adresini açın. İndirme adresleri yalnızca Docker imajında çalışır:
+`docker build -t dpi-web . && docker run --rm -p 8080:80 dpi-web`.
+
+Uygulama ekranları `public/assets/img/uygulama/` içindedir ve yayındaki sürümlerden
+alınmıştır. Arayüz değişirse yenileyin; listesi `scripts/site/pictures.mjs` dosyasında.
 
 CSS ve JavaScript adresleri içerik özeti taşır, bu yüzden değişiklik ziyaretçiye hemen
 ulaşır. Yazı tipi dosyasını değiştirirseniz adını da değiştirin: sunucu onu bir yıl
@@ -55,9 +60,12 @@ Chromium, `playwright-core` ve `sharp` ister; komutu dosyanın başında yazar.
 
 ## İndirmeler
 
-- **Windows ve Android:** Düğmeler GitHub'daki `releases/latest` sayfasını gösterir.
-  JavaScript açıksa son kararlı Setup EXE ya da APK dosyası bulunur ve doğrudan iner.
-  Taslak, ön sürüm ve debug dosyaları seçilmez.
+- **Windows ve Android:** Düğmelerin adresi `/indir/windows` ve `/indir/android`.
+  Sunucu bu adresleri en yeni kararlı sürümün dosyasına yönlendirir; JavaScript gerekmez.
+  `docker/40-son-surum.sh` GitHub'a on dakikada bir sorar. GitHub'a hiç ulaşamazsa
+  adresler sürüm sayfasını açar.
+- Ana sayfadaki düğme cihazın sayfasını açar, indirme orada başlar. Böylece dosya inerken
+  resimli kurulum adımları ekranda olur.
 - **Linux:** Komut, resmî deponun `main/install.sh` betiğini kullanır.
 
 Sürüm numarası sitede hiçbir yerde sabit değildir; yeni sürümde siteyi güncellemek gerekmez.

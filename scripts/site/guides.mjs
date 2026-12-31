@@ -16,12 +16,12 @@ export const discord = {
 <p><b>1 Ocak 2027 itibarıyla hayır.</b> Discord’a erişim Ekim 2024’te Ankara 1. Sulh Ceza Hakimliği kararıyla engellendi. ${ext('https://www.kocaelitv.com.tr/discord-neden-acilmiyor-coktu-mu-14-aralik-discord-erisim-engeli-kalkti-mi', '14 Aralık 2026 tarihli habere göre')} engelin kaldırıldığına dair resmî bir karar yok. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu’nun ${ext('https://www.gzt.com/gundem/robloxun-ardindan-gozler-discorda-cevrildi-discord-erisim-engeli-kalkti-mi-bakanliktan-yesil-isik-muhtemelen-acacagiz-4233744', 'Haziran 2026’da haberlere yansıyan sözü')} “Muhtemelen bir müddet sonra açacağız” oldu, ancak tarih verilmedi.</p>
 <p>Engel kalktığında bu sayfayı güncelleyeceğiz. O gün DPI Bypass’a Discord için ihtiyacınız kalmaz.</p>
 <h2 id="windows">Bilgisayarda (Windows 10 ve 11)</h2>
-<ol class="steps"><li><h3>Kurun</h3><p><a href="/windows/#indir">DPI Bypass Windows’u indirin</a> ve kurulum dosyasını çalıştırın.</p></li>
+<ol class="steps"><li><h3>Kurun</h3><p><a href="/windows/#indir">DPI Bypass Windows’u indirin</a> ve kurulum dosyasını açın. <a href="/windows/#kurulum">Çıkan her pencerede neye basacağınız burada.</a></p></li>
 <li><h3>Korumayı açın</h3><p>Büyük düğmeye basın, yönetici onayını verin. Uygulama <b>Koruma açık</b> diyene kadar bekleyin.</p></li>
 <li><h3>Discord’dan tamamen çıkın</h3><p>Pencereyi kapatmak yetmez. Saatin yanındaki Discord simgesine sağ tıklayıp <b>Discord’dan çık</b> deyin, sonra yeniden açın.</p></li></ol>
 <p>Discord’u tarayıcıdan kullanıyorsanız <b>Neler korunsun</b> sayfasında önerilen seçenekte kalın ve tarayıcıyı yeniden başlatın.</p>
 <h2 id="android">Telefonda (Android)</h2>
-<ol class="steps"><li><h3>APK’yı kurun</h3><p><a href="/android/#indir">DPI Bypass Android’i indirin</a>, açın ve kurulum iznini verin. Root gerekmez.</p></li>
+<ol class="steps"><li><h3>APK’yı kurun</h3><p><a href="/android/#indir">DPI Bypass Android’i indirin</a>, açın ve kurulum iznini verin. Root gerekmez. <a href="/android/#kurulum">Resimli adımlar burada.</a></p></li>
 <li><h3>“Sadece Discord”u seçin</h3><p>Uygulama telefonda Discord’u bulursa sorar. Bunu seçerseniz banka ve oyun uygulamalarınız hiç etkilenmez.</p></li>
 <li><h3>Bağlanın</h3><p>Büyük düğmeye dokunup VPN isteğini onaylayın. Bu yerel bir izindir, trafiğiniz bir VPN sunucusuna gitmez.</p></li></ol>
 <h2 id="linux">Linux’ta</h2>
@@ -135,20 +135,23 @@ export const trouble = {
 <h2 id="ilk-uc">Önce bu üçünü yapın</h2>
 <ol class="steps"><li><h3>Uygulamayı ya da tarayıcıyı tamamen kapatıp açın</h3><p>Koruma açılmadan önce kurulan bağlantılar eski hâliyle kalır. Discord’da pencereyi kapatmak yetmez, simgesinden çıkın.</p></li>
 <li><h3>Diğer araçları kapatın</h3><p>VPN, GoodbyeDPI, Zapret ya da SplitWire açıksa kapatın. Aynı paketlere iki program birden dokunmamalı.</p></li>
-<li><h3>Yöntemi yeniden aratın</h3><p>Windows’ta <b>Yöntem → Yeniden tara</b>, Android’de <b>Ayarlar → Bir sorun mu var?</b>, Linux’ta <b>Yöntemi yeniden ara</b>.</p></li></ol>
+<li><h3>Yöntemi yeniden aratın</h3><p>Windows’ta ana ekrandaki <b>Yeniden dene</b> yazısına basın. Android’de <b>Ayarlar → Bir sorun mu var?</b>, Linux’ta <b>Yöntemi yeniden ara</b> deyin.</p></li></ol>
+<h2 id="indirme">İndirirken ya da kurarken</h2>
+${fix('inmiyor', 'Düğmeye bastım, dosya inmedi', `<p>Sayfayı TikTok, Instagram ya da başka bir uygulamanın içinden açtıysanız dosya inmez. Köşedeki <b>⋮</b> düğmesine, sonra <b>Tarayıcıda aç</b> yazısına dokunun. Tarayıcıda da inmiyorsa dosyayı GitHub’daki sürüm sayfasından alın: ${ext(latest('windows'), 'Windows')}, ${ext(latest('android'), 'Android')}.</p>`)}
+${fix('uyari', 'Kurarken uyarı çıkıyor, devam edemiyorum', '<p>Hangi pencerede neye basacağınızı resimlerle gösterdik: <a href="/windows/#kurulum">Windows adımları</a>, <a href="/android/#kurulum">Android adımları</a>. Samsung telefonlarda Otomatik Engelleyici, Windows 11’de Akıllı Uygulama Denetimi kurulumu tümden durdurabilir; ikisi de o sayfalarda, <b>Takıldınız mı?</b> bölümünde.</p>')}
 <h2 id="discord">Discord belirtileri</h2>
 ${fix('guncelleme-ekrani', '“Checking for updates” ekranında kalıyor', '<p>Discord açılırken güncelleme sunucusuna ulaşamıyordur. Discord’dan tamamen çıkın, önce DPI Bypass’ı açıp korumanın devreye girmesini bekleyin, sonra Discord’u açın. Bilgisayar açılışında Discord daha önce başlıyorsa DPI Bypass’ta <b>Windows açılışında başlat</b> ve <b>Uygulama açılınca korumayı da aç</b> ayarlarını açın.</p>')}
-${fix('resimler', 'Yazılar geliyor, resimler ya da profil fotoğrafları gelmiyor', '<p>Resimler ayrı adreslerden yüklenir. Windows’ta <b>Neler korunsun</b> sayfasında “Yalnızca Discord” ya da önerilen seçenek açık olsun; ikisi de bu adresleri kapsar. Android’de kapsam “Yalnızca seçili” ise listede Discord’un işaretli olduğunu kontrol edin. Tarayıcıda oluyorsa QUIC engellemesini açın.</p>')}
+${fix('resimler', 'Yazılar geliyor, resimler ya da profil fotoğrafları gelmiyor', '<p>Resimler ayrı adreslerden yüklenir. Windows’ta <b>Neler korunsun</b> sayfasında “Yalnızca Discord” ya da önerilen seçenek açık olsun; ikisi de bu adresleri kapsar. Android’de kapsam “Seçili” ise listede Discord’un işaretli olduğunu kontrol edin. Tarayıcıda oluyorsa QUIC engellemesini açın.</p>')}
 ${fix('ses', 'Sesli kanalda “RTC Bağlanıyor” yazısı geçmiyor', '<p>Ses, yazışmadan ayrı bir yoldan (UDP) gider. DPI Bypass’ın Windows ve Linux sürümleri bu yola dokunmaz. Aynı kanala mobil veriyle girmeyi deneyin: orada çalışıyorsa sorun evdeki ağın UDP trafiğini kısıtlamasıdır. Modemi yeniden başlatmak ve kanalın ses bölgesini değiştirmek işe yarayabilir. Yalnızca ses kapalı kalıyorsa ses için VPN gerekebilir.</p>')}
 <h2 id="windows">Windows</h2>
 ${fix('engel-suruyor', 'Durum “engel sürüyor” diyor', '<p><b>Yöntem → Yeniden tara</b> deyin. Bu tarama bütün yöntemleri dener. Sonuç değişmezse <b>Ayarlar</b>’dan DNS seçeneğini ya da <b>Neler korunsun</b> sayfasından kapsamı değiştirip yeniden deneyin.</p>')}
-${fix('tarayicida', 'Uygulamada açılıyor, tarayıcıda açılmıyor', '<p>Kapsamı <b>Engelli siteler + tarayıcılar</b> yapın ve <b>QUIC’i engelle</b> ayarını açık bırakın. Tarayıcıyı kapatıp açın.</p>')}
+${fix('tarayicida', 'Uygulamada açılıyor, tarayıcıda açılmıyor', '<p>Kapsamı <b>Engelli siteler ve tarayıcıdaki her site</b> yapın ve <b>QUIC’i engelle</b> ayarını açık bırakın. Tarayıcıyı kapatıp açın.</p>')}
 ${fix('pencere-yok', 'Program açık ama pencere görünmüyor', '<p>Simge saatin yanındaki <b>^</b> okunun altındadır. Kısayola yeniden tıklamak da çalışan pencereyi öne getirir.</p>')}
 ${fix('surucu', '“Paket sürücüsü engelleniyor” uyarısı', '<p>Antivirüsünüz ya da bir oyunun hile koruması WinDivert sürücüsünü engelliyordur. Oyunu kapatıp yeniden deneyin. Antivirüste istisna eklemeden önce <a href="/guvenli-mi/#dogrulama">dosyanın gerçek olduğunu doğrulayın</a>.</p>')}
 ${fix('dns-bozuk', 'Uygulamayı kapattım, internet gitti', `<p>DNS ayarı eski hâline dönmemiş olabilir. DPI Bypass’ı bir kez açıp kapatın. Düzelmezse PowerShell’i yönetici olarak açıp şunu çalıştırın:</p>${code('& "$env:ProgramFiles\\DPI Bypass\\DpiBypass.exe" restore-dns')}`)}
 <h2 id="android">Android</h2>
 ${fix('baglanmiyor', 'Bağlanmıyor', '<p>Başka bir VPN uygulaması açıksa kapatın ve VPN iznini yeniden verin. Android aynı anda tek bir VPN bağlantısına izin verir.</p>')}
-${fix('bagli-acilmiyor', 'Bağlandı yazıyor ama uygulama açılmıyor', '<p><b>Uygulamalar</b> sekmesinde o uygulamanın kapsama girdiğini kontrol edin. Sonra <b>Ayarlar → Bir sorun mu var? → Şimdi denetle</b> deyin; ekran sorunun ağda mı, DNS’te mi, yöntemde mi olduğunu söyler.</p>')}
+${fix('bagli-acilmiyor', 'Koruma açık yazıyor ama uygulama açılmıyor', '<p><b>Uygulamalar</b> sekmesinde o uygulamanın kapsama girdiğini kontrol edin. Sonra <b>Ayarlar → Bir sorun mu var? → Şimdi denetle</b> deyin; ekran sorunun ağda mı, DNS’te mi, yöntemde mi olduğunu söyler.</p>')}
 ${fix('takilan-siteler', 'Bazı siteler açılırken takılıyor', '<p><b>Ayarlar → QUIC’i kapat</b> seçeneğini açın. Tarayıcı ve uygulamalar bölünebilen bağlantı türüne geçer.</p>')}
 ${fix('arka-plan', 'Bir süre sonra kendi kendine kapanıyor', '<p>Telefon pil tasarrufu için uygulamayı durduruyordur. <b>Ayarlar → Arka planda kesintisiz çalışsın</b> seçeneğinden pil kısıtını kaldırın. Samsung’da ayrıca pil ayarlarındaki arka plan kullanım limitlerine bakın.</p>')}
 <h2 id="linux">Linux</h2>

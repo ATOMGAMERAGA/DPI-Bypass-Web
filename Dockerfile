@@ -6,6 +6,11 @@ FROM nginx:1.27-alpine
 RUN rm -f /etc/nginx/conf.d/default.conf
 COPY nginx.conf /etc/nginx/conf.d/site.conf
 
+# /indir/windows ve /indir/android: en yeni sürümün dosyası. Betik kapsayıcı açılınca
+# arka planda çalışır; GitHub'a ulaşamazsa sürüm sayfası adresi geçerli kalır.
+COPY docker/son-surum/ /etc/nginx/son-surum/
+COPY --chmod=755 docker/40-son-surum.sh /docker-entrypoint.d/40-son-surum.sh
+
 # Yayınlanan her şey public/ içindedir; yeni sayfa için buraya satır eklemek gerekmez.
 COPY public/ /usr/share/nginx/html/
 
