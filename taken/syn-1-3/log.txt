@@ -1,0 +1,8 @@
+zaman damgası: 1
+site: 50/50 bağlandı, 0.9 s üstü 0, bağlanmayan sıra []
+kıyas: 50/50 bağlandı, 0.9 s üstü 0, bağlanmayan sıra []
+40 packets transmitted, 0 received, 100% packet loss, time 39913ms
+
+SYN giden: 49, SYN-ACK gelen: 99, RST gelen: 0, ICMP: 39
+"203545 | 166.1.5.0/24 | US | arin | 2012-07-10"
+"203545 | TR | ripencc | 2026-01-08 | NERZEN-BILISIM-TEKNOLOJILERI - Savas Anac, TR"
