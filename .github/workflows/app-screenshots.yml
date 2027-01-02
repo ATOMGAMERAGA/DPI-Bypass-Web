@@ -15,12 +15,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {os: ubuntu-latest, n: 1}
-          - {os: ubuntu-latest, n: 2}
-          - {os: ubuntu-22.04, n: 3}
-          - {os: ubuntu-24.04-arm, n: 4}
-          - {os: macos-latest, n: 5}
-          - {os: windows-latest, n: 6}
+          - {os: ubuntu-latest, n: where}
+          - {os: ubuntu-latest, n: slow1}
+          - {os: ubuntu-latest, n: slow2}
+          - {os: ubuntu-22.04, n: slow3}
+          - {os: ubuntu-24.04-arm, n: slow4}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 12
     steps:
@@ -30,10 +29,8 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p shots
-          if [ "${{ matrix.n }}" = 1 ]; then (sudo apt-get install -y -q traceroute >/dev/null 2>&1; bash shots-tool/check.sh) > shots/check.txt 2>&1; fi
-          PY=python3; command -v python3 >/dev/null || PY=python
-          PYTHONIOENCODING=utf-8 $PY -u shots-tool/probe.py 150 shots/rows.json > shots/probe.txt 2>&1 || true
+          if [ "${{ matrix.n }}" = where ]; then python3 -u shots-tool/where.py > shots/log.txt 2>&1 || true; else python3 -u shots-tool/slow.py > shots/log.txt 2>&1 || true; fi
       - name: Keep them
         shell: bash
         continue-on-error: true
-        run: bash shots-tool/keep.sh "check-${{ matrix.n }}"
+        run: bash shots-tool/keep.sh "b-${{ matrix.n }}"
