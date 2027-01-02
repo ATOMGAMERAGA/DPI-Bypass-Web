@@ -1,0 +1,18 @@
+makine 3.42.157.55 bicim kiyas
+1 10:21:49 cikis=0 200 port=54432 baglanti=0.234407 tls=0.751214 toplam=1.748107
+2 10:21:58 cikis=0 200 port=46266 baglanti=0.225656 tls=0.453678 toplam=0.902010
+3 10:22:07 cikis=0 200 port=47470 baglanti=0.458044 tls=1.017967 toplam=1.511758
+4 10:22:19 cikis=0 200 port=39432 baglanti=1.265058 tls=2.968539 toplam=3.428593
+5 10:22:27 cikis=0 200 port=33020 baglanti=0.185960 tls=0.373470 toplam=0.742504
+6 10:22:36 cikis=0 200 port=49620 baglanti=0.211655 tls=0.426050 toplam=0.850878
+7 10:22:45 cikis=0 200 port=54150 baglanti=0.179882 tls=0.363466 toplam=0.723781
+8 10:22:54 cikis=0 200 port=36706 baglanti=0.202057 tls=0.404456 toplam=0.803558
+9 10:23:03 cikis=0 200 port=41150 baglanti=0.194816 tls=0.392253 toplam=0.783363
+10 10:23:11 cikis=0 200 port=51224 baglanti=0.182664 tls=0.368039 toplam=0.734106
+11 10:23:20 cikis=0 200 port=47522 baglanti=0.196780 tls=0.396188 toplam=0.789346
+12 10:23:29 cikis=0 200 port=48564 baglanti=0.182807 tls=0.367330 toplam=0.730499
+13 10:23:38 cikis=0 200 port=50990 baglanti=0.214445 tls=0.431457 toplam=0.864817
+14 10:23:46 cikis=0 200 port=57110 baglanti=0.182859 tls=0.368339 toplam=0.733088
+15 10:23:55 cikis=0 200 port=59168 baglanti=0.203420 tls=0.409967 toplam=0.817747
+16 10:24:04 cikis=0 200 port=43140 baglanti=0.211874 tls=0.426844 toplam=0.849617
+SONUC kiyas: 16 acildi, 0 acilmadi
