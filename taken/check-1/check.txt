@@ -1,0 +1,100 @@
+## makine: 3.42.157.120
+## DNS
+8.8.8.8 A: 166.1.5.85 
+8.8.8.8 AAAA: 
+8.8.8.8 CNAME: 
+8.8.8.8 HTTPS: 
+1.1.1.1 A: 166.1.5.85 
+1.1.1.1 AAAA: 
+1.1.1.1 CNAME: 
+1.1.1.1 HTTPS: 
+9.9.9.9 A: ;; communications error to 9.9.9.9#53: timed out ;; no servers could be reached 
+9.9.9.9 AAAA: 
+9.9.9.9 CNAME: 
+9.9.9.9 HTTPS: 
+atomland.xyz NS: rodrigo.ns.cloudflare.com. audrey.ns.cloudflare.com. 
+atomland.xyz SOA: audrey.ns.cloudflare.com. dns.cloudflare.com. 2424246243 10000 2400 604800 1800 
+atomland.xyz DS: 
+atomland.xyz DNSKEY: 
+atomland.xyz CAA: 
+atomland.xyz A: 87.248.157.84 
+atomland.xyz AAAA: 
+rodrigo.ns.cloudflare.com. A: ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 585 dpi.atomland.xyz.	300	IN	A	166.1.5.85 
+rodrigo.ns.cloudflare.com. AAAA: ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 25004 
+audrey.ns.cloudflare.com. A: ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 37280 dpi.atomland.xyz.	300	IN	A	166.1.5.85 
+audrey.ns.cloudflare.com. AAAA: ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 29982 
+## sertifika
+ 0 s:CN=dpi.atomland.xyz
+   i:C=US, O=Let's Encrypt, CN=YR2
+   v:NotBefore: Dec 31 21:09:45 2026 GMT; NotAfter: Mar 31 21:09:44 2027 GMT
+ 1 s:C=US, O=Let's Encrypt, CN=YR2
+   i:C=US, O=ISRG, CN=Root YR
+   v:NotBefore: Sep  3 00:00:00 2025 GMT; NotAfter: Sep  2 23:59:59 2028 GMT
+ 2 s:C=US, O=ISRG, CN=Root YR
+   i:C=US, O=Internet Security Research Group, CN=ISRG Root X1
+   v:NotBefore: May 13 00:00:00 2026 GMT; NotAfter: Sep  2 23:59:59 2032 GMT
+Protocol: TLSv1.3
+Verify return code: 0 (ok)
+    Protocol  : TLSv1.3
+    Verify return code: 0 (ok)
+## site haritasi
+/sitemap.xml --http1.1 curl: 200 text/xml; charset=utf-8 267B baglanti=0.202624 toplam=0.824790 yonlendirme=0
+/sitemap.xml --http2 curl: 200 text/xml; charset=utf-8 267B baglanti=0.203458 toplam=0.834525 yonlendirme=0
+/robots.txt --http1.1 curl: 200 text/plain; charset=utf-8 88B baglanti=0.201150 toplam=0.818147 yonlendirme=0
+/robots.txt --http2 curl: 200 text/plain; charset=utf-8 88B baglanti=0.185487 toplam=0.762509 yonlendirme=0
+/ --http1.1 curl: 200 text/html; charset=utf-8 7210B baglanti=0.185352 toplam=0.762822 yonlendirme=0
+/ --http2 curl: 200 text/html; charset=utf-8 7210B baglanti=0.186852 toplam=0.949791 yonlendirme=0
+/windows/ --http1.1 curl: 200 text/html; charset=utf-8 7100B baglanti=0.207448 toplam=0.852230 yonlendirme=0
+/windows/ --http2 curl: 200 text/html; charset=utf-8 7100B baglanti=0.205252 toplam=1.040045 yonlendirme=0
+/sitemap.xml --http1.1 Mozilla/5.0 (compati: 200 text/xml; charset=utf-8 267B baglanti=0.203509 toplam=0.833215 yonlendirme=0
+/sitemap.xml --http2 Mozilla/5.0 (compati: 200 text/xml; charset=utf-8 267B baglanti=0.200325 toplam=0.822100 yonlendirme=0
+/robots.txt --http1.1 Mozilla/5.0 (compati: 200 text/plain; charset=utf-8 88B baglanti=0.217279 toplam=0.887728 yonlendirme=0
+/robots.txt --http2 Mozilla/5.0 (compati: 200 text/plain; charset=utf-8 88B baglanti=0.199678 toplam=0.824219 yonlendirme=0
+/ --http1.1 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7210B baglanti=0.199496 toplam=0.817560 yonlendirme=0
+/ --http2 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7210B baglanti=0.202302 toplam=0.831837 yonlendirme=0
+/windows/ --http1.1 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7100B baglanti=0.202791 toplam=0.834141 yonlendirme=0
+/windows/ --http2 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7100B baglanti=0.188268 toplam=0.767803 yonlendirme=0
+/sitemap.xml --http1.1 Mozilla/5.0 (compati: 200 text/xml; charset=utf-8 267B baglanti=0.200083 toplam=0.815216 yonlendirme=0
+/sitemap.xml --http2 Mozilla/5.0 (compati: 200 text/xml; charset=utf-8 267B baglanti=0.188504 toplam=0.773861 yonlendirme=0
+/robots.txt --http1.1 Mozilla/5.0 (compati: 200 text/plain; charset=utf-8 88B baglanti=0.198945 toplam=0.811688 yonlendirme=0
+/robots.txt --http2 Mozilla/5.0 (compati: 200 text/plain; charset=utf-8 88B baglanti=0.186711 toplam=0.760221 yonlendirme=0
+/ --http1.1 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7210B baglanti=0.201939 toplam=0.828293 yonlendirme=0
+/ --http2 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7210B baglanti=0.186323 toplam=0.768667 yonlendirme=0
+/windows/ --http1.1 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7100B baglanti=0.188269 toplam=0.779206 yonlendirme=0
+/windows/ --http2 Mozilla/5.0 (compati: 200 text/html; charset=utf-8 7100B baglanti=0.186677 toplam=0.949798 yonlendirme=0
+HTTP/2 200 
+alt-svc: h3=":443"; ma=2592000
+cache-control: no-cache
+content-type: text/xml; charset=utf-8
+date: Sat, 02 Jan 2027 10:04:41 GMT
+etag: W/"6b3773ed-44a"
+last-modified: Fri, 01 Jan 2027 09:37:49 GMT
+permissions-policy: geolocation=(), microphone=(), camera=()
+referrer-policy: strict-origin-when-cross-origin
+server: nginx
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+
+XML gecerli, 11 adres
+00000000: 3c3f 786d 6c20 7665 7273 696f 6e3d 2231  <?xml version="1
+00000010: 2e30 2220 656e 636f 6469 6e67 3d22 5554  .0" encoding="UT
+00000020: 462d 3822 3f3e 0a3c 7572 6c73 6574 2078  F-8"?>.<urlset x
+HTTP/1.1 308 Permanent Redirect
+Location: https://dpi.atomland.xyz/sitemap.xml
+Date: Sat, 02 Jan 2027 10:04:42 GMT
+Content-Length: 18
+
+## yol
+traceroute to dpi.atomland.xyz (166.1.5.85), 25 hops max, 60 byte packets
+ 1  10.0.2.239  0.214 ms  0.172 ms
+ 2  240.64.69.131  6.575 ms 240.64.69.130  8.204 ms
+ 3  * *
+ 4  173.205.38.53  8.015 ms 209.120.222.209  8.937 ms
+ 5  89.149.135.222  24.116 ms  24.335 ms
+ 6  * *
+ 7  * *
+ 8  * *
+ 9  * *
+10  * *
+11  166.1.5.85  215.331 ms  185.417 ms
