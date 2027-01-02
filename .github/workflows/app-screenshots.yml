@@ -6,26 +6,26 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: indexnow
+  group: mode
   cancel-in-progress: false
 jobs:
-  tell:
+  look:
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    strategy:
+      fail-fast: false
+      matrix:
+        m: [duz, duz2, kiyas, smp, http80, port, http11, tcp, tekbaglanti, seyrek]
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: {ref: main, path: site}
-      - name: Tell Bing and the others
+      - name: Look
+        shell: bash
         continue-on-error: true
         run: |
           mkdir -p shots
-          exec > shots/log.txt 2>&1
-          for i in $(seq 1 24); do curl -s -m 15 https://dpi.atomland.xyz/windows/ | grep -q 'id="nasil"' && { echo "yeni sayfa canlida ($i. deneme)"; break; }; sleep 10; done
-          cd site
-          for i in 1 2 3 4 5; do node scripts/indexnow.mjs && break; sleep 8; done
-          date -u
+          bash shots-tool/mode.sh "${{ matrix.m }}" > shots/log.txt 2>&1 || true
       - name: Keep them
+        shell: bash
         continue-on-error: true
-        run: bash shots-tool/keep.sh indexnow
+        run: bash shots-tool/keep.sh "m-${{ matrix.m }}"
