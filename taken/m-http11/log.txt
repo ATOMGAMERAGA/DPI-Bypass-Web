@@ -1,0 +1,18 @@
+makine 172.182.225.170 bicim http11
+1 10:21:31 cikis=0 200 port=56604 baglanti=0.206007 tls=0.568072 toplam=0.739703
+2 10:21:40 cikis=0 200 port=39814 baglanti=0.170912 tls=0.527933 toplam=0.697700
+3 10:21:49 cikis=0 200 port=55002 baglanti=0.198917 tls=0.560056 toplam=0.728422
+4 10:21:58 cikis=0 200 port=37140 baglanti=0.198188 tls=0.554480 toplam=0.727316
+5 10:22:06 cikis=0 200 port=34416 baglanti=0.199825 tls=0.557064 toplam=0.725942
+6 10:22:15 cikis=0 200 port=34422 baglanti=0.189940 tls=0.548099 toplam=0.719992
+7 10:22:24 cikis=0 200 port=49312 baglanti=0.208052 tls=0.565478 toplam=0.738830
+8 10:22:32 cikis=0 200 port=34488 baglanti=0.204837 tls=0.563847 toplam=0.732272
+9 10:22:41 cikis=0 200 port=46490 baglanti=0.226923 tls=0.585151 toplam=0.754165
+10 10:22:59 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002126
+11 10:23:08 cikis=0 200 port=43856 baglanti=0.217964 tls=0.575291 toplam=0.745053
+12 10:23:17 cikis=0 200 port=41906 baglanti=0.200326 tls=0.560792 toplam=0.733141
+13 10:23:26 cikis=0 200 port=41908 baglanti=0.199236 tls=0.555303 toplam=0.724570
+14 10:23:34 cikis=0 200 port=54546 baglanti=0.191222 tls=0.554583 toplam=0.727997
+15 10:23:43 cikis=0 200 port=42014 baglanti=0.198472 tls=0.558106 toplam=0.726826
+16 10:23:52 cikis=0 200 port=42648 baglanti=0.208347 tls=0.568899 toplam=0.739293
+SONUC http11: 15 acildi, 1 acilmadi
