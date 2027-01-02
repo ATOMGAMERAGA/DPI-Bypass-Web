@@ -1,0 +1,2 @@
+makine 172.179.6.83 bicim tcp
+SONUC tcp: 16 acildi, 0 acilmadi

@@ -1,0 +1,85 @@
+1798885290.734334 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.51440: Flags [S.], seq 2956489860, ack 3527650812, win 0, options [mss 1360], length 0
+1798885290.734334 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.51440: Flags [S.], seq 2956489860, ack 3527650812, win 0, options [mss 1360], length 0
+1798885290.917267 eth0  Out IP 10.1.0.253.51440 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885290.917270 enP42384s1 Out IP 10.1.0.253.51440 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885291.100255 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.51440: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885291.100255 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.51440: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885298.742472 eth0  Out IP 10.1.0.253.38822 > 166.1.5.85.443: Flags [S], seq 3413127817, win 64240, options [mss 1460,sackOK,TS val 3702071746 ecr 0,nop,wscale 10], length 0
+1798885298.742477 enP42384s1 Out IP 10.1.0.253.38822 > 166.1.5.85.443: Flags [S], seq 3413127817, win 64240, options [mss 1460,sackOK,TS val 3702071746 ecr 0,nop,wscale 10], length 0
+1798885298.925996 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.38822: Flags [S.], seq 3878379035, ack 3413127818, win 0, options [mss 1360], length 0
+1798885298.925996 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.38822: Flags [S.], seq 3878379035, ack 3413127818, win 0, options [mss 1360], length 0
+1798885306.934280 eth0  Out IP 10.1.0.253.38830 > 166.1.5.85.443: Flags [S], seq 1827576661, win 64240, options [mss 1460,sackOK,TS val 3610412982 ecr 0,nop,wscale 10], length 0
+1798885306.934286 enP42384s1 Out IP 10.1.0.253.38830 > 166.1.5.85.443: Flags [S], seq 1827576661, win 64240, options [mss 1460,sackOK,TS val 3610412982 ecr 0,nop,wscale 10], length 0
+1798885307.117480 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.38830: Flags [S.], seq 3124773963, ack 1827576662, win 0, options [mss 1360], length 0
+1798885307.117480 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.38830: Flags [S.], seq 3124773963, ack 1827576662, win 0, options [mss 1360], length 0
+1798885307.300368 eth0  Out IP 10.1.0.253.38830 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885307.300372 enP42384s1 Out IP 10.1.0.253.38830 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885307.483214 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.38830: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885307.483214 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.38830: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885315.129358 eth0  Out IP 10.1.0.253.40288 > 166.1.5.85.443: Flags [S], seq 3640553045, win 64240, options [mss 1460,sackOK,TS val 2328926259 ecr 0,nop,wscale 10], length 0
+1798885315.129407 enP42384s1 Out IP 10.1.0.253.40288 > 166.1.5.85.443: Flags [S], seq 3640553045, win 64240, options [mss 1460,sackOK,TS val 2328926259 ecr 0,nop,wscale 10], length 0
+1798885315.312605 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.40288: Flags [S.], seq 481592504, ack 3640553046, win 0, options [mss 1360], length 0
+1798885315.312605 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.40288: Flags [S.], seq 481592504, ack 3640553046, win 0, options [mss 1360], length 0
+1798885323.320643 eth0  Out IP 10.1.0.253.41912 > 166.1.5.85.443: Flags [S], seq 1833910686, win 64240, options [mss 1460,sackOK,TS val 1539692827 ecr 0,nop,wscale 10], length 0
+1798885323.320649 enP42384s1 Out IP 10.1.0.253.41912 > 166.1.5.85.443: Flags [S], seq 1833910686, win 64240, options [mss 1460,sackOK,TS val 1539692827 ecr 0,nop,wscale 10], length 0
+1798885323.503018 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.41912: Flags [S.], seq 3941283733, ack 1833910687, win 0, options [mss 1360], length 0
+1798885323.503018 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.41912: Flags [S.], seq 3941283733, ack 1833910687, win 0, options [mss 1360], length 0
+1798885323.685401 eth0  Out IP 10.1.0.253.41912 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885323.685404 enP42384s1 Out IP 10.1.0.253.41912 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885323.868429 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.41912: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885323.868429 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.41912: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885331.510950 eth0  Out IP 10.1.0.253.46598 > 166.1.5.85.443: Flags [S], seq 1813040191, win 64240, options [mss 1460,sackOK,TS val 2661919117 ecr 0,nop,wscale 10], length 0
+1798885331.510956 enP42384s1 Out IP 10.1.0.253.46598 > 166.1.5.85.443: Flags [S], seq 1813040191, win 64240, options [mss 1460,sackOK,TS val 2661919117 ecr 0,nop,wscale 10], length 0
+1798885331.693403 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.46598: Flags [S.], seq 1221330559, ack 1813040192, win 0, options [mss 1360], length 0
+1798885331.693403 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.46598: Flags [S.], seq 1221330559, ack 1813040192, win 0, options [mss 1360], length 0
+1798885339.701307 eth0  Out IP 10.1.0.253.48086 > 166.1.5.85.443: Flags [S], seq 1453296137, win 64240, options [mss 1460,sackOK,TS val 3016677145 ecr 0,nop,wscale 10], length 0
+1798885339.701313 enP42384s1 Out IP 10.1.0.253.48086 > 166.1.5.85.443: Flags [S], seq 1453296137, win 64240, options [mss 1460,sackOK,TS val 3016677145 ecr 0,nop,wscale 10], length 0
+1798885339.885380 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.48086: Flags [S.], seq 925492827, ack 1453296138, win 0, options [mss 1360], length 0
+1798885339.885380 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.48086: Flags [S.], seq 925492827, ack 1453296138, win 0, options [mss 1360], length 0
+1798885340.070481 eth0  Out IP 10.1.0.253.48086 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885340.070485 enP42384s1 Out IP 10.1.0.253.48086 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885340.253521 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.48086: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885340.253521 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.48086: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885347.893365 eth0  Out IP 10.1.0.253.38554 > 166.1.5.85.443: Flags [S], seq 4093796556, win 64240, options [mss 1460,sackOK,TS val 1098959931 ecr 0,nop,wscale 10], length 0
+1798885347.893372 enP42384s1 Out IP 10.1.0.253.38554 > 166.1.5.85.443: Flags [S], seq 4093796556, win 64240, options [mss 1460,sackOK,TS val 1098959931 ecr 0,nop,wscale 10], length 0
+1798885348.076543 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.38554: Flags [S.], seq 2997674931, ack 4093796557, win 0, options [mss 1360], length 0
+1798885348.076543 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.38554: Flags [S.], seq 2997674931, ack 4093796557, win 0, options [mss 1360], length 0
+1798885356.084400 eth0  Out IP 10.1.0.253.38560 > 166.1.5.85.443: Flags [S], seq 453325874, win 64240, options [mss 1460,sackOK,TS val 1174438612 ecr 0,nop,wscale 10], length 0
+1798885356.084406 enP42384s1 Out IP 10.1.0.253.38560 > 166.1.5.85.443: Flags [S], seq 453325874, win 64240, options [mss 1460,sackOK,TS val 1174438612 ecr 0,nop,wscale 10], length 0
+1798885356.267312 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.38560: Flags [S.], seq 1235957373, ack 453325875, win 0, options [mss 1360], length 0
+1798885356.267312 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.38560: Flags [S.], seq 1235957373, ack 453325875, win 0, options [mss 1360], length 0
+1798885356.450273 eth0  Out IP 10.1.0.253.38560 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885356.450277 enP42384s1 Out IP 10.1.0.253.38560 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885356.635009 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.38560: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885356.635009 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.38560: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885364.275336 eth0  Out IP 10.1.0.253.49260 > 166.1.5.85.443: Flags [S], seq 703831631, win 64240, options [mss 1460,sackOK,TS val 1997721427 ecr 0,nop,wscale 10], length 0
+1798885364.275342 enP42384s1 Out IP 10.1.0.253.49260 > 166.1.5.85.443: Flags [S], seq 703831631, win 64240, options [mss 1460,sackOK,TS val 1997721427 ecr 0,nop,wscale 10], length 0
+1798885364.458175 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.49260: Flags [S.], seq 1138979205, ack 703831632, win 0, options [mss 1360], length 0
+1798885364.458175 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.49260: Flags [S.], seq 1138979205, ack 703831632, win 0, options [mss 1360], length 0
+1798885372.466170 eth0  Out IP 10.1.0.253.51622 > 166.1.5.85.443: Flags [S], seq 3108899055, win 64240, options [mss 1460,sackOK,TS val 1921226267 ecr 0,nop,wscale 10], length 0
+1798885372.466176 enP42384s1 Out IP 10.1.0.253.51622 > 166.1.5.85.443: Flags [S], seq 3108899055, win 64240, options [mss 1460,sackOK,TS val 1921226267 ecr 0,nop,wscale 10], length 0
+1798885372.647402 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.51622: Flags [S.], seq 4282870678, ack 3108899056, win 0, options [mss 1360], length 0
+1798885372.647402 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.51622: Flags [S.], seq 4282870678, ack 3108899056, win 0, options [mss 1360], length 0
+1798885372.830465 eth0  Out IP 10.1.0.253.51622 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885372.830469 enP42384s1 Out IP 10.1.0.253.51622 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885373.012086 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.51622: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885373.012086 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.51622: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885380.655394 eth0  Out IP 10.1.0.253.45436 > 166.1.5.85.443: Flags [S], seq 2956730031, win 64240, options [mss 1460,sackOK,TS val 3166828737 ecr 0,nop,wscale 10], length 0
+1798885380.655400 enP42384s1 Out IP 10.1.0.253.45436 > 166.1.5.85.443: Flags [S], seq 2956730031, win 64240, options [mss 1460,sackOK,TS val 3166828737 ecr 0,nop,wscale 10], length 0
+1798885380.838093 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.45436: Flags [S.], seq 2668973085, ack 2956730032, win 0, options [mss 1360], length 0
+1798885380.838093 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.45436: Flags [S.], seq 2668973085, ack 2956730032, win 0, options [mss 1360], length 0
+1798885381.019377 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.45436: Flags [R], seq 4282870679, win 0, length 0
+1798885381.019377 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.45436: Flags [R], seq 4282870679, win 0, length 0
+1798885388.846069 eth0  Out IP 10.1.0.253.40056 > 166.1.5.85.443: Flags [S], seq 2384564837, win 64240, options [mss 1460,sackOK,TS val 355538204 ecr 0,nop,wscale 10], length 0
+1798885388.846075 enP42384s1 Out IP 10.1.0.253.40056 > 166.1.5.85.443: Flags [S], seq 2384564837, win 64240, options [mss 1460,sackOK,TS val 355538204 ecr 0,nop,wscale 10], length 0
+1798885389.028619 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.40056: Flags [S.], seq 4001973213, ack 2384564838, win 0, options [mss 1360], length 0
+1798885389.028619 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.40056: Flags [S.], seq 4001973213, ack 2384564838, win 0, options [mss 1360], length 0
+1798885389.212570 eth0  Out IP 10.1.0.253.40056 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885389.212574 enP42384s1 Out IP 10.1.0.253.40056 > 166.1.5.85.443: Flags [F.], seq 1, ack 1, win 64240, length 0
+1798885389.395101 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.40056: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885389.395101 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.40056: Flags [F.], seq 1, ack 2, win 64239, length 0
+1798885397.036661 eth0  Out IP 10.1.0.253.40066 > 166.1.5.85.443: Flags [S], seq 1573699142, win 64240, options [mss 1460,sackOK,TS val 4191034446 ecr 0,nop,wscale 10], length 0
+1798885397.036667 enP42384s1 Out IP 10.1.0.253.40066 > 166.1.5.85.443: Flags [S], seq 1573699142, win 64240, options [mss 1460,sackOK,TS val 4191034446 ecr 0,nop,wscale 10], length 0
+1798885397.219013 enP42384s1 In  IP 166.1.5.85.443 > 10.1.0.253.40066: Flags [S.], seq 1221017692, ack 1573699143, win 0, options [mss 1360], length 0
+1798885397.219013 eth0  In  IP 166.1.5.85.443 > 10.1.0.253.40066: Flags [S.], seq 1221017692, ack 1573699143, win 0, options [mss 1360], length 0
+1798885405.226990 eth0
