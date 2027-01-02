@@ -1,0 +1,18 @@
+makine 172.203.198.168 bicim duz2
+1 10:21:30 cikis=0 200 port=43418 baglanti=0.135582 tls=0.396245 toplam=0.521293
+2 10:21:48 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002920
+3 10:21:56 cikis=0 200 port=32906 baglanti=0.141014 tls=0.425155 toplam=0.566487
+4 10:22:05 cikis=0 200 port=40696 baglanti=0.135217 tls=0.402383 toplam=0.539580
+5 10:22:13 cikis=0 200 port=43698 baglanti=0.141458 tls=0.420393 toplam=0.554431
+6 10:22:22 cikis=0 200 port=48406 baglanti=0.147735 tls=0.423987 toplam=0.556458
+7 10:22:31 cikis=0 200 port=48414 baglanti=0.134759 tls=0.417253 toplam=0.554150
+8 10:22:49 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002497
+9 10:22:57 cikis=0 200 port=51814 baglanti=0.132511 tls=0.398267 toplam=0.527939
+10 10:23:15 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002234
+11 10:23:24 cikis=0 200 port=36160 baglanti=0.126076 tls=0.392677 toplam=0.520227
+12 10:23:42 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.001948
+13 10:23:50 cikis=0 200 port=32918 baglanti=0.131436 tls=0.398044 toplam=0.524217
+14 10:24:08 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.001571
+15 10:24:17 cikis=0 200 port=53510 baglanti=0.142572 tls=0.399691 toplam=0.525575
+16 10:24:35 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002382
+SONUC duz2: 10 acildi, 6 acilmadi
