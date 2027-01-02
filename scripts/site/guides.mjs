@@ -113,7 +113,7 @@ ${mini('Bölme', 'Paket, site adının ortasından ikiye ayrılır. Denetim par�
 ${mini('Ters sıra', 'İkinci parça önce gider. Sunucu sırayı düzeltir, denetim şaşırabilir.', '<span>ord.com</span><i></i><span>disc</span>', 'Önce ord.com, sonra disc')}
 ${mini('Sahte paket', 'Önce zararsız bir ad taşıyan paket gider, ama siteye varmadan ömrü biter. Denetim onu görür, gerçek paket arkasından geçer.', '<span class="fake">ornek.com</span><i></i><span>discord.com</span>', 'Önce zararsız bir ad taşıyan sahte paket, sonra gerçek paket')}
 </div>
-<p>Hangisinin çalışacağı sağlayıcıya, hatta aynı sağlayıcının farklı hatlarına göre değişir. DPI Bypass’ın Windows sürümü bunların birleşimlerinden oluşan 14, Linux sürümü 16 hazır yöntemi dener.</p>
+<p>Hangisinin çalışacağı sağlayıcıya, hatta aynı sağlayıcının farklı hatlarına göre değişir. <a href="/windows/#nasil">DPI Bypass’ın Windows sürümü</a> bunların birleşimlerinden oluşan 14, Linux sürümü 16 hazır yöntemi dener.</p>
 <h2 id="ne-gorur">HTTPS varken sağlayıcı neyi görür?</h2>
 <p>Hangi siteye bağlandığınızı, ne zaman ve ne kadar veri aktardığınızı görebilir. Sayfanın içeriğini, mesajlarınızı ve parolalarınızı göremez. DPI Bypass bunu değiştirmez; amacı gizlemek değil, bağlantının kesilmesini önlemektir.</p>
 <h2 id="ech">Site adı ileride de şifrelenecek mi?</h2>
