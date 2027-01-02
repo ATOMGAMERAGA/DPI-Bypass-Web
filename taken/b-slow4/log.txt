@@ -1,0 +1,18 @@
+10:10:09 /sitemap.xml 000 baglanti=0.000000 toplam=20.001633 cikis 28
+10:10:46 /windows/ 000 baglanti=0.000000 toplam=20.002558 cikis 28
+10:11:22 /discord/ 000 baglanti=0.000000 toplam=20.002581 cikis 28
+10:11:59 /sitemap.xml 000 baglanti=0.000000 toplam=20.002143 cikis 28
+10:12:36 /windows/ 000 baglanti=0.000000 toplam=20.001388 cikis 28
+10:13:13 /discord/ 000 baglanti=0.000000 toplam=20.002466 cikis 28
+10:13:49 /sitemap.xml 000 baglanti=0.000000 toplam=20.002046 cikis 28
+10:14:44 /discord/ 000 baglanti=0.000000 toplam=20.002545 cikis 28
+10:15:21 /sitemap.xml 000 baglanti=0.000000 toplam=20.002662 cikis 28
+10:15:57 /windows/ 000 baglanti=0.000000 toplam=20.002580 cikis 28
+10:16:34 /discord/ 000 baglanti=0.000000 toplam=20.002621 cikis 28
+10:17:11 /sitemap.xml 000 baglanti=0.000000 toplam=20.002795 cikis 28
+10:17:48 /windows/ 000 baglanti=0.000000 toplam=20.002478 cikis 28
+10:18:24 /discord/ 000 baglanti=0.000000 toplam=20.002167 cikis 28
+10:19:01 /sitemap.xml 000 baglanti=0.000000 toplam=20.000971 cikis 28
+10:19:38 /windows/ 000 baglanti=0.000000 toplam=20.002297 cikis 28
+10:20:15 /discord/ 000 baglanti=0.000000 toplam=20.002692 cikis 28
+toplam 19 acildi 17 acilmadi
