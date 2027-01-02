@@ -6,31 +6,26 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: live14
+  group: indexnow
   cancel-in-progress: false
 jobs:
-  check:
+  tell:
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - {os: ubuntu-latest, n: where}
-          - {os: ubuntu-latest, n: slow1}
-          - {os: ubuntu-latest, n: slow2}
-          - {os: ubuntu-22.04, n: slow3}
-          - {os: ubuntu-24.04-arm, n: slow4}
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 12
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Look
-        shell: bash
+      - uses: actions/checkout@v4
+        with: {ref: main, path: site}
+      - name: Tell Bing and the others
         continue-on-error: true
         run: |
           mkdir -p shots
-          if [ "${{ matrix.n }}" = where ]; then python3 -u shots-tool/where.py > shots/log.txt 2>&1 || true; else python3 -u shots-tool/slow.py > shots/log.txt 2>&1 || true; fi
+          exec > shots/log.txt 2>&1
+          for i in $(seq 1 24); do curl -s -m 15 https://dpi.atomland.xyz/windows/ | grep -q 'id="nasil"' && { echo "yeni sayfa canlida ($i. deneme)"; break; }; sleep 10; done
+          cd site
+          for i in 1 2 3 4 5; do node scripts/indexnow.mjs && break; sleep 8; done
+          date -u
       - name: Keep them
-        shell: bash
         continue-on-error: true
-        run: bash shots-tool/keep.sh "b-${{ matrix.n }}"
+        run: bash shots-tool/keep.sh indexnow
