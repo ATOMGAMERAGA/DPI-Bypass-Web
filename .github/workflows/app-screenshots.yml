@@ -1,112 +1,39 @@
-# Yayındaki uygulamaları gerçek bir Windows'ta ve Android emülatöründe açıp ekranlarını alır.
-name: app-screenshots
+# Canlı siteye dışarıdan bakar: DNS, sertifika, site haritası ve bağlantılar. main'e girmez.
+name: live-check
 on:
   push:
     branches: [claude/app-screenshots]
 permissions:
   contents: write
 concurrency:
-  group: shots13
-  cancel-in-progress: true
+  group: live14
+  cancel-in-progress: false
 jobs:
-  windows:
-    if: false
+  check:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest]
+        include:
+          - {os: ubuntu-latest, n: 1}
+          - {os: ubuntu-latest, n: 2}
+          - {os: ubuntu-22.04, n: 3}
+          - {os: ubuntu-24.04-arm, n: 4}
+          - {os: macos-latest, n: 5}
+          - {os: windows-latest, n: 6}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 20
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: Install the released app
-        shell: pwsh
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release download --repo ATOMGAMERAGA/DPI-Bypass-Windows --pattern 'DpiBypass-Setup-*.exe' --dir $env:RUNNER_TEMP
-          $setup = (Get-ChildItem $env:RUNNER_TEMP -Filter 'DpiBypass-Setup-*.exe').FullName
-          Write-Host $setup
-          New-Item -ItemType Directory -Force shots | Out-Null
-          ./shots-tool/setup.ps1 -Setup $setup -Out shots *>&1 | Tee-Object shots/setup-log.txt
-          exit 0
-      - name: Keep them
-        if: always()
+      - name: Look
         shell: bash
-        run: bash shots-tool/keep.sh "${{ matrix.os }}"
-  android:
-    if: false
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - name: Emulator
-        timeout-minutes: 8
+        continue-on-error: true
         run: |
-          mkdir -p shots; exec > >(tee shots/emulator.txt) 2>&1
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
-          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-          sleep 2; ls -l /dev/kvm; df -h / | tail -1; free -g | head -2
-          export ANDROID_AVD_HOME=$HOME/.android/avd; mkdir -p "$ANDROID_AVD_HOME"
-          SDK=$ANDROID_HOME/cmdline-tools/latest/bin
-          time $SDK/sdkmanager "emulator" "platform-tools" "system-images;android-34;google_apis;x86_64" < /dev/null | tail -3
-          echo no | $SDK/avdmanager create avd -n shots -k "system-images;android-34;google_apis;x86_64" -d pixel_7 | tail -2
-          $ANDROID_HOME/emulator/emulator -list-avds | grep -x shots
-          nohup $ANDROID_HOME/emulator/emulator -avd shots -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect -memory 4096 > shots/emulator-log.txt 2>&1 < /dev/null &
-          ADB=$ANDROID_HOME/platform-tools/adb
-          for i in $(seq 1 100); do sleep 3; [ "$($ADB shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; done
-          echo "boot: $((i * 3)) s"; $ADB devices; tail -5 shots/emulator-log.txt
-      - name: Install the released app and take the pictures
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          export PATH=$ANDROID_HOME/platform-tools:$PATH
-          gh release download --repo ATOMGAMERAGA/DPI-Bypass-Android --pattern 'DPIBypass-*.apk' --dir "$RUNNER_TEMP"
-          export APK_URL="https://github.com/ATOMGAMERAGA/DPI-Bypass-Android/releases/latest/download/$(basename "$(ls "$RUNNER_TEMP"/DPIBypass-*.apk | head -1)")"; echo "$APK_URL"
-          timeout 900 python3 -u shots-tool/android.py "$(ls "$RUNNER_TEMP"/DPIBypass-*.apk | head -1)" shots 2>&1 | tee shots/log.txt
+          mkdir -p shots
+          if [ "${{ matrix.n }}" = 1 ]; then (sudo apt-get install -y -q traceroute >/dev/null 2>&1; bash shots-tool/check.sh) > shots/check.txt 2>&1; fi
+          PY=python3; command -v python3 >/dev/null || PY=python
+          PYTHONIOENCODING=utf-8 $PY -u shots-tool/probe.py 150 shots/rows.json > shots/probe.txt 2>&1 || true
       - name: Keep them
-        if: always()
-        run: bash shots-tool/keep.sh android2
-  warnings:
-    if: false
-    runs-on: windows-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - name: Take the pictures
-        shell: pwsh
-        timeout-minutes: 6
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          New-Item -ItemType Directory -Force shots | Out-Null
-          $release = gh release view --repo ATOMGAMERAGA/DPI-Bypass-Windows --json assets,tagName | ConvertFrom-Json
-          $url = ($release.assets | Where-Object name -like 'DpiBypass-Setup-*.exe').url
-          Write-Host $url
-          ./shots-tool/edge.ps1 -Out shots -Url $url *>&1 | Tee-Object shots/log.txt
-          exit 0
-      - name: Keep them
-        if: always()
         shell: bash
-        run: bash shots-tool/keep.sh edge3
-  server:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest]
-        ts: [1, 0]
-        n: [1, 2, 3]
-    runs-on: ${{ matrix.os }}
-    env:
-      TS: ${{ matrix.ts }}
-    timeout-minutes: 8
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          path: site
-      - run: mkdir -p shots && bash shots-tool/live.sh
-      - name: Keep them
-        if: always()
-        run: rm -rf site && bash shots-tool/keep.sh syn-${{ matrix.ts }}-${{ matrix.n }}
+        continue-on-error: true
+        run: bash shots-tool/keep.sh "check-${{ matrix.n }}"
