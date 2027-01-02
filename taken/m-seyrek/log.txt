@@ -1,0 +1,18 @@
+makine 20.84.149.50 bicim seyrek
+1 10:21:31 cikis=0 200 port=57876 baglanti=0.182527 tls=0.489879 toplam=1.062979
+2 10:21:51 cikis=0 200 port=60144 baglanti=0.177570 tls=0.480669 toplam=0.624669
+3 10:22:12 cikis=0 200 port=45572 baglanti=0.191358 tls=0.491858 toplam=0.637711
+4 10:22:32 cikis=0 200 port=45010 baglanti=0.183144 tls=0.487060 toplam=0.632438
+5 10:22:53 cikis=0 200 port=50670 baglanti=0.147236 tls=0.446420 toplam=0.592140
+6 10:23:14 cikis=0 200 port=35802 baglanti=0.200512 tls=0.501026 toplam=0.646092
+7 10:23:34 cikis=0 200 port=47210 baglanti=0.158656 tls=0.462559 toplam=0.608695
+8 10:23:55 cikis=0 200 port=43064 baglanti=0.180448 tls=0.482817 toplam=0.628910
+9 10:24:16 cikis=0 200 port=59054 baglanti=0.189506 tls=0.493529 toplam=0.637090
+10 10:24:36 cikis=0 200 port=48996 baglanti=0.146885 tls=0.450082 toplam=0.594241
+11 10:24:57 cikis=0 200 port=39906 baglanti=0.185610 tls=0.489411 toplam=0.635045
+12 10:25:18 cikis=0 200 port=53796 baglanti=0.211200 tls=0.516452 toplam=0.661046
+13 10:25:38 cikis=0 200 port=52470 baglanti=0.191128 tls=0.491220 toplam=0.636375
+14 10:25:59 cikis=0 200 port=39232 baglanti=0.186452 tls=0.491774 toplam=0.637470
+15 10:26:20 cikis=0 200 port=35044 baglanti=0.176448 tls=0.479882 toplam=0.622990
+16 10:26:40 cikis=0 200 port=51968 baglanti=0.186267 tls=0.490730 toplam=0.636136
+SONUC seyrek: 16 acildi, 0 acilmadi
