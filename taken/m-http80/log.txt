@@ -1,0 +1,18 @@
+makine 4.242.63.166 bicim http80
+1 10:21:31 cikis=0 301 port=46956 baglanti=0.223920 tls=0.000000 toplam=0.603543
+2 10:21:49 cikis=28 000 port=48446 baglanti=0.229345 tls=0.000000 toplam=10.001355
+3 10:21:58 cikis=0 301 port=33746 baglanti=0.216783 tls=0.000000 toplam=0.581246
+4 10:22:06 cikis=0 301 port=38206 baglanti=0.216674 tls=0.000000 toplam=0.582343
+5 10:22:24 cikis=28 000 port=47808 baglanti=0.224131 tls=0.000000 toplam=10.002778
+6 10:22:33 cikis=0 301 port=55772 baglanti=0.221835 tls=0.000000 toplam=0.585497
+7 10:22:51 cikis=28 000 port=52842 baglanti=0.228730 tls=0.000000 toplam=10.001336
+8 10:23:00 cikis=0 301 port=33182 baglanti=0.224819 tls=0.000000 toplam=0.593035
+9 10:23:18 cikis=28 000 port=46042 baglanti=0.221406 tls=0.000000 toplam=10.002546
+10 10:23:26 cikis=0 301 port=39416 baglanti=0.193538 tls=0.000000 toplam=0.561285
+11 10:23:44 cikis=28 000 port=56288 baglanti=0.184415 tls=0.000000 toplam=10.002270
+12 10:23:53 cikis=0 301 port=52964 baglanti=0.184117 tls=0.000000 toplam=0.550517
+13 10:24:11 cikis=28 000 port=52970 baglanti=0.192696 tls=0.000000 toplam=10.002000
+14 10:24:19 cikis=0 301 port=42224 baglanti=0.221709 tls=0.000000 toplam=0.586043
+15 10:24:37 cikis=28 000 port=46322 baglanti=0.230239 tls=0.000000 toplam=10.002217
+16 10:24:46 cikis=0 301 port=49784 baglanti=0.216676 tls=0.000000 toplam=0.581958
+SONUC http80: 9 acildi, 7 acilmadi
