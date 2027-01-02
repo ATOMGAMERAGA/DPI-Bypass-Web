@@ -1,0 +1,177 @@
+== site haritasi https: 49 acildi, 11 acilmadi, 0 cevap vermeyen nokta
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> [0, 3.00115895271301, 'Connection timed out', None, None]
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Romania/Bucharest 107.149.201.15 AS211281 -> [0, 3.00121903419495, 'Connection timed out', None, None]
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> [0, 3.00129699707031, 'Connection timed out', None, None]
+== site haritasi https: 49 acildi, 11 acilmadi, 0 cevap vermeyen nokta
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> [0, 3.00203704833984, 'Connection timed out', None, None]
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Romania/Bucharest 107.149.201.15 AS211281 -> [0, 3.001797914505, 'Connection timed out', None, None]
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> [0, 3.00097298622131, 'Connection timed out', None, None]
+== site haritasi https: 49 acildi, 11 acilmadi, 0 cevap vermeyen nokta
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> [0, 3.00147700309753, 'Connection timed out', None, None]
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Romania/Bucharest 107.149.201.15 AS211281 -> [0, 3.00247001647949, 'Connection timed out', None, None]
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> [0, 3.00084018707275, 'Connection timed out', None, None]
+== 443: 49 acildi, 11 acilmadi, 0 cevap vermeyen nokta
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> {'error': 'Connection timed out'}
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Romania/Bucharest 107.149.201.15 AS211281 -> {'error': 'Connection timed out'}
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> {'error': 'Connection timed out'}
+== 80: 49 acildi, 11 acilmadi, 0 cevap vermeyen nokta
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> {'error': 'Connection timed out'}
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Romania/Bucharest 107.149.201.15 AS211281 -> {'error': 'Connection timed out'}
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> {'error': 'Connection timed out'}
+== 22 (ssh): 50 acildi, 10 acilmadi, 0 cevap vermeyen nokta
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> {'error': 'Connection timed out'}
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> {'error': 'Connection timed out'}
+== ayni sunucu, Atom Remote: 49 acildi, 11 acilmadi, 0 cevap vermeyen nokta
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> [0, 3.35234999656677, 'Connection timed out', None, None]
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    USA/Atlanta 147.45.60.14 AS215540 -> [0, 24.9999101161957, 'Connection timed out', None, '166.1.5.85']
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> [0, 3.03388595581055, 'Connection timed out', None, None]
+== baska sunucu, atomland.xyz: 0 acildi, 60 acilmadi, 0 cevap vermeyen nokta
+    Austria/Vienna 185.224.3.111 AS64457 -> [0, 3.03631711006165, 'Connection timed out', None, None]
+    Azerbaijan/Baku 95.86.162.19 AS218452 -> [0, 3.15389680862427, 'Connection timed out', None, None]
+    Bulgaria/Sofia 93.123.16.89 AS9028 -> [0, 3.05840706825256, 'Connection timed out', None, None]
+    Brazil/Sao Paulo 45.162.230.209 AS268581 -> [0, 3.02140307426453, 'Connection timed out', None, None]
+    Brazil/Osasco 38.17.88.89 AS208690 -> [0, 3.32436013221741, 'Connection timed out', None, None]
+    Canada/Vancouver 198.135.169.20 AS396993 -> [0, 3.00408291816711, 'Connection timed out', None, None]
+    Switzerland/Zurich 141.255.165.104 AS51852 -> [0, 3.01675510406494, 'Connection timed out', None, None]
+    Switzerland/Zurich 81.6.41.187 AS13030 -> [0, 3.00517201423645, 'Connection timed out', None, None]
+    Germany/Nuremberg 142.132.174.167 AS24940 -> [0, 3.03958702087402, 'Connection timed out', None, None]
+    Germany/Langen 185.244.28.180 AS212000 -> [0, 3.00764393806458, 'Connection timed out', None, None]
+    Germany/Frankfurt 185.37.147.117 AS34549 -> [0, 3.03474092483521, 'Connection timed out', None, None]
+    Spain/Madrid 78.40.111.151 AS215691 -> [0, 3.07726383209229, 'Connection timed out', None, None]
+    Spain/Barcelona 194.26.100.165 AS26141 -> [0, 3.1629638671875, 'Connection timed out', None, None]
+    France/Paris 195.154.114.92 AS12876 -> [0, 3.02134585380554, 'Connection timed out', None, None]
+    Hungary/Nyiregyhaza 45.9.168.235 AS211619 -> [0, 3.05270290374756, 'Connection timed out', None, None]
+    Indonesia/Jakarta 178.83.180.17  AS200177 -> [0, 3.03603982925415, 'Connection timed out', None, None]
+    Israel/Tel Aviv 94.154.123.196 AS206446 -> [0, 3.12172389030457, 'Connection timed out', None, None]
+    Israel/Netanya 195.211.24.52 AS206446 -> [0, 3.12160396575928, 'Connection timed out', None, None]
+    India/Mumbai 191.217.164.217 AS218984 -> [0, 3.12057590484619, 'Connection timed out', None, None]
+    India/Rajpura 162.141.0.13 AS215228 -> [0, 3.09335088729858, 'Connection timed out', None, None]
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Italy/Milan 185.25.204.60 AS60798 -> [0, 3.04629588127136, 'Connection timed out', None, None]
+    Italy/Milan 185.119.19.182 AS6517 -> [0, 3.04712605476379, 'Connection timed out', None, None]
+    Japan/Tokyo 103.214.169.52 AS149042 -> [0, 3.36564779281616, 'Connection timed out', None, None]
+    Kazakhstan/Karaganda 185.120.77.165 AS203087 -> [0, 3.12951898574829, 'Connection timed out', None, None]
+    Moldova/Chisinau 178.17.171.235 AS43289 -> [0, 3.08688282966614, 'Connection timed out', None, None]
+    Netherlands/Amsterdam 185.209.161.145 AS14576 -> [0, 3.01262402534485, 'Connection timed out', None, None]
+    Netherlands/Meppel 195.211.27.85 AS206446 -> [0, 3.01671409606934, 'Connection timed out', None, None]
+    Poland/Warsaw 31.77.75.63 AS207208 -> [0, 3.04338097572327, 'Connection timed out', None, None]
+    Poland/Warsaw 195.137.244.1 AS214379 -> [0, 3.02539491653442, 'Connection timed out', None, None]
+    Portugal/Viana 185.83.213.25 AS44222 -> [0, 3.09961581230164, 'Connection timed out', None, None]
+    Romania/Bucharest 107.149.201.15 AS211281 -> [0, 3.15585398674011, 'Connection timed out', None, None]
+    Serbia/Belgrade 194.146.57.64 AS35779 -> [0, 3.13282608985901, 'Connection timed out', None, None]
+    Russia/Moscow 185.209.160.88 AS14576 -> [0, 3.1147141456604, 'Connection timed out', None, None]
+    Russia/Moscow 171.22.239.28 AS208626 -> [0, 3.09085392951965, 'Connection timed out', None, None]
+    Russia/Saint Petersburg 95.215.108.62 AS207713 -> [0, 3.0458869934082, 'Connection timed out', None, None]
+    Russia/Saint Petersburg 45.88.182.20 AS203273 -> [0, 3.06811499595642, 'Connection timed out', None, None]
+    Russia/Moscow 45.92.162.81 AS203273 -> [0, 3.09387612342834, 'Connection timed out', None, None]
+    Sweden/Stockholm 143.246.193.61 AS200019 -> [0, 3.07742595672607, 'Connection timed out', None, None]
+    Sweden/Stockholm 195.137.245.1 AS214379 -> [0, 3.07766604423523, 'Connection timed out', None, None]
+    Singapore/Singapore 217.15.166.168 AS141995 -> [0, 3.01064920425415, 'Connection timed out', None, None]
+    Slovenia/Maribor 83.143.119.103 AS49592 -> [0, 3.05787897109985, 'Connection timed out', None, None]
+    Turkey/Istanbul 185.23.17.21 AS211557 -> [0, 3.05632400512695, 'Connection timed out', None, None]
+    Turkey/Istanbul 77.92.151.181 AS44620 -> [0, 3.15864419937134, 'Connection timed out', None, None]
+    Ukraine/Khmelnytskyi 185.86.77.126 AS201094 -> [0, 3.14308381080627, 'Connection timed out', None, None]
+    Ukraine/Kyiv 145.224.101.182 AS14593 -> [0, 3.0311758518219, 'Connection timed out', None, None]
+    UK/London 107.181.134.162 AS213535 -> [0, 3.0185968875885, 'Connection timed out', None, None]
+    USA/Los Angeles 38.145.202.12 AS18978 -> [0, 3.0090868473053, 'Connection timed out', None, None]
+    USA/Dallas 64.72.205.76 AS215703 -> [0, 3.07591819763184, 'Connection timed out', None, None]
+    USA/Atlanta 147.45.60.14 AS215540 -> [0, 3.01962804794312, 'Connection timed out', None, None]
+    USA/Miami 157.254.174.204 AS26141 -> [0, 3.00737404823303, 'Connection timed out', None, None]
+    USA/New York 162.217.248.181 AS213535 -> [0, 3.03602194786072, 'Connection timed out', None, None]
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> [0, 3.32295298576355, 'Connection timed out', None, None]
+nerzen.com 104.21.95.75
+www.nerzen.com 172.67.169.219
+== nerzen.com: 48 acildi, 12 acilmadi, 0 cevap vermeyen nokta
+    Germany/Nuremberg 142.132.174.167 AS24940 -> [0, 0.253597974777222, 'Forbidden', 403, '188.114.97.3']
+    Germany/Frankfurt 185.37.147.117 AS34549 -> [0, 0.195219993591309, 'Forbidden', '403', '188.114.96.3']
+    France/Paris 195.154.114.92 AS12876 -> [0, 0.279691934585571, 'Forbidden', '403', '188.114.96.2']
+    Hungary/Nyiregyhaza 45.9.168.235 AS211619 -> [0, 0.178312063217163, 'Forbidden', '403', '104.21.95.75']
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+== kiyas donanimhaber: 49 acildi, 11 acilmadi, 0 cevap vermeyen nokta
+    Indonesia/Jakarta 178.83.180.17  AS200177 -> [0, 1.08222007751465, 'Forbidden', '403', '104.247.172.50']
+    Iran/Tehran 185.105.238.209 AS47430 -> None
+    Iran/Isfahan 195.182.38.164 AS209279 -> None
+    Iran/Shiraz 77.104.108.3 AS213953 -> None
+    Iran/Shiraz 195.234.80.20 AS212077 -> None
+    Iran/Tehran 88.135.75.5 AS214431 -> None
+    Iran/Qom 45.135.242.142 AS206596 -> None
+    Iran/Tehran 91.102.127.2 AS213727 -> None
+    Iran/Tehran 178.239.146.199 AS214361 -> None
+    Singapore/Singapore 217.15.166.168 AS141995 -> [0, 1.06913781166077, 'Forbidden', '403', '104.247.172.50']
+    Vietnam/Ho Chi Minh City 45.252.248.142 AS63760 -> [0, 1.81900691986084, 'Forbidden', '403', '104.247.172.50']
+## prefix-overview {"is_less_specific": false, "announced": true, "asns": [{"asn": 203545, "holder": "NERZEN-BILISIM-TEKNOLOJILERI Savas Anac"}], "related_prefixes": [], "resource": "166.1.5.0/24", "type": "prefix", "block": {"resource": "166.0.0.0/8", "desc": "Administered by ARIN", "name": "IANA IPv4 Address Space Registry"}, "actual_num_related": 0, "query_time": "2027-01-02T00:00:00", "num_filtered_out": 0}
+## routing-status {"first_seen": {"prefix": "166.1.5.0/24", "origin": "210388", "time": "2023-05-12T08:00:00"}, "last_seen": {"prefix": "166.1.5.0/24", "origin": "203545", "time": "2027-01-02T00:00:00"}, "visibility": {"v4": {"ris_peers_seeing": 309, "total_ris_peers": 316}, "v6": {"ris_peers_seeing": 0, "total_ris_peers": 0}}, "origins": [{"origin": 203545, "route_objects": ["ARIN"]}], "less_specifics": [], "more_specifics": [], "resource": "166.1.5.0/24", "query_time": "2027-01-02T00:00:00"}
+## rpki-validation {"validating_roas": [{"origin": "203545", "prefix": "166.1.5.0/24", "validity": "valid", "max_length": 24}], "status": "valid", "validator": "riswhois", "resource": "203545", "prefix": "166.1.5.0/24"}
+## visibility {"visibilities": [{"probe": {"city": "Amsterdam", "country": "NL", "longitude": 4.8833, "latitude": 52.3667, "name": "RRC00", "ipv4_peer_count": 60, "ipv6_peer_count": 45, "ixp": "RIPE-NCC Multihop"}, "ipv4_full_table_peers_not_seeing": [{"asn": 328840, "ip": "102.208.105.2", "prefix_count": 1070599}], "ipv6_full_table_peers_not_seeing": [], "ipv4_full_table_peer_count": 45, "ipv6_full_table_peer_count": 0}, {"probe": {"city": "London", "country": "GB", "longitude": -0.0192, "latitude": 51.4969, "name": "RRC01", "ipv4_peer_count": 76, "ipv6_peer_count": 59, "ixp": "LINX / LONAP"}, "ipv4_full_table_peers_not_seeing": [], "ipv6_full_table_peers_not_seeing": [], "ipv4_full_table_peer_count": 29, "ipv6_full_table_peer_count": 0}, {"probe": {"city": "Amsterdam", "country": "NL", "longitude": 4.9508, "latitude": 52.3563, "name": "RRC03", "ipv4_peer_count": 84, "ipv6_peer_count": 62, "ixp": "AMS-IX / NL-IX"}, "ipv4_full_table_peers_not_seeing": [], "ipv6_full_table_peers_not_seeing": [], "ipv4_full_table_peer_count": 27, "ipv6_full_table_peer_count": 0}, {"probe": {"city": "Geneva", "country": "CH", "longitude": 6.0526, "latitude": 46.234, "name": "RRC04", "ipv4_peer_count": 12, "ipv6_peer_count": 9, "ixp": "CIXP"}, "ipv4_full_table_peers_not_seeing": [], "ipv6_full_table_peers_not_seeing": [], "ipv4_full_table_peer_count": 6, "ipv6_full_table_peer_count": 0}, {"probe": {"city": "Vienna", "country": "AT", "longitude": 16.3575, "latitude": 48.214, "name": "RRC05", "ipv4_peer_count": 
+## looking-glass {"rrc": 22, "yollar": ["208972 203545", "204457 208972 203545", "680 199524 203545 203545", "48678 9121 208972 203545", "25145 9121 208972 203545", "3491 199524 203545 203545", "3257 199524 203545 203545", "2914 199524 203545 203545", "5405 199524 203545 203545", "6424 199524 203545 203545", "8298 199524 203545 203545", "6667 199524 203545 203545"]}
+## prefix-routing-consistency {"resource": "166.1.5.0/24", "routes": [{"in_bgp": true, "in_whois": true, "irr_sources": ["ARIN"], "prefix": "166.1.5.0/24", "origin": 203545, "asn_name": "NERZEN-BILISIM-TEKNOLOJILERI Savas Anac"}, {"in_bgp": false, "in_whois": true, "irr_sources": ["radb"], "prefix": "166.1.0.0/17", "origin": 61317, "asn_name": "ASDETUK Hivelocity LLC"}, {"in_bgp": false, "in_whois": true, "irr_sources": ["LEVEL3", "RADB"], "prefix": "166.1.0.0/20", "origin": 26721, "asn_name": "INYO - Inyo Networks"}, {"in_bgp": false, "in_whois": true, "irr_sources": ["radb"], "prefix": "166.1.0.0/21", "origin": 834, "asn_name": "IPXO - IPXO LLC"}], "parameters": {"resource": "166.1.5.0/24", "data_overload_limit": "", "rpki_info": false}, "query_starttime": "2027-01-02T09:00:00", "query_endtime": "2027-01-02T09:00:00"}
