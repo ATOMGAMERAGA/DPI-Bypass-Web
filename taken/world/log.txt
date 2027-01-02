@@ -1,0 +1,67 @@
+istek 'request_id'
+istek 'request_id'
+istek 'request_id'
+istek 'request_id'
+istek 'request_id'
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+sonuc HTTP Error 429: Too Many Requests
+11 tur
+XX Brazil/Sao Paulo AS268581
+XX Romania/Bucharest AS211281
+XX Vietnam/Ho Chi Minh City AS63760
+.. Austria/Vienna AS64457
+.. Azerbaijan/Baku AS218452
+.. Bulgaria/Sofia AS9028
+.. Brazil/Osasco AS208690
+.. Canada/Vancouver AS396993
+.. Switzerland/Zurich AS51852
+.. Switzerland/Zurich AS13030
+.. Germany/Nuremberg AS24940
+.. Germany/Langen AS212000
+.. Germany/Frankfurt AS34549
+.. Spain/Madrid AS215691
+.. Spain/Barcelona AS26141
+.. France/Paris AS12876
+.. Hungary/Nyiregyhaza AS211619
+.. Indonesia/Jakarta  AS200177
+.. Israel/Tel Aviv AS206446
+.. Israel/Netanya AS206446
+.. India/Mumbai AS218984
+.. India/Rajpura AS215228
+.. Italy/Milan AS60798
+.. Italy/Milan AS6517
+.. Japan/Tokyo AS149042
+.. Kazakhstan/Karaganda AS203087
+.. Moldova/Chisinau AS43289
+.. Netherlands/Amsterdam AS14576
+.. Netherlands/Meppel AS206446
+.. Poland/Warsaw AS207208
+.. Poland/Warsaw AS214379
+.. Portugal/Viana AS44222
+.. Serbia/Belgrade AS35779
+.. Russia/Moscow AS14576
+.. Russia/Moscow AS208626
+.. Russia/Saint Petersburg AS207713
+.. Russia/Saint Petersburg AS203273
+.. Russia/Moscow AS203273
+.. Sweden/Stockholm AS200019
+.. Sweden/Stockholm AS214379
+.. Singapore/Singapore AS141995
+.. Slovenia/Maribor AS49592
+.. Turkey/Istanbul AS211557
+.. Turkey/Istanbul AS44620
+.. Ukraine/Khmelnytskyi AS201094
+.. Ukraine/Kyiv AS14593
+.. UK/London AS213535
+.. USA/Los Angeles AS18978
+.. USA/Dallas AS215703
+.. USA/Atlanta AS215540
+.. USA/Miami AS26141
+.. USA/New York AS213535
