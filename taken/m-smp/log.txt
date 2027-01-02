@@ -1,0 +1,18 @@
+makine 172.184.209.146 bicim smp
+1 10:21:32 cikis=0 200 port=56776 baglanti=0.209024 tls=0.600476 toplam=0.794340
+2 10:21:41 cikis=0 200 port=52716 baglanti=0.193163 tls=0.587387 toplam=0.777223
+3 10:21:50 cikis=0 200 port=38666 baglanti=0.214131 tls=0.610875 toplam=0.802359
+4 10:21:58 cikis=0 200 port=37304 baglanti=0.193843 tls=0.589157 toplam=0.777740
+5 10:22:07 cikis=0 200 port=37308 baglanti=0.204199 tls=0.599266 toplam=0.790993
+6 10:22:25 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002476
+7 10:22:34 cikis=0 200 port=57544 baglanti=0.190476 tls=0.591333 toplam=0.780996
+8 10:22:52 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.001999
+9 10:23:01 cikis=0 200 port=57086 baglanti=0.200322 tls=0.581910 toplam=0.768590
+10 10:23:19 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.001144
+11 10:23:28 cikis=0 200 port=53838 baglanti=0.198024 tls=0.587219 toplam=0.777684
+12 10:23:46 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.001092
+13 10:23:54 cikis=0 200 port=60136 baglanti=0.189415 tls=0.580230 toplam=0.768312
+14 10:24:13 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002273
+15 10:24:21 cikis=0 200 port=40474 baglanti=0.194401 tls=0.582714 toplam=0.772406
+16 10:24:39 cikis=28 000 port=-1 baglanti=0.000000 tls=0.000000 toplam=10.002011
+SONUC smp: 10 acildi, 6 acilmadi
