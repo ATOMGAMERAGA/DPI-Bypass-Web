@@ -2,6 +2,7 @@ import { download, code, ext, faq, table, repo, latest, linuxInstall, linuxRemov
 import { pictures } from './pictures.mjs';
 
 const updated = '2027-01-01';
+const windowsUpdated = '2027-01-02';
 
 const windowsWalk = `<h2 id="kurulum">Düğmeye bastıktan sonra ne yapacaksınız?</h2>
 ${walk([
@@ -40,7 +41,7 @@ ${faq([
 ])}`;
 
 export const windows = {
-  route: '/windows/', app: 'windows', os: 'Windows 10, Windows 11', crumb: 'Windows', updated,
+  route: '/windows/', app: 'windows', os: 'Windows 10, Windows 11', crumb: 'Windows', updated: windowsUpdated,
   title: 'DPI Bypass Windows indir: VPN’siz Discord (10 ve 11)',
   description: 'DPI Bypass’ın Windows 10 ve 11 sürümünü indirin. Discord’a ve engelli sitelere VPN’siz bağlanın. Kurulum, kapsam ayarı, güncelleme ve kaldırma adımları.',
   h1: 'DPI Bypass Windows', card: 'Windows 10 ve 11 için DPI Bypass',
@@ -48,6 +49,10 @@ export const windows = {
   hero: download('windows'),
   walk: windowsWalk,
   body: `
+<h2 id="nasil">DPI bypass Windows’ta nasıl çalışır?</h2>
+<p>Discord ve birçok site, bağlantının ilk paketinde yazan site adına bakılarak engellenir. Bu denetimin adı DPI’dır. Program o paketi bilgisayarınızda farklı biçimde, örneğin ikiye bölerek gönderir. Denetim site adını okuyamazsa bağlantıyı kesemez, sunucu ise paketi eksiksiz alır.</p>
+<p>Hangi yolun işe yaradığı internet sağlayıcınıza göre değişir. Bu yüzden program 14 hazır yöntemi Discord’a gerçek bağlantılar kurarak dener, çalışanı o ağ için saklar. Türk Telekom, Turkcell, Superonline, Vodafone ve TurkNet için ayrı deneme sıraları vardır. Hiçbiri çalışmazsa bunu açıkça söyler.</p>
+<p>Trafiğiniz başka bir sunucudan geçmez, IP adresiniz değişmez. İndirme, oyun ve ses paketlerine dokunulmaz. <a href="/dpi-nedir/">DPI’ın çizimlerle anlatımı</a></p>
 <h2 id="kapsam">Neyi koruyacağını seçin</h2>
 <p>Bir şey seçmek zorunda değilsiniz, hazır gelen seçenekle başlayın. Değiştirmek isterseniz <b>Neler korunsun</b> sayfasında dört seçenek vardır.</p>
 ${shot(pictures.windowsScope, '', 'wide')}
@@ -70,10 +75,30 @@ ${code(windowsInstall)}
 <h2 id="guncelleme">Güncelleme ve kaldırma</h2>
 <p>Yeni sürüm çıkınca uygulama neler değiştiğini gösterir ve sorar. <b>İndir ve kur</b> derseniz dosyayı indirir, özetini doğrular ve kurar. Taşınabilir sürüm kendini kurmaz, indirme sayfasını açar.</p>
 <p>Kaldırmak için <b>Windows Ayarları → Uygulamalar</b> bölümünden DPI Bypass’ı seçin. DNS ve ağ kartı ayarlarınız eski hâline döner, paket sürücüsü de kaldırılır.</p>
-<h2 id="gereksinimler">Gereksinimler</h2>
-<ul><li>Windows 10 sürüm 1809 veya sonrası ya da Windows 11.</li><li>64 bit işletim sistemi.</li><li>Ağ işlemleri için yönetici onayı.</li></ul>
+<h2 id="secenekler">Windows için DPI araçları: hangisi size uyar?</h2>
+<p>Hepsi ücretsizdir ve VPN kullanmadan çalışabilir. Fark, yöntemi kimin seçtiğindedir.</p>
+${table('Windows için DPI araçları', ['Araç', 'Windows sürümü', 'Kullanımı', 'Kime uyar?'], [
+  ['DPI Bypass', '10 ve 11, 64 bit', 'Tek düğmeli Türkçe uygulama. Yöntemi kendisi bulur.', 'Ayarla uğraşmak istemeyenlere.'],
+  [ext('https://github.com/cagritaskn/GoodbyeDPI-Turkey', 'GoodbyeDPI-Turkey'), '7, 8, 10 ve 11', 'Komut dosyaları. Ana dosya çalışmazsa diğerlerini siz denersiniz.', 'Eski Windows kullananlara, program kurmak istemeyenlere.'],
+  [ext('https://github.com/cagritaskn/SplitWire-Turkey', 'SplitWire-Turkey'), '10 ve 11', 'Birçok aracı tek pencerede toplar. Yöntemi çoğunlukla siz seçersiniz.', 'Paket bölmenin işe yaramadığı hatlara.'],
+  [ext('https://github.com/bol-van/zapret', 'Zapret'), 'Windows, Linux ve modemler', 'Komut satırı ve ayar dosyaları.', 'Her ayrıntıyı kendisi belirlemek isteyenlere.']
+], 'cards')}
+<p>İki aracı aynı anda açık bırakmayın. <a href="/goodbyedpi-alternatifi/">Ayrıntılı karşılaştırma ve geçiş adımları</a></p>
+<h2 id="gereksinimler">Dosya bilgileri ve gereksinimler</h2>
+${table('DPI Bypass Windows dosya bilgileri', ['Bilgi', 'Değer'], [
+  ['Windows sürümü', 'Windows 10 (1809 ve sonrası) ya da Windows 11, 64 bit'],
+  ['Dosya', 'DpiBypass-Setup (EXE), yaklaşık 80 MB. Kurulumsuz kullanmak isteyenler için ZIP de var.'],
+  ['Fiyat', 'Ücretsiz. Reklam, üyelik ya da ücretli sürüm yok.'],
+  ['Dil', 'Türkçe'],
+  ['Lisans', `GPL-3.0, ${ext(repo.windows, 'kaynak kodu GitHub’da açık')}`],
+  ['İzin', 'Ağ işlemleri için yönetici onayı ister.'],
+  ['Geliştirici', 'Atom (@atomvyn)']
+])}
 <h2 id="sorular">Sık sorulanlar</h2>
 ${faq([
+  ['Windows 11’de çalışıyor mu?', '<p>Evet, 64 bit Windows 11’de çalışır. Yalnız <b>Akıllı Uygulama Denetimi</b> açıksa Windows kurulumu durdurur, çünkü bu ayar imzasız programlara izin vermez. <a href="#kurulum">Ne yapabileceğinizi kurulum adımlarının altında yazdık.</a></p>'],
+  ['İnternetimi yavaşlatır mı, ping’im artar mı?', '<p>Yalnızca bağlantının başındaki paket işlenir, sonrası olduğu gibi geçer. Trafik uzak bir sunucuya uğramadığı için VPN’lerdeki yol uzaması da olmaz.</p>'],
+  ['Bilgisayar açılınca kendisi başlar mı?', '<p>İsterseniz evet. Programın <b>Ayarlar</b> bölümünde <b>Windows açılışında başlat</b> ve <b>Uygulama açılınca korumayı da aç</b> seçeneklerini açın.</p>'],
   ['Windows 7, 8 ya da 32 bit destekleniyor mu?', '<p>Hayır. Windows 7 ve 8 kullanıyorsanız GoodbyeDPI bu sürümleri destekler. <a href="/goodbyedpi-alternatifi/">Karşılaştırmaya bakın.</a></p>'],
   ['Discord’un Microsoft Store sürümünde çalışır mı?', '<p>Uygulama kararlı, PTB, Canary ve Microsoft Store sürümlerini otomatik algılar.</p>'],
   ['GoodbyeDPI ya da Zapret ile birlikte açık kalabilir mi?', '<p>Önermiyoruz. İkisi de aynı paketleri değiştirmeye çalışır. Önce diğerini kaldırın. <a href="/goodbyedpi-alternatifi/#gecis">Geçiş adımları</a></p>'],
